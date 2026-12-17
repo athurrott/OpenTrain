@@ -1,0 +1,5321 @@
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/yzUMgHKS"]
+[Date "2025.05.25"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "estocastico"]
+[Result "1-0"]
+[WhiteElo "2620"]
+[BlackElo "2640"]
+[ECO "B21"]
+[GameId "yzUMgHKS"]
+[UTCDate "2025.05.25"]
+[UTCTime "21:53:44"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qkb1r/1b2n1pp/p2p1p2/P2Pn3/1p6/1B2BN2/1P3PPP/R2Q1RK1 w kq - 0 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Bb6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 a6 5. Nf3 e6 6. Bc4 b5 7. Bb3 Bb7 8. O-O
+Ne7 9. Bg5 f6 10. Be3 Nbc6 11. a4 b4 12. Nd5 exd5 13. exd5 Ne5 14. a5 d6 15.
+Bb6 Qb8 16. Rc1 N7g6 17. Nxe5 fxe5 18. f4 Be7 19. fxe5 dxe5 20. Ba4+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/hgIGveif"]
+[Date "2025.05.22"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "pixelares"]
+[Result "1-0"]
+[WhiteElo "2627"]
+[BlackElo "2607"]
+[ECO "B21"]
+[GameId "hgIGveif"]
+[UTCDate "2025.05.22"]
+[UTCTime "04:37:12"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "2r3k1/pbq1bppp/1p2pn2/4p3/1PP1P3/P1NrB2P/1Q3PP1/2RR2K1 w - - 0 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Rxd3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. c4 d6 6. h3 Nf6 7. Nf3 e6 8. O-O
+Qc7 9. Nc3 Be7 10. Be3 O-O 11. Rc1 Ne5 12. Nxe5 dxe5 13. a3 b6 14. b4 Bb7 15.
+Qe2 Rfd8 16. Rfd1 Rac8 17. Qb2 Rxd3 18. Rxd3 Nxe4 19. Nxe4 Bxe4 20. Rdd1 Qb8
+21. c5 bxc5 22. Bxc5 Bg5 23. Be3 Rxc1 24. Rxc1 Bxe3 25. Qxe5 Bxf2+ 26. Kxf2
+Qb6+ 27. Ke2 Qa6+ 28. b5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/lN2Enmko"]
+[Date "2025.05.20"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "chessman2025"]
+[Result "1-0"]
+[WhiteElo "2643"]
+[BlackElo "2552"]
+[ECO "B21"]
+[GameId "lN2Enmko"]
+[UTCDate "2025.05.20"]
+[UTCTime "09:25:14"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2rq1rk1/1b1pnppp/p1n1p3/1p6/1P2P3/P1Q2N2/B4PPP/R1BR2K1 w - - 1 14"]
+[Motif "File-Infiltration"]
+[TriggerMove "14. Bb2"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 O-O 9. Rd1 a6 10. a3 Bxc3 11. Qxc3 b5 12. Ba2 Bb7 13. b4 Rc8 14. Bb2 f6 15.
+Bxe6+ Kh8 16. Rxd7 Qb6 17. Rd6 Rcd8 18. Rad1 Rxd6 19. Rxd6 Qc7 20. Rd7 Qb6 21.
+Ng5 Ng6 22. Nxh7 Re8 23. Qxf6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/RHwaisHu"]
+[Date "2025.05.18"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Yakamuzosan"]
+[Result "1-0"]
+[WhiteElo "2623"]
+[BlackElo "2664"]
+[ECO "B21"]
+[GameId "RHwaisHu"]
+[UTCDate "2025.05.18"]
+[UTCTime "10:57:43"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1b2rk1/bp1p1p2/p1nP1qnp/6NQ/1PB4B/P7/5PPP/R4RK1 w - - 3 17"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "17. Nh7"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Bb4 8.
+Nd5 exd5 9. exd5 Nge7 10. d6 O-O 11. a3 Bc5 12. b4 Ba7 13. Bg5 h6 14. Bh4 g5
+15. Nxg5 Ng6 16. Qh5 Qf6 17. Nh7 Qxh4 18. Qxg6+ Kh8 19. Nxf8 Qxc4 20. Qh7# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/YRLQxZso"]
+[Date "2025.05.16"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "frepricot1"]
+[Result "1-0"]
+[WhiteElo "2642"]
+[BlackElo "2542"]
+[ECO "B22"]
+[GameId "YRLQxZso"]
+[UTCDate "2025.05.16"]
+[UTCTime "06:28:41"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-4"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "r4rk1/p1q2ppp/2pbp3/8/Q1P3n1/4BN2/PP3PPP/3R1RK1 w - - 1 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Rxd6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 d6 6. Qxd4 e6 7. Nbd2 Nc6 8. Bb5
+Bd7 9. Bxc6 Bxc6 10. Nc4 dxe5 11. Ncxe5 Nf6 12. Nxc6 bxc6 13. Qa4 Qb6 14. O-O
+Bd6 15. Be3 Qc7 16. Rad1 O-O 17. c4 Ng4 18. Rxd6 Qxd6 19. c5 Qb8 20. Qxg4 Qxb2
+21. Bd4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/X0eJcLNy"]
+[Date "2025.05.15"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "dadragonwarrior"]
+[Result "1-0"]
+[WhiteElo "2663"]
+[BlackElo "2569"]
+[ECO "B22"]
+[GameId "X0eJcLNy"]
+[UTCDate "2025.05.15"]
+[UTCTime "04:31:51"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-4"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "r2qkb1r/1p2pppp/pnn5/1N6/8/1Pp2N2/1P2QPPP/R1B2RK1 w kq - 0 14"]
+[Motif "File-Infiltration"]
+[TriggerMove "14. Rd1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. O-O Be6 10. Na3 dxc3 11. Qe2 Bxb3 12. Nb5 Qd8 13. axb3 a6 14. Rd1 Qc8
+15. Nd6+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/AgqiWj2m"]
+[Date "2025.05.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "D_R_E_A_M_E_R"]
+[Result "1-0"]
+[WhiteElo "2657"]
+[BlackElo "2568"]
+[ECO "B21"]
+[GameId "AgqiWj2m"]
+[UTCDate "2025.05.14"]
+[UTCTime "06:53:56"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqk2r/3pbpp1/p1n1p1np/1p1N4/4P3/1B2BN2/PP3PPP/R2Q1RK1 w kq - 2 12"]
+[Motif "Tactical-Blow"]
+[TriggerMove "12. Bb6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 h6 9. Be3 Ng6 10. Bb3 b5 11. Nd5 Be7 12. Bb6 exd5 13. Bxd8 Bxd8 14. exd5
+Nce5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/r5M8ex42"]
+[Date "2025.05.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Darhan99"]
+[Result "1-0"]
+[WhiteElo "2666"]
+[BlackElo "2738"]
+[ECO "B21"]
+[GameId "r5M8ex42"]
+[UTCDate "2025.05.14"]
+[UTCTime "03:49:35"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qkb1r/1b1pn2p/p3pp2/3N4/Pp2P3/1Q3N2/1P3PPP/R3R1K1 w kq - 0 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Nxf6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 a6 7. O-O b5 8. Bb3
+Na5 9. Re1 Nxb3 10. Qxb3 Bb7 11. a4 b4 12. Nd5 Ne7 13. Bg5 f6 14. Bxf6 gxf6 15.
+Nxf6+ Kf7 16. Nxd7 Ng6 17. Rad1 Qc7 18. Ng5+ Kg7 19. Nxe6+ Kh6 20. Qh3+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/3h6BRV4q"]
+[Date "2025.05.06"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "vvrtixsen"]
+[Result "1-0"]
+[WhiteElo "2707"]
+[BlackElo "2629"]
+[ECO "B21"]
+[GameId "3h6BRV4q"]
+[UTCDate "2025.05.06"]
+[UTCTime "20:16:21"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqk2r/3pbpp1/p1n1p1np/1p6/N3P3/1B2BN2/PP3PPP/R2Q1RK1 w kq - 0 12"]
+[Motif "Tactical-Blow"]
+[TriggerMove "12. Bb6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Nc6 7. O-O Nge7 8.
+Bg5 h6 9. Be3 Ng6 10. Bb3 Be7 11. Na4 b5 12. Bb6 bxa4 13. Bxd8 axb3 14. Bxe7
+Kxe7 15. Qxb3 d6 16. Rfd1 Rb8 17. Qc3 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/J36Q4xCd"]
+[Date "2025.04.22"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Prikolica"]
+[Result "1-0"]
+[WhiteElo "2651"]
+[BlackElo "2635"]
+[ECO "B21"]
+[GameId "J36Q4xCd"]
+[UTCDate "2025.04.22"]
+[UTCTime "12:52:12"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-8"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1b1k1nr/1pqp1ppp/p1nb4/3P4/2B5/5N2/PP3PPP/R1BQ1RK1 w kq - 1 10"]
+[Motif "Tactical-Blow"]
+[TriggerMove "10. dxc6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 Qc7 7. O-O a6 8.
+Nd5 exd5 9. exd5 Bd6 10. dxc6 dxc6 11. Re1+ Be7 12. Ne5 Be6 13. Bxe6 fxe6 14.
+Qh5+ g6 15. Qh3 O-O-O 16. Qxe6+ Kb8 17. Nf7 Bb4 18. Bg5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/H0nZvAJO"]
+[Date "2025.04.08"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Aktinia22"]
+[Result "1-0"]
+[WhiteElo "2668"]
+[BlackElo "2664"]
+[ECO "B21"]
+[GameId "H0nZvAJO"]
+[UTCDate "2025.04.08"]
+[UTCTime "08:35:49"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qk1bQ/3pb2B/p2r1n2/1p5p/6p1/8/PP3PPP/R3R1K1 w q - 6 23"]
+[Motif "Mating-Attack"]
+[TriggerMove "23. Bg6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 a6 7. O-O b5 8. Bd3
+Bb7 9. Bf4 Be7 10. Qe2 g5 11. Bg3 h5 12. Nd5 g4 13. Ne5 exd5 14. exd5 Nxe5 15.
+Bxe5 f6 16. d6 fxe5 17. Qxe5 Rh6 18. Qg7 Bd5 19. Rfe1 Rxd6 20. Be4 Bf7 21. Bh7
+Nf6 22. Qh8+ Bg8 23. Bg6+ Kf8 24. Qh6# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/04Qe38nG"]
+[Date "2025.03.29"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Fide_MaSk"]
+[Result "1-0"]
+[WhiteElo "2708"]
+[BlackElo "2633"]
+[ECO "B21"]
+[GameId "04Qe38nG"]
+[UTCDate "2025.03.29"]
+[UTCTime "10:42:47"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-4"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r3kb1r/1b1p2pp/p2P1qn1/1p2p3/5P2/1B2B3/PP4PP/R2Q1RK1 w kq - 1 16"]
+[Motif "e5-Break-Attack, f7-h7-Sacrifice"]
+[TriggerMove "16. fxe5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 f6 9. Be3 Ng6 10. Bb3 b5 11. Nd5 exd5 12. exd5 Nce5 13. d6 Bb7 14. Nxe5
+fxe5 15. f4 Qf6 16. fxe5 Qxe5 17. Bg5 Qxg5 18. Qe1+ Ne5 19. Bf7+ Kd8 20. Qa5+
+Kc8 21. Qc7# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/DKeBcqHX"]
+[Date "2025.03.28"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Juvenilia"]
+[Result "1-0"]
+[WhiteElo "2645"]
+[BlackElo "2560"]
+[ECO "B21"]
+[GameId "DKeBcqHX"]
+[UTCDate "2025.03.28"]
+[UTCTime "04:00:13"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-4"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qk1nr/1n1pb1p1/p3p2p/1p2Pp2/4NB2/5N2/PP3PPP/R2QR1K1 w kq f6 0 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. exf6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 a6 5. Nf3 e6 6. Bc4 b5 7. Bb3 Nc6 8. O-O
+Na5 9. Re1 Bb7 10. Bd5 Nf6 11. Bxb7 Nxb7 12. e5 Ng8 13. Bg5 Be7 14. Ne4 h6 15.
+Bf4 f5 16. exf6 Nxf6 17. Ne5 O-O 18. Ng6 Nd5 19. Nxf8 Nxf4 20. Nxd7 Rc8 21. Qg4
+Bg5 22. Rad1 Qe7 23. h4 Rd8 24. hxg5 hxg5 25. Nxg5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/kijdklTE"]
+[Date "2025.03.24"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Name554"]
+[Result "1-0"]
+[WhiteElo "2665"]
+[BlackElo "2577"]
+[ECO "B21"]
+[GameId "kijdklTE"]
+[UTCDate "2025.03.24"]
+[UTCTime "03:20:08"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-4"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqk2r/pp1pnpbp/3Qp1p1/1N6/2B5/5P2/PP3P1P/R1B1K2R w KQkq - 1 11"]
+[Motif "Tactical-Blow"]
+[TriggerMove "11. Nc7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 g6 6. Bc4 Bg7 7. e5 e6 8. Nb5
+Nxe5 9. Qd6 Nxf3+ 10. gxf3 Ne7 11. Nc7+ Kf8 12. Nxa8 Kg8 13. Bg5 Bf8 14. O-O
+Qa5 15. Bxe7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/xpEy4zHP"]
+[Date "2025.03.15"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Popovich2020"]
+[Result "1-0"]
+[WhiteElo "2693"]
+[BlackElo "2705"]
+[ECO "B21"]
+[GameId "xpEy4zHP"]
+[UTCDate "2025.03.15"]
+[UTCTime "05:48:25"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation"]
+[Termination "Normal"]
+[PuzzleFEN "r1b2rk1/pp2nppp/3bpn2/q5B1/3P4/2NB1N2/PP3PPP/R2QR1K1 w - - 8 12"]
+[Motif "Tactical-Blow"]
+[TriggerMove "12. Bxf6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nf6 6. Nc3 Qa5 7. Nf3 e6 8.
+Bd3 Bd6 9. O-O O-O 10. Re1 Nc6 11. Bg5 Ne7 12. Bxf6 gxf6 13. Ne4 Bf4 14. Nxf6+
+Kg7 15. Ne5 Kxf6 16. Qg4 Bh6 17. Qh4+ Kg7 18. Qxe7 Qd8 19. Qa3 Qxd4 20. Rad1
+Rd8 21. Bc2 Qb6 22. Qg3+ Kf8 23. Qh4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/hx0CPDtW"]
+[Date "2025.03.07"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "MarcKevinLabog"]
+[Result "1-0"]
+[WhiteElo "2706"]
+[BlackElo "2742"]
+[ECO "B21"]
+[GameId "hx0CPDtW"]
+[UTCDate "2025.03.07"]
+[UTCTime "04:12:03"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[BlackTitle "NM"]
+[BlackFideId "5222206"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bq1rk1/pp2bppp/2nnp3/8/2B5/2N2N2/PP2QPPP/R1BR2K1 w - - 0 12"]
+[Motif "Tactical-Blow"]
+[TriggerMove "12. Bf4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 d6 6. Bc4 Be7 7. O-O Nf6 8.
+Qe2 O-O 9. Rd1 Nc6 10. e5 Ne8 11. exd6 Nxd6 12. Bf4 Na5 13. Bxd6 Bxd6 14. Ne4
+Bxh2+ 15. Nxh2 Qc7 16. Bd3 b6 17. Rac1 Qf4 18. Nd6 g6 19. b4 Qxb4 20. Ng4 Qf4
+21. g3 Qg5 22. Ne4 Qf6 23. Nexf6+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/JRrrRdvH"]
+[Date "2025.03.03"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "waxq666"]
+[Result "1-0"]
+[WhiteElo "2667"]
+[BlackElo "2655"]
+[ECO "B21"]
+[GameId "JRrrRdvH"]
+[UTCDate "2025.03.03"]
+[UTCTime "06:53:32"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqk2r/3pb1pp/p1n1ppn1/1p6/N3P3/1B2BN2/PP3PPP/R2Q1RK1 w kq - 0 12"]
+[Motif "Tactical-Blow"]
+[TriggerMove "12. Bb6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 f6 9. Be3 Ng6 10. Bb3 Be7 11. Na4 b5 12. Bb6 bxa4 13. Bxd8 Bxd8 14. Bxa4
+Bb7 15. Rc1 Be7 16. Qd2 Rd8 17. Rfd1 O-O 18. Nd4 Nxd4 19. Qxd4 Ne5 20. f3 g5
+21. Rc7 Rc8 22. Rdc1 Rxc7 23. Rxc7 Ba8 24. Bxd7 Rd8 25. Bxe6+ Kf8 26. Qa7 Rd1+
+27. Kf2 Rd2+ 28. Kg3 Bxe4 29. Rxe7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/ffPGMI9e"]
+[Date "2025.02.20"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "DimaPanzershrekovic"]
+[Result "1-0"]
+[WhiteElo "2632"]
+[BlackElo "2664"]
+[ECO "B22"]
+[GameId "ffPGMI9e"]
+[UTCDate "2025.02.20"]
+[UTCTime "03:04:52"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "2r4r/1p4pp/p2bk3/4n3/7Q/2PRB3/PP2n1KP/8 w - - 3 28"]
+[Motif "File-Infiltration"]
+[TriggerMove "28. Qh3+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. O-O d3 10. Na3 Bf5 11. Nb5 Qd7 12. Bf4 Rc8 13. Nbd4 Nxd4 14. Bxf7+ Kxf7
+15. Ne5+ Ke8 16. Nxd7 Ne2+ 17. Kh1 Nxd7 18. Be3 e5 19. Qa4 a6 20. Rad1 Bd6 21.
+Rd2 Ke7 22. Rfd1 e4 23. f3 exf3 24. Rxd3 fxg2+ 25. Kxg2 Bxd3 26. Rxd3 Ne5 27.
+Qh4+ Ke6 28. Qh3+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/0NU4pnhH"]
+[Date "2025.02.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "SinisterChaly"]
+[Result "1-0"]
+[WhiteElo "2633"]
+[BlackElo "2615"]
+[ECO "B21"]
+[GameId "0NU4pnhH"]
+[UTCDate "2025.02.14"]
+[UTCTime "05:05:46"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qk2r/1b1pn2p/p1n1pp2/1pbN4/4P3/1B3N2/PP3PPP/R2QR1K1 w kq - 0 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. Nxf6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 b5 7. Bb3 Bb7 8. O-O
+Nc6 9. Re1 Bc5 10. Nd5 Nge7 11. Bg5 f6 12. Bxf6 gxf6 13. Nxf6+ Kf7 14. Nxd7 Bb4
+15. Ng5+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/UPTsfaXz"]
+[Date "2025.02.10"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Aktinia22"]
+[Result "1-0"]
+[WhiteElo "2667"]
+[BlackElo "2729"]
+[ECO "B21"]
+[GameId "UPTsfaXz"]
+[UTCDate "2025.02.10"]
+[UTCTime "23:13:20"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2rqkbnr/1b1p2p1/pn2pp2/1p1NN1Bp/4P3/1P6/P1B2PPP/R2QR1K1 w k - 0 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Nxb6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O b5 8. Bb3
+Na5 9. Bc2 Bb7 10. Re1 Rc8 11. Nd5 Nc4 12. b3 Nb6 13. Bg5 f6 14. Ne5 h5 15.
+Nxb6 Qxb6 16. Qxd7# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/9yVa2vUs"]
+[Date "2025.02.09"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "TheUnrealPietzsch"]
+[Result "1-0"]
+[WhiteElo "2649"]
+[BlackElo "2662"]
+[ECO "B22"]
+[GameId "9yVa2vUs"]
+[UTCDate "2025.02.09"]
+[UTCTime "12:14:24"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "r3kb1r/1p1qpppp/pnn5/1N6/8/1Pp2N2/1P2QPPP/R1B2RK1 w kq - 0 14"]
+[Motif "File-Infiltration"]
+[TriggerMove "14. Rd1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. O-O Be6 10. Na3 dxc3 11. Qe2 Bxb3 12. Nb5 Qd7 13. axb3 a6 14. Rd1 Qc8
+15. Nd6+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/5QhbyhOa"]
+[Date "2025.02.08"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "SashaGelman"]
+[Result "1-0"]
+[WhiteElo "2663"]
+[BlackElo "2644"]
+[ECO "B21"]
+[GameId "5QhbyhOa"]
+[UTCDate "2025.02.08"]
+[UTCTime "10:58:57"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2r2rk1/3pnp1p/p3pB2/Pq1bP3/1p5b/5N2/1P1Q2PP/3RR2K w - - 2 24"]
+[Motif "Mating-Attack"]
+[TriggerMove "24. Nxh4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O b5 8. Bb3
+Na5 9. Re1 Nxb3 10. Qxb3 Bb7 11. a4 b4 12. Nd5 Bd6 13. Nf4 Ne7 14. e5 Bc5 15.
+Nh5 O-O 16. Bg5 Qb6 17. a5 Qb5 18. Rad1 Bd5 19. Qc2 Rac8 20. Nxg7 Kxg7 21. Bf6+
+Kg8 22. Qd2 Bxf2+ 23. Kh1 Bh4 24. Nxh4 Ng6 25. Qh6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/RFEIgp6T"]
+[Date "2025.01.31"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "burrito2001"]
+[Result "1-0"]
+[WhiteElo "2619"]
+[BlackElo "2658"]
+[ECO "B21"]
+[GameId "RFEIgp6T"]
+[UTCDate "2025.01.31"]
+[UTCTime "06:02:25"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r4b1r/1p2kB1p/3q1np1/8/3nP3/1Q3P2/P4P1P/R1BR2K1 w - - 3 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. Rxd4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. b4
+Bg4 9. b5 Bxf3 10. gxf3 axb5 11. Nxb5 g6 12. Qb3 e6 13. Bxe6 Qe7 14. Nxd6+ Qxd6
+15. Bxf7+ Ke7 16. Rd1 Nd4 17. Rxd4 Qxd4 18. Bb2 Qd7 19. Rd1 Qc6 20. Rc1 Qd7 21.
+e5 Ne8 22. e6 Qd2 23. Qxb7+ Kd6 24. Rc6+ Kd5 25. Qb5+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/Vz37QuKp"]
+[Date "2025.01.31"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "chess-is-a-live"]
+[Result "1-0"]
+[WhiteElo "2621"]
+[BlackElo "2593"]
+[ECO "B21"]
+[GameId "Vz37QuKp"]
+[UTCDate "2025.01.31"]
+[UTCTime "05:07:36"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2rqk2r/3pbppp/p3pn2/np1bN1B1/4P3/2N2Q2/PP3PPP/3RR1K1 w k - 0 15"]
+[Motif "Nd5-Sacrifice"]
+[TriggerMove "15. exd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Nc6 7. O-O b5 8. Bb3
+Na5 9. Re1 Bb7 10. Bd5 Bc6 11. Ne5 Nf6 12. Qf3 Rc8 13. Bg5 Be7 14. Rad1 Bxd5
+15. exd5 O-O 16. d6 Bxd6 17. Rxd6 h6 18. Rxd7 Qb6 19. Bxf6 gxf6 20. Qxf6 Nc4
+21. Rxf7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/85hZTOuU"]
+[Date "2026.02.19"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "estocastico"]
+[Result "1-0"]
+[WhiteElo "2674"]
+[BlackElo "2665"]
+[ECO "B21"]
+[GameId "85hZTOuU"]
+[UTCDate "2026.02.19"]
+[UTCTime "03:04:59"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qkb1r/1b1p2pp/p2P1p2/3n4/Pp6/1Q2BN2/1P3PPP/R4RK1 w kq - 1 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. Rfe1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 b5 7. Bb3 Bb7 8. O-O
+Ne7 9. Bg5 f6 10. Be3 Nbc6 11. a4 b4 12. Nd5 exd5 13. exd5 Na5 14. d6 Nxb3 15.
+Qxb3 Nd5 16. Rfe1 Kf7 17. Rad1 Qa5 18. Bb6 Qxb6 19. Rxd5 Bxd5 20. Qxd5+ Kg6 21.
+Nh4+ Kh6 22. Nf5+ Kg6 23. g4 h5 24. Ne7+ Bxe7 25. Qf5+ Kf7 26. Rxe7+ Kf8 27.
+Qg6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/b1Ggm0LY"]
+[Date "2026.02.13"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Little_Skib"]
+[Result "1-0"]
+[WhiteElo "2652"]
+[BlackElo "2739"]
+[ECO "B21"]
+[GameId "b1Ggm0LY"]
+[UTCDate "2026.02.13"]
+[UTCTime "02:56:28"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-8"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "2r2qrk/1p3b1p/2npnppQ/p2NpN2/2P1P1R1/7P/PP3PP1/1B1R2K1 w - - 6 26"]
+[Motif "File-Infiltration, Mating-Attack, f7-h7-Sacrifice"]
+[TriggerMove "26. Qxh7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. c4 g6 6. Nf3 Bg7 7. h3 d6 8. Nc3
+Nf6 9. O-O O-O 10. Be3 Nd7 11. Rc1 Nc5 12. Bb1 Be6 13. Qe2 Rc8 14. Rfd1 Qa5 15.
+Nd5 Rfe8 16. Bd2 Qd8 17. Bc3 a5 18. Bxg7 Kxg7 19. Rc3 f6 20. Nh4 Bf7 21. Rg3
+Kh8 22. Qd2 e5 23. Qh6 Rg8 24. Nf5 Ne6 25. Rg4 Qf8 26. Qxh7+ Kxh7 27. Rh4+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/u4lPPi80"]
+[Date "2026.02.10"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "InvadedDorms"]
+[Result "1-0"]
+[WhiteElo "2645"]
+[BlackElo "2688"]
+[ECO "B40"]
+[GameId "u4lPPi80"]
+[UTCDate "2026.02.10"]
+[UTCTime "05:02:57"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Deferred"]
+[Termination "Normal"]
+[PuzzleFEN "r4rk1/pp3ppp/3b2n1/3pn3/3N3q/2P1B2b/PPBN1PP1/R2QR1K1 w - - 0 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. gxh3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 e6 4. Nf3 d5 5. exd5 exd5 6. Nxd4 Nc6 7. Bb5 Bd7 8.
+O-O Bd6 9. Re1+ Nge7 10. Be3 O-O 11. Bd3 Ne5 12. h3 N7g6 13. Bc2 Qh4 14. Nd2
+Bxh3 15. gxh3 Qxh3 16. Bf5 Qh4 17. N2f3 Qf6 18. Nxe5 Qxe5 19. Qg4 Qh2+ 20. Kf1
+Nh4 21. Nf3 Nxf3 22. Qxf3 g6 23. Bd3 Rad8 24. Bd4 Rfe8 25. Rxe8+ Rxe8 26. Re1
+Rxe1+ 27. Kxe1 Qg1+ 28. Ke2 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/76WKz2WJ"]
+[Date "2026.02.07"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Tuzakli_Egitim"]
+[Result "1-0"]
+[WhiteElo "2622"]
+[BlackElo "2820"]
+[ECO "B21"]
+[GameId "76WKz2WJ"]
+[UTCDate "2026.02.07"]
+[UTCTime "09:24:23"]
+[WhiteRatingDiff "+9"]
+[BlackRatingDiff "-8"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqkb1r/1p3ppp/p1np1n2/4p3/2B1P3/2N2N2/PP2QPPP/R1BR2K1 w kq - 0 10"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "10. Ng5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 a6 6. Bc4 e6 7. O-O Nf6 8.
+Qe2 d6 9. Rd1 e5 10. Ng5 Be6 11. Bxe6 fxe6 12. Nxe6 Qd7 13. Nd5 Nxd5 14. exd5
+Nd8 15. Qh5+ g6 16. Qg4 Rc8 17. Bg5 h5 18. Qh3 Rh7 19. Rac1 Be7 20. Rxc8 Qxc8
+21. Ng7+ Rxg7 22. Qxc8 Bxg5 23. g3 Rf7 24. h4 Be7 25. Rc1 Rf3 26. Rc7 Rd3 27.
+Qd7+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/qhQIoJ6D"]
+[Date "2026.01.17"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Mortoxmard3000"]
+[Result "1-0"]
+[WhiteElo "2649"]
+[BlackElo "2626"]
+[ECO "B21"]
+[GameId "qhQIoJ6D"]
+[UTCDate "2026.01.17"]
+[UTCTime "08:29:27"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "2r2rk1/pp1bppbp/2np2p1/2qN4/2P1n3/1P3N1P/P2BBPP1/2RQ1RK1 w - - 0 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. b4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 g6 5. c4 Bg7 6. h3 Nc6 7. Nf3 d6 8. O-O
+Nf6 9. Nc3 O-O 10. Be3 Bd7 11. Rc1 Rc8 12. b3 Qa5 13. Bd2 Qh5 14. Be2 Qc5 15.
+Nd5 Nxe4 16. b4 Nxd2 17. bxc5 Nxf1 18. cxd6 exd6 19. Bxf1 Rfe8 20. Qd2 b6 21.
+Re1 Rxe1 22. Qxe1 Re8 23. Qd2 Bf5 24. Ne3 Be4 25. Qxd6 Rd8 26. Qc7 Bf8 27. Ng5
+1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/PHwYeBXc"]
+[Date "2026.01.17"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Felix_Kuznetsov"]
+[Result "1-0"]
+[WhiteElo "2636"]
+[BlackElo "2656"]
+[ECO "B21"]
+[GameId "PHwYeBXc"]
+[UTCDate "2026.01.17"]
+[UTCTime "07:44:02"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqkb1r/pp2npp1/2n4p/1N1p2B1/2B5/5N2/PP3PPP/R2QK2R w KQkq - 0 10"]
+[Motif "Tactical-Blow"]
+[TriggerMove "10. Bf4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Nge7 7. Bg5 h6 8.
+Nb5 d5 9. exd5 exd5 10. Bf4 Be6 11. Nc7+ Kd7 12. Nxa8 Qxa8 13. O-O Qd8 14. Rc1
+g5 15. Ne5+ Kc8 16. Nxc6 Nxc6 17. Ba6 Qb6 18. Rxc6+ Qxc6 19. Qd4 Qxa6 20. Rc1+
+Kd7 21. Qxh8 gxf4 22. Qxf8 Qxa2 23. Qb8 Qxb2 24. Rc7+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/3TXGD2df"]
+[Date "2026.01.02"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "chapucero25"]
+[Result "1-0"]
+[WhiteElo "2589"]
+[BlackElo "2605"]
+[ECO "B22"]
+[GameId "3TXGD2df"]
+[UTCDate "2026.01.02"]
+[UTCTime "13:57:17"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "2rr2k1/5pp1/p1q1p2p/1p6/2n5/1QPRB2P/PP3PP1/3R2K1 w - - 0 25"]
+[Motif "File-Infiltration"]
+[TriggerMove "25. Rxd8+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. O-O Be6 10. Na3 Bxb3 11. Qxb3 e6 12. Nb5 Qd7 13. Nbxd4 Nxd4 14. Nxd4
+Qd5 15. Nb5 Qc6 16. Be3 Bc5 17. Nd4 Bxd4 18. Bxd4 O-O 19. Rad1 Rfd8 20. Rfe1 h6
+21. h3 Rac8 22. Re3 Nc4 23. Red3 a6 24. Be3 b5 25. Rxd8+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/HWZC0EC3"]
+[Date "2026.01.02"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "subzero-mortality"]
+[Result "1-0"]
+[WhiteElo "2608"]
+[BlackElo "2633"]
+[ECO "B21"]
+[GameId "HWZC0EC3"]
+[UTCDate "2026.01.02"]
+[UTCTime "06:48:55"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-22"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bq2nr/pp1ppkb1/8/n3P1pP/8/2NQ1N2/PP3PP1/R3K2R w KQ - 0 15"]
+[Motif "File-Infiltration"]
+[TriggerMove "15. Nxg5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 g6 6. Bc4 Bg7 7. h4 h6 8. h5
+g5 9. Qb3 Na5 10. Bxf7+ Kf8 11. Qd5 Nf6 12. Qd3 Kxf7 13. e5 Ng8 14. Bxg5 hxg5
+15. Nxg5+ Kf8 16. Ne6+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/gphGOuRi"]
+[Date "2025.12.23"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Oil_Domain_Expension"]
+[Result "1-0"]
+[WhiteElo "2596"]
+[BlackElo "2582"]
+[ECO "B21"]
+[GameId "gphGOuRi"]
+[UTCDate "2025.12.23"]
+[UTCTime "09:48:25"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-9"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqk2r/3p1pp1/p1nb2np/1p1P4/8/1B2BN2/PP3PPP/R2Q1RK1 w kq - 1 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. dxc6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 h6 9. Be3 Ng6 10. Bb3 b5 11. Nd5 exd5 12. exd5 Bd6 13. dxc6 dxc6 14. Qc2
+Qc7 15. Rfe1 O-O 16. Qxg6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/3YbXoIHA"]
+[Date "2025.12.22"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "chessyeg"]
+[Result "1-0"]
+[WhiteElo "2616"]
+[BlackElo "2520"]
+[ECO "B21"]
+[GameId "3YbXoIHA"]
+[UTCDate "2025.12.22"]
+[UTCTime "04:09:09"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-4"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "rq2k2r/1b1pb1pp/p2P2n1/1p6/3Q4/1B2R3/PP4PP/R5K1 w kq - 3 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. dxe7"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 f6 9. Be3 Ng6 10. Bb3 b5 11. Nd5 exd5 12. exd5 Nce5 13. d6 Bb7 14. Nxe5
+fxe5 15. f4 exf4 16. Re1 fxe3 17. Rxe3+ Be7 18. Qd4 Qb8 19. dxe7 Qf4 20. Rf1
+1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/zn2OSWZt"]
+[Date "2025.12.18"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "musaadlane"]
+[Result "1-0"]
+[WhiteElo "2682"]
+[BlackElo "2674"]
+[ECO "B21"]
+[GameId "zn2OSWZt"]
+[UTCDate "2025.12.18"]
+[UTCTime "04:00:08"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qkb1r/1p2pp1p/3p1np1/1N6/2n1P3/1Q3P2/PB3P1P/R4RK1 w kq - 0 14"]
+[Motif "Tactical-Blow"]
+[TriggerMove "14. Qxc4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. b4
+Bg4 9. b5 Bxf3 10. gxf3 axb5 11. Nxb5 g6 12. Qb3 Ne5 13. Bb2 Nxc4 14. Qxc4 Rc8
+15. Qa4 Qd7 16. Rac1 Rc6 17. Rxc6 bxc6 18. Qa8+ Qd8 19. Qxc6+ Qd7 20. Qa8+ Qd8
+21. Nc7+ Kd7 22. Qa4+ Kxc7 23. Rc1+ Kb7 24. Bd4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/D0Iepvxz"]
+[Date "2025.12.12"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "teknasw"]
+[Result "1-0"]
+[WhiteElo "2641"]
+[BlackElo "2647"]
+[ECO "B22"]
+[GameId "D0Iepvxz"]
+[UTCDate "2025.12.12"]
+[UTCTime "11:16:38"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "r3k2r/pp3ppp/1qbbp3/3nN3/3Q4/2P2N2/PP3PPP/R1B2RK1 w kq - 3 13"]
+[Motif "File-Infiltration"]
+[TriggerMove "13. Nxc6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 d6 6. Qxd4 e6 7. Nbd2 Nc6 8. Bb5
+Bd7 9. Bxc6 Bxc6 10. Nc4 dxe5 11. Ncxe5 Qb6 12. O-O Bd6 13. Nxc6 Qxc6 14. Qxg7
+Rf8 15. Bg5 f6 16. Nd4 Qd7 17. Qxd7+ Kxd7 18. Bh4 e5 19. Nf5 Bc5 20. Rad1 Ke6
+21. Ng7+ Kd6 22. c4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/PAbW8t2E"]
+[Date "2025.11.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Strengthensmental555"]
+[Result "1-0"]
+[WhiteElo "2612"]
+[BlackElo "2559"]
+[ECO "B21"]
+[GameId "PAbW8t2E"]
+[UTCDate "2025.11.14"]
+[UTCTime "05:47:23"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2r2rk1/1bqpnpp1/p3p2p/1p2P3/4R3/2PQ1N2/P1B2PPP/4R1K1 w - - 0 19"]
+[Motif "File-Infiltration"]
+[TriggerMove "19. Rc4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O b5 8. Bb3
+Bb7 9. Re1 Bb4 10. e5 Nge7 11. Bg5 h6 12. Bh4 O-O 13. Bc2 Qc7 14. Re4 Ng6 15.
+Qd3 Bxc3 16. bxc3 Rac8 17. Rae1 Nce7 18. Bxe7 Nxe7 19. Rc4 Ng6 20. Rxc7 Rxc7
+21. Nh4 Rfc8 22. Nxg6 fxg6 23. Qxg6 Rxc3 24. Qh7+ Kf7 25. Bg6+ Kf8 26. Qh8+ Ke7
+27. Qxg7+ Kd8 28. Qf8+ Kc7 29. Qd6+ Kd8 30. Rd1 R8c7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/pbuR91eQ"]
+[Date "2025.11.11"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Journeytothrpeak96"]
+[Result "1-0"]
+[WhiteElo "2604"]
+[BlackElo "2680"]
+[ECO "B21"]
+[GameId "pbuR91eQ"]
+[UTCDate "2025.11.11"]
+[UTCTime "08:06:18"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bq1rk1/pp3ppp/2pb4/4n1N1/2B5/P7/1P3PPP/R1BQR1K1 w - - 2 14"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "14. Rxe5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nge7 8.
+Nd5 exd5 9. exd5 O-O 10. a3 Bd6 11. Re1 Ng6 12. dxc6 dxc6 13. Ng5 Ne5 14. Rxe5
+Bxe5 15. Qh5 h6 16. Nxf7 Rxf7 17. Qxf7+ Kh8 18. Bxh6 gxh6 19. Re1 b5 20. Rxe5
+1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/RRftdyqN"]
+[Date "2025.11.11"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "BlitzSuperGM"]
+[Result "1-0"]
+[WhiteElo "2616"]
+[BlackElo "2524"]
+[ECO "B21"]
+[GameId "RRftdyqN"]
+[UTCDate "2025.11.11"]
+[UTCTime "04:45:59"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "rnbqk2r/3pbpp1/p3p1np/1p6/4P3/1BN1BN2/PP3PPP/R2Q1RK1 w kq - 4 11"]
+[Motif "Nd5-Sacrifice"]
+[TriggerMove "11. Nd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 b5 7. Bb3 Ne7 8. Bg5
+h6 9. Be3 Ng6 10. O-O Be7 11. Nd5 exd5 12. Qxd5 O-O 13. Qxa8 Nc6 14. Rac1 Qc7
+15. Rfd1 Bb7 16. Qa7 Bd6 17. Qb6 Qb8 18. Rxd6 Qxd6 19. Qxb7 Nb4 20. Qc7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/HACtvUyR"]
+[Date "2025.11.04"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "GOODBOYGK"]
+[Result "1-0"]
+[WhiteElo "2664"]
+[BlackElo "2572"]
+[ECO "B21"]
+[GameId "HACtvUyR"]
+[UTCDate "2025.11.04"]
+[UTCTime "08:14:44"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2rqr1k1/pp2bppp/2np1n2/4pP2/2B3P1/2N1B2P/PP2QP2/2RR2K1 w - - 1 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. g5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 d6 5. Nf3 Nc6 6. Bc4 e6 7. O-O Nf6 8.
+Qe2 Be7 9. Rd1 e5 10. Be3 O-O 11. Rac1 Bg4 12. h3 Bh5 13. g4 Bg6 14. Nh4 Rc8
+15. Nf5 Bxf5 16. exf5 Re8 17. g5 Nd7 18. g6 hxg6 19. Bxf7+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/vuNCoDsa"]
+[Date "2026.07.03"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Vnebo"]
+[Result "1-0"]
+[WhiteElo "2631"]
+[BlackElo "2674"]
+[ECO "B21"]
+[GameId "vuNCoDsa"]
+[UTCDate "2026.07.03"]
+[UTCTime "04:32:47"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r3k2r/3bnppp/p1B3n1/1p2q3/4Q3/8/PP3PPP/2RR2K1 w kq - 2 21"]
+[Motif "File-Infiltration"]
+[TriggerMove "21. Bxd7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8.
+Bf4 e6 9. Qe2 b5 10. Bb3 Be7 11. Rfd1 Qc7 12. Rac1 Qb8 13. e5 Nh5 14. Bg5 dxe5
+15. Bxe7 Nf4 16. Qe4 Nxe7 17. Nxe5 Nfg6 18. Nd5 exd5 19. Bxd5 Qxe5 20. Bc6+ Bd7
+21. Bxd7+ Kf8 22. Qxa8+ Nc8 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/QJnqaBCy"]
+[Date "2026.06.18"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Benek77"]
+[Result "1-0"]
+[WhiteElo "2634"]
+[BlackElo "2643"]
+[ECO "B40"]
+[GameId "QJnqaBCy"]
+[UTCDate "2026.06.18"]
+[UTCTime "12:05:37"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-8"]
+[WhiteTitle "IM"]
+[BlackTitle "CM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Deferred"]
+[Termination "Normal"]
+[PuzzleFEN "r4rk1/pp1q1ppp/2n5/3p1N2/4n3/2P1RQ2/PP3PPP/RN4K1 w - - 1 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Qg4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 e6 4. Nf3 d5 5. exd5 exd5 6. Nxd4 Nf6 7. Bb5+ Bd7 8.
+Bxd7+ Qxd7 9. O-O Be7 10. Re1 O-O 11. Qf3 Bc5 12. Nf5 Ne4 13. Be3 Bxe3 14. Rxe3
+Nc6 15. Qg4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/RX9kpgBy"]
+[Date "2026.06.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "AlexD64"]
+[Result "1-0"]
+[WhiteElo "2646"]
+[BlackElo "2605"]
+[ECO "B21"]
+[GameId "RX9kpgBy"]
+[UTCDate "2026.06.14"]
+[UTCTime "09:18:10"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "2r1r3/3nppkp/3pb3/qp1Nnp2/4P3/2R4P/PP1Q1PP1/1B2R1K1 w - - 0 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. Rg3+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. c4 Nf6 6. h3 d6 7. Nf3 g6 8. O-O
+Bg7 9. Nc3 O-O 10. Be3 Be6 11. Rc1 Qa5 12. Bd2 a6 13. Nd5 Qd8 14. Bc3 Nd7 15.
+Bb1 Rc8 16. Re1 b5 17. cxb5 axb5 18. Bxg7 Kxg7 19. Qd2 Re8 20. Rc3 Nce5 21. Nd4
+Qa5 22. Nf5+ gxf5 23. Rg3+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/W48Tur6V"]
+[Date "2026.06.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "QmK_lT000rks"]
+[Result "1-0"]
+[WhiteElo "2656"]
+[BlackElo "2718"]
+[ECO "B21"]
+[GameId "W48Tur6V"]
+[UTCDate "2026.06.14"]
+[UTCTime "04:52:41"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Morphy Gambit, Andreaschek Gambit"]
+[Termination "Normal"]
+[PuzzleFEN "2rq1rk1/1p1bbp1n/p2p3Q/3N4/3nPP2/1B2R2P/PP4P1/3R2K1 w - - 0 21"]
+[Motif "Tactical-Blow"]
+[TriggerMove "21. Rg3+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 e5 4. Nf3 Nc6 5. Bc4 Be7 6. cxd4 exd4 7. Nxd4 Nf6 8.
+Nc3 O-O 9. O-O d6 10. Re1 Bd7 11. Bf4 Rc8 12. Qd2 Ne5 13. Bb3 h6 14. Rad1 a6
+15. h3 Qb6 16. Bxh6 gxh6 17. Qxh6 Nh7 18. Nd5 Qd8 19. f4 Nc6 20. Re3 Nxd4 21.
+Rg3+ Bg5 22. Rxd4 Qb6 23. Nf6+ Nxf6 24. Rxg5# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/8pPLvfwv"]
+[Date "2026.06.04"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "PioneerZhangBeihai"]
+[Result "1-0"]
+[WhiteElo "2676"]
+[BlackElo "2827"]
+[ECO "B21"]
+[GameId "8pPLvfwv"]
+[UTCDate "2026.06.04"]
+[UTCTime "03:19:32"]
+[WhiteRatingDiff "+8"]
+[BlackRatingDiff "-36"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqk2r/1p2nppp/p1p5/8/1bB5/5N2/PP3PPP/R1BQ1RK1 w kq - 0 11"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "11. Qb3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Bb4 8.
+Nd5 exd5 9. exd5 Nge7 10. dxc6 dxc6 11. Qb3 Qd6 12. Bxf7+ Kf8 13. Rd1 Nd5 14.
+Bxd5 cxd5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/0hkBDNoX"]
+[Date "2026.05.28"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "strizibuba"]
+[Result "1-0"]
+[WhiteElo "2608"]
+[BlackElo "2581"]
+[ECO "B21"]
+[GameId "0hkBDNoX"]
+[UTCDate "2026.05.28"]
+[UTCTime "04:22:19"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2q1rk1/3pppbp/p5p1/1p2Pn2/4bBP1/1P3N2/1P1Q1P1P/R3R1K1 w - - 0 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. Rxe4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 g6 6. Bc4 Bg7 7. e5 Nh6 8.
+O-O O-O 9. Bf4 a6 10. Re1 b5 11. Bb3 Bb7 12. Qd2 Nf5 13. g4 Na5 14. Ne4 Nxb3
+15. axb3 Bxe4 16. Rxe4 d5 17. Ree1 e6 18. gxf5 gxf5 19. Kh1 Kh8 20. Rg1 Rg8 21.
+Rg3 Qf8 22. Rag1 Rc8 23. Bh6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/94pNnsrS"]
+[Date "2026.05.28"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Andriy2006"]
+[Result "1-0"]
+[WhiteElo "2627"]
+[BlackElo "2604"]
+[ECO "B22"]
+[GameId "94pNnsrS"]
+[UTCDate "2026.05.28"]
+[UTCTime "02:56:33"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "2r1r1k1/pp3p1p/1nb1p1p1/4R3/3P3q/P1PQ4/2B2PPP/R1B3K1 w - - 1 21"]
+[Motif "Tactical-Blow"]
+[TriggerMove "21. Bg5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+e6 9. cxd4 Bxd6 10. Nc3 O-O 11. O-O Nb4 12. Re1 Bd7 13. a3 N4d5 14. Bc2 Nxc3
+15. bxc3 Rc8 16. Qd3 g6 17. Bh6 Re8 18. Ne5 Qh4 19. Bc1 Bxe5 20. Rxe5 Bc6 21.
+Bg5 Qg4 22. f3 Qh5 23. Bd1 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/pO6QShOu"]
+[Date "2026.05.24"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "chess_follower"]
+[Result "1-0"]
+[WhiteElo "2627"]
+[BlackElo "2706"]
+[ECO "B21"]
+[GameId "pO6QShOu"]
+[UTCDate "2026.05.24"]
+[UTCTime "10:23:53"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-10"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2q1rk1/1p2bppp/p1np1n2/4p3/2B1b1PN/P1N1B2P/1P2QP2/2RR2K1 w - - 0 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. g5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 d6 7. O-O Be7 8.
+Qe2 Nf6 9. Rd1 e5 10. Be3 O-O 11. Rac1 a6 12. a3 Bg4 13. h3 Bh5 14. g4 Bg6 15.
+Nh4 Bxe4 16. g5 Qd7 17. gxf6 Bxf6 18. Nxe4 Bxh4 19. Qh5 Qxh3 20. Ng3 g6 21. Qh6
+Qg4 22. Be2 Qa4 23. Rc4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/Ur2jVzXP"]
+[Date "2026.05.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Carobee"]
+[Result "1-0"]
+[WhiteElo "2630"]
+[BlackElo "2641"]
+[ECO "B22"]
+[GameId "Ur2jVzXP"]
+[UTCDate "2026.05.14"]
+[UTCTime "08:03:01"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "4r1k1/pp3r1p/2b1p1pQ/3qBp2/8/2R5/PP3PPP/4R1K1 w - - 11 28"]
+[Motif "Tactical-Blow"]
+[TriggerMove "28. Rg3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 d6 7. Bc4 dxe5 8.
+dxe5 Be7 9. O-O O-O 10. Qe2 Bd7 11. Qe4 Bc6 12. Qg4 Kh8 13. Nbd2 Nd7 14. Ne4
+Qc7 15. Qh5 g6 16. Qh6 Nxe5 17. Nfg5 Bxg5 18. Bxg5 Ng4 19. Qh4 f5 20. Bxd5 Bxd5
+21. Nf6 Nxf6 22. Bxf6+ Kg8 23. Rac1 Bc6 24. Rfe1 Rae8 25. Be5 Qd8 26. Qh6 Rf7
+27. Rc3 Qd5 28. Rg3 Ree7 29. Rxg6+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/bwdkA6mh"]
+[Date "2026.05.01"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Tushkanchik77"]
+[Result "1-0"]
+[WhiteElo "2603"]
+[BlackElo "2602"]
+[ECO "B21"]
+[GameId "bwdkA6mh"]
+[UTCDate "2026.05.01"]
+[UTCTime "05:01:52"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation"]
+[Termination "Normal"]
+[PuzzleFEN "2rqr1k1/4ppbp/pn3np1/1p1P2B1/1P6/1BN2Q1P/P4PP1/3RR1K1 w - - 2 20"]
+[Motif "Tactical-Blow"]
+[TriggerMove "20. d6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Nf6 5. Bb5+ Bd7 6. Bc4 dxc3 7. Nxc3 g6 8.
+Nf3 Bg7 9. O-O O-O 10. Re1 Bg4 11. h3 Bxf3 12. Qxf3 Nbd7 13. Bg5 Rc8 14. Bb3
+Nc5 15. Bc2 Re8 16. b4 Ncd7 17. Ba4 a6 18. Rad1 b5 19. Bb3 Nb6 20. d6 h6 21.
+dxe7 Qxd1 22. Rxd1 hxg5 23. Rd6 Rxc3 24. Qxc3 Ne4 25. Qc6 Nxd6 26. Qxd6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/Q4rrH4eW"]
+[Date "2026.04.24"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "HoangNam_ChessCoach"]
+[Result "1-0"]
+[WhiteElo "2580"]
+[BlackElo "2600"]
+[ECO "B22"]
+[GameId "Q4rrH4eW"]
+[UTCDate "2026.04.24"]
+[UTCTime "02:53:01"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "2r4r/pbqnbk1p/1p1p4/4Pp2/3P2Q1/2P5/P2B2PP/R4RK1 w - - 0 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Qh5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 b6 7. Nc3 Nxc3 8.
+bxc3 Qc7 9. Bd2 Bb7 10. Bd3 d6 11. O-O Nd7 12. Ng5 g6 13. f4 Be7 14. Qg4 Rc8
+15. Nxf7 Kxf7 16. f5 exf5 17. Bxf5 gxf5 18. Qh5+ Kg8 19. Rxf5 Nf8 20. Qf7# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/gcPgMF4G"]
+[Date "2026.04.01"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "wallywally"]
+[Result "1-0"]
+[WhiteElo "2624"]
+[BlackElo "2614"]
+[ECO "B21"]
+[GameId "gcPgMF4G"]
+[UTCDate "2026.04.01"]
+[UTCTime "07:55:36"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2rr2k1/1pq2pp1/p1n4p/3b4/1P1N4/P1Q1B2P/3R1PP1/2R3K1 w - - 2 21"]
+[Motif "Tactical-Blow"]
+[TriggerMove "21. Nf5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 O-O 9. Rd1 a6 10. a3 Bxc3 11. Qxc3 d5 12. Be3 Qa5 13. b4 Qc7 14. exd5 Nxd5
+15. Bxd5 exd5 16. Rxd5 Be6 17. Rd2 Rac8 18. Rc1 Rfd8 19. h3 h6 20. Nd4 Bd5 21.
+Nf5 f6 22. Rcd1 Be4 23. Nd6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/YQeoXFrf"]
+[Date "2026.03.25"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "BlindfoldDougH"]
+[Result "1-0"]
+[WhiteElo "2613"]
+[BlackElo "2585"]
+[ECO "B21"]
+[GameId "YQeoXFrf"]
+[UTCDate "2026.03.25"]
+[UTCTime "20:36:37"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1b2rk1/pp3pbp/2nP2pn/3NpqB1/2B5/5N2/PP3PPP/R2Q1RK1 w - - 4 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. Ne7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 g6 5. Nf3 Bg7 6. Bc4 Nc6 7. e5 Nh6 8.
+O-O O-O 9. Bf4 d6 10. exd6 e5 11. Bg5 Qd7 12. Nd5 Qf5 13. Ne7+ Nxe7 14. dxe7
+Re8 15. Bb5 Be6 16. Bxe8 Rxe8 17. Qd8 Bd7 18. Rfd1 Bc6 19. Rac1 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/rT9vI1To"]
+[Date "2026.03.17"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "bucklemyshoes101"]
+[Result "1-0"]
+[WhiteElo "2640"]
+[BlackElo "2695"]
+[ECO "B21"]
+[GameId "rT9vI1To"]
+[UTCDate "2026.03.17"]
+[UTCTime "03:14:23"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-18"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqkb1r/3p2pp/p1n2pn1/1p1p4/4P3/1B2BN2/PP3PPP/R2Q1RK1 w kq - 0 12"]
+[Motif "Tactical-Blow"]
+[TriggerMove "12. exd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Nc6 7. O-O Nge7 8.
+Bg5 f6 9. Be3 Ng6 10. Bb3 b5 11. Nd5 exd5 12. exd5 Nce5 13. d6 Bb7 14. Nxe5
+fxe5 15. f4 exf4 16. Re1 fxe3 17. Rxe3+ Be7 18. Qd4 Qa5 19. dxe7 d5 20. Bxd5
+Qc7 21. Rf1 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/a4Y0Qnm3"]
+[Date "2026.03.06"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "gmcyborek"]
+[Result "1-0"]
+[WhiteElo "2639"]
+[BlackElo "2754"]
+[ECO "B21"]
+[GameId "a4Y0Qnm3"]
+[UTCDate "2026.03.06"]
+[UTCTime "05:47:24"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "r3r1k1/4ppb1/p2p2p1/q1nPnP1p/2PN3P/4B3/P3Q1P1/1BRR2K1 w - - 0 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. fxg6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. c4 d6 6. h3 g6 7. Nf3 Bg7 8. O-O
+Nf6 9. Nc3 Nd7 10. Be3 Nc5 11. Rc1 O-O 12. Bb1 a6 13. Qe2 Be6 14. Rfd1 Qa5 15.
+Nd5 Bxd5 16. exd5 Ne5 17. Nd4 Rfe8 18. f4 Ned7 19. f5 Ne5 20. h4 b5 21. b3 bxc4
+22. bxc4 h5 23. fxg6 fxg6 24. Bxg6 Nxg6 25. Qxh5 Nf8 26. Nf5 e5 27. Nxg7 Kxg7
+28. Bh6+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/a8Pxmkvm"]
+[Date "2026.03.04"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "ex-champion"]
+[Result "1-0"]
+[WhiteElo "2572"]
+[BlackElo "2526"]
+[ECO "B21"]
+[GameId "a8Pxmkvm"]
+[UTCDate "2026.03.04"]
+[UTCTime "00:07:16"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqk2r/pp1p1p1p/2n1p3/4P1b1/2B2Bn1/2N5/PP3PPP/R2Q1RK1 w kq - 0 11"]
+[Motif "Tactical-Blow"]
+[TriggerMove "11. Qxg4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 Be7 7. O-O Nf6 8.
+e5 Ng4 9. Bf4 g5 10. Nxg5 Bxg5 11. Qxg4 Bxf4 12. Qxf4 Rg8 13. Ne4 Rg7 14. Nf6+
+Kf8 15. Rfe1 Rg6 16. Rad1 d5 17. Bd3 Nxe5 18. Nxh7+ Kg7 19. Rxe5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/NKi6cqsg"]
+[Date "2026.02.26"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "N0zdrachev_Leonid"]
+[Result "1-0"]
+[WhiteElo "2607"]
+[BlackElo "2582"]
+[ECO "B21"]
+[GameId "NKi6cqsg"]
+[UTCDate "2026.02.26"]
+[UTCTime "21:58:06"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-12"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qk2r/3nbppp/p2ppn2/8/B3PP2/2N5/P4P1P/R1BQ1RK1 w kq - 3 15"]
+[Motif "e5-Break-Attack"]
+[TriggerMove "15. e5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. b4
+Bg4 9. b5 Bxf3 10. gxf3 Ne5 11. bxa6 bxa6 12. Bb3 e6 13. f4 Ned7 14. Ba4 Be7
+15. e5 Nd5 16. Nxd5 exd5 17. exd6 Bxd6 18. Qxd5 O-O 19. Qxd6 Ra7 20. Ba3 Qh4
+21. Bxd7 Rd8 22. Rfe1 h6 23. Bf5 g6 24. Qe5 gxf5 25. Qxf5 f6 26. Rad1 Rg7+ 27.
+Kh1 Rf8 28. Bxf8 Qxf2 29. Bxg7 Qf3+ 30. Kg1 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/OQMRxY26"]
+[Date "2026.02.25"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Juenglingsriemen2026"]
+[Result "1-0"]
+[WhiteElo "2610"]
+[BlackElo "2644"]
+[ECO "B21"]
+[GameId "OQMRxY26"]
+[UTCDate "2026.02.25"]
+[UTCTime "07:59:44"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation"]
+[Termination "Normal"]
+[PuzzleFEN "r3r1k1/pn2bppp/1pN1pn2/6B1/3P4/2N5/PP3PPP/R3R1K1 w - - 2 18"]
+[Motif "Nd5-Sacrifice"]
+[TriggerMove "18. Nxe7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 e6 6. Nc3 Qd8 7. Nf3 Nc6 8.
+Bd3 Nf6 9. O-O Be7 10. Bg5 O-O 11. Re1 b6 12. Ne5 Bb7 13. Ba6 Qc8 14. Qf3 Nd8
+15. Bxb7 Qxb7 16. Qxb7 Nxb7 17. Nc6 Rfe8 18. Nxe7+ Rxe7 19. Bxf6 gxf6 20. Nd5
+1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/OXl2n3JT"]
+[Date "2026.02.23"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "JelenaZ"]
+[Result "1-0"]
+[WhiteElo "2602"]
+[BlackElo "2567"]
+[ECO "B21"]
+[GameId "OXl2n3JT"]
+[UTCDate "2026.02.23"]
+[UTCTime "17:43:10"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r3k2r/1p1qb1pp/2n1R3/1N2p3/8/1Q6/P4P1P/4R1K1 w kq - 1 22"]
+[Motif "File-Infiltration"]
+[TriggerMove "22. Nd6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. b4
+Bg4 9. b5 axb5 10. Nxb5 e6 11. Bf4 e5 12. Qb3 Qd7 13. Bg5 Nxe4 14. Rfe1 Bxf3
+15. gxf3 Nxg5 16. f4 Ne6 17. fxe5 dxe5 18. Rad1 Qc8 19. Rd6 Be7 20. Bxe6 fxe6
+21. Rxe6 Qd7 22. Nd6+ Qxd6 23. Rxd6 Bxd6 24. Qxb7 O-O 25. Qxc6 Bb4 26. Qc4+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/1IAQoAis"]
+[Date "2026.12.12"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "drawingchest"]
+[Result "1-0"]
+[WhiteElo "2610"]
+[BlackElo "2563"]
+[ECO "B21"]
+[GameId "1IAQoAis"]
+[UTCDate "2026.12.12"]
+[UTCTime "06:58:15"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "3qkbnr/r2b1ppp/p7/1p2N3/4P3/1PN5/1P2QPPP/R2R2K1 w k - 1 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Nxb5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 d6 7. O-O b5 8. Bb3
+Nc6 9. Qe2 Na5 10. Rd1 Nxb3 11. axb3 Bd7 12. Bf4 e5 13. Bxe5 dxe5 14. Nxe5 Ra7
+15. Nxb5 Rb7 16. Rxa6 Nf6 17. Qc4 Be7 18. Qxf7# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/CxhkV6rE"]
+[Date "2026.12.12"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "drawingchest"]
+[Result "1-0"]
+[WhiteElo "2625"]
+[BlackElo "2588"]
+[ECO "B21"]
+[GameId "CxhkV6rE"]
+[UTCDate "2026.12.12"]
+[UTCTime "05:08:58"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qk2r/1b2bpp1/p1npp2p/1p1N4/4P3/1B2B3/PP3PPP/R2Q1RK1 w kq - 5 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Bb6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 d6 7. O-O Ne7 8. Bg5
+h6 9. Be3 b5 10. Bb3 Nbc6 11. Nd4 Nxd4 12. Bxd4 Nc6 13. Be3 Be7 14. Nd5 Bb7 15.
+Bb6 Qd7 16. Nc7+ Kf8 17. Nxa8 Bxa8 18. f4 Bf6 19. e5 Qb7 20. Qxd6+ Be7 21. Qc7
+Bc5+ 22. Bxc5+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/lhN7n0ew"]
+[Date "2026.12.10"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "hierasousse"]
+[Result "1-0"]
+[WhiteElo "2615"]
+[BlackElo "2644"]
+[ECO "B21"]
+[GameId "lhN7n0ew"]
+[UTCDate "2026.12.10"]
+[UTCTime "09:08:51"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "r2qr3/4ppbk/1pnp2pp/p1nb4/2P1PP2/4B2P/PP1Q2PN/1BRR2K1 w - - 0 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. exd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. c4 g6 6. h3 Bg7 7. Nf3 Nf6 8. O-O
+O-O 9. Nc3 d6 10. Be3 Nd7 11. Rc1 Nc5 12. Bb1 a5 13. Qe2 b6 14. Rfd1 Be6 15.
+Nd5 h6 16. Qd2 Kh7 17. Nh2 Re8 18. f4 Bxd5 19. exd5 Nb8 20. f5 Nbd7 21. fxg6+
+fxg6 22. Qc2 Ne5 23. Ng4 Ncd7 24. Bd4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/W5hLefGP"]
+[Date "2026.12.08"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Lubly_leru"]
+[Result "1-0"]
+[WhiteElo "2599"]
+[BlackElo "2631"]
+[ECO "B21"]
+[GameId "W5hLefGP"]
+[UTCDate "2026.12.08"]
+[UTCTime "08:06:11"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-8"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1b3kr/1p4p1/p1q1pnNp/8/5B2/1QN5/P4PPP/R5K1 w - - 2 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Ne7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. b4
+Nxb4 9. Bxf7+ Kxf7 10. Qb3+ e6 11. Qxb4 Be7 12. Qb3 h6 13. e5 dxe5 14. Nxe5+
+Kg8 15. Rd1 Qc7 16. Bf4 Bd6 17. Rxd6 Qxd6 18. Ng6 Qc6 19. Ne7+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/myFrlkZe"]
+[Date "2026.12.05"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Chalawan"]
+[Result "1-0"]
+[WhiteElo "2636"]
+[BlackElo "2719"]
+[ECO "B21"]
+[GameId "myFrlkZe"]
+[UTCDate "2026.12.05"]
+[UTCTime "08:31:07"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bqk2r/3pbpp1/p6p/np1P4/8/2Q1BN2/PP3PPP/2R2RK1 w kq - 3 16"]
+[Motif "File-Infiltration"]
+[TriggerMove "16. Qxg7"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 h6 9. Be3 b5 10. Bb3 Na5 11. Rc1 Nxb3 12. Qxb3 Nc6 13. Nd5 exd5 14. exd5
+Na5 15. Qc3 Be7 16. Qxg7 Bf6 17. Qg3 d6 18. Rfe1 Kf8 19. Bf4 Nb7 20. Rc6 Be7
+21. Be3 Bf5 22. Bb6 Qe8 23. Rc7 Rg8 24. Qf4 Bd7 25. Qxh6+ Rg7 26. Bd4 f6 27.
+Bxf6 Qf7 28. Rxe7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/anJMEl7v"]
+[Date "2026.11.15"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "We_love_Tatarstan"]
+[Result "1-0"]
+[WhiteElo "2609"]
+[BlackElo "2585"]
+[ECO "B21"]
+[GameId "anJMEl7v"]
+[UTCDate "2026.11.15"]
+[UTCTime "10:26:01"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2rqkb1r/1b1pn2p/4pp2/p2N4/Pp2P3/1Q3N2/1P3PPP/3RR1K1 w k - 0 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. Nxf6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Nc6 7. O-O b5 8. Bb3
+Na5 9. Re1 Nxb3 10. Qxb3 Bb7 11. a4 b4 12. Bf4 Rc8 13. Nd5 a5 14. Rad1 Ne7 15.
+Bg5 f6 16. Bxf6 gxf6 17. Nxf6+ Kf7 18. Nxd7 Qc7 19. Qxe6+ Kxe6 20. Ng5# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/r8jaTdCB"]
+[Date "2026.11.13"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "mortaIity"]
+[Result "1-0"]
+[WhiteElo "2622"]
+[BlackElo "2597"]
+[ECO "B21"]
+[GameId "r8jaTdCB"]
+[UTCDate "2026.11.13"]
+[UTCTime "07:21:20"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit"]
+[Termination "Normal"]
+[PuzzleFEN "2r1kb1r/1p1npppp/p7/1N1P1q2/Q4B2/5P2/PP3P1P/R3K2R w KQk - 0 15"]
+[Motif "e5-Break-Attack"]
+[TriggerMove "15. Nc7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nc6 4. cxd4 d5 5. exd5 Qxd5 6. Nf3 Nf6 7. Nc3 Qh5 8.
+d5 Ne5 9. Bb5+ Bd7 10. Bxd7+ Nfxd7 11. Bf4 Nxf3+ 12. gxf3 Qf5 13. Qa4 Rc8 14.
+Nb5 a6 15. Nc7+ Kd8 16. Rc1 Qd3 17. Qa5 b6 18. Qa4 g5 19. Qc6 Nc5 20. Qe8# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/b0fQUs4U"]
+[Date "2026.11.10"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "stdyacc77"]
+[Result "1-0"]
+[WhiteElo "2668"]
+[BlackElo "2622"]
+[ECO "B21"]
+[GameId "b0fQUs4U"]
+[UTCDate "2026.11.10"]
+[UTCTime "08:23:07"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2r1r1k1/1pq3pp/p1n1bp2/8/8/P1Q1BNR1/1P3PPP/4R1K1 w - - 4 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Bh6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 O-O 9. Rd1 a6 10. a3 Bxc3 11. Qxc3 d5 12. Be3 Qc7 13. exd5 exd5 14. Bxd5
+Nxd5 15. Rxd5 Be6 16. Rg5 f6 17. Rg3 Rac8 18. Re1 Rfe8 19. Bh6 Re7 20. Qxf6
+Rce8 21. Rxe6 Rxe6 22. Rxg7+ Kh8 23. Re7+ Rxf6 24. Rxe8+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/Or4xeVfH"]
+[Date "2026.10.30"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "loongshardware"]
+[Result "1-0"]
+[WhiteElo "2637"]
+[BlackElo "2625"]
+[ECO "B21"]
+[GameId "Or4xeVfH"]
+[UTCDate "2026.10.30"]
+[UTCTime "03:32:18"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1b2rk1/2Bpqppp/p3p1n1/8/Nb2P3/8/1PQ1BPPP/2RR2K1 w - - 6 19"]
+[Motif "File-Infiltration"]
+[TriggerMove "19. Nb6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 O-O 9. Rd1 Ng6 10. Be3 a6 11. Be2 b5 12. a4 bxa4 13. Nxa4 Rb8 14. Rac1 Nce5
+15. Nxe5 Nxe5 16. Ba7 Ra8 17. Bb6 Qe7 18. Bc7 Ng6 19. Nb6 Ra7 20. Bd6 Bxd6 21.
+Nxc8 Qh4 22. g3 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/0LC4GZQl"]
+[Date "2026.10.24"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Crazy_Carlsen007"]
+[Result "1-0"]
+[WhiteElo "2641"]
+[BlackElo "2585"]
+[ECO "B21"]
+[GameId "0LC4GZQl"]
+[UTCDate "2026.10.24"]
+[UTCTime "04:05:05"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2q1rk1/pp2bppp/2np1n2/4p3/2B1b1PN/2N1B2P/PP2QP2/2RR2K1 w - - 0 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. g5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 d6 5. Nf3 e6 6. Bc4 Nc6 7. O-O Nf6 8.
+Qe2 Be7 9. Rd1 e5 10. Be3 Bg4 11. Rac1 O-O 12. h3 Bh5 13. g4 Bg6 14. Nh4 Bxe4
+15. g5 d5 16. gxf6 Bxf6 17. Nxe4 Bxh4 18. Bxd5 Qc8 19. Qf3 Kh8 20. Nd6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/gvWbc33P"]
+[Date "2026.10.06"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "wallywally"]
+[Result "1-0"]
+[WhiteElo "2608"]
+[BlackElo "2661"]
+[ECO "B21"]
+[GameId "gvWbc33P"]
+[UTCDate "2026.10.06"]
+[UTCTime "22:56:49"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2br1k1/1p3qp1/p1npNn1p/4p3/1P2P3/P3BN2/Q4PPP/2RR2K1 w - - 1 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Rxd6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O a6 8. Qe2
+Be7 9. Rd1 e5 10. Be3 Nf6 11. Rac1 O-O 12. a3 h6 13. b4 Be6 14. Bxe6 fxe6 15.
+Qa2 Qd7 16. Na4 Bd8 17. Nc5 Qf7 18. Nxe6 Re8 19. Rxd6 Bc7 20. Rcxc6 bxc6 21.
+Rxc6 Rac8 22. Qc4 Rcd8 23. Nxd8 Qxc4 24. Rxc4 Rxd8 25. Kf1 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/FtEc4nzR"]
+[Date "2026.09.28"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "cryptonarnia"]
+[Result "1-0"]
+[WhiteElo "2670"]
+[BlackElo "2649"]
+[ECO "B21"]
+[GameId "FtEc4nzR"]
+[UTCDate "2026.09.28"]
+[UTCTime "09:38:12"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation"]
+[Termination "Normal"]
+[PuzzleFEN "5qk1/pp1brp1p/4pRp1/4P3/3PBQ2/2r5/P5PP/5RK1 w - - 2 26"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "26. Bxg6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3 e6 7. Nc3 Qd8 8.
+Bd3 Nf6 9. O-O Be7 10. Re1 O-O 11. Bg5 Nb4 12. Bb1 Nbd5 13. Qd3 g6 14. Bh6 Re8
+15. Ne5 Nxc3 16. bxc3 Nd7 17. f4 Nxe5 18. fxe5 Bg5 19. Qh3 Bxh6 20. Qxh6 Qe7
+21. Rf1 Bd7 22. Rf6 Rac8 23. Be4 Qf8 24. Qf4 Rxc3 25. Rf1 Re7 26. Bxg6 hxg6 27.
+Rxg6+ Kh7 28. Rg4 Bc6 29. Qg5 Qh6 30. Qg8# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/jro71JoV"]
+[Date "2026.09.23"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "goofypenguin"]
+[Result "1-0"]
+[WhiteElo "2684"]
+[BlackElo "2758"]
+[ECO "B21"]
+[GameId "jro71JoV"]
+[UTCDate "2026.09.23"]
+[UTCTime "05:53:32"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qkb1r/1b1pn2p/p3pp2/1p1N4/4P3/1Q3N2/PP3PPP/R3R1K1 w kq - 0 14"]
+[Motif "Tactical-Blow"]
+[TriggerMove "14. Nxf6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O b5 8. Bb3
+Na5 9. Re1 Nxb3 10. Qxb3 Ne7 11. Bg5 Bb7 12. Nd5 f6 13. Bxf6 gxf6 14. Nxf6+ Kf7
+15. Nxd7 Bg7 16. Ng5+ Kg6 17. Qxe6+ Kxg5 18. h4+ Kh5 19. g4+ Kxh4 20. Kg2 h5
+21. f4 Nf5 22. Rh1+ Kxg4 23. Qxf5# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/cDQPcWx8"]
+[Date "2026.09.15"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "STAyHaRD11"]
+[Result "1-0"]
+[WhiteElo "2678"]
+[BlackElo "2596"]
+[ECO "B22"]
+[GameId "cDQPcWx8"]
+[UTCDate "2026.09.15"]
+[UTCTime "23:29:06"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-4"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "r3k2r/pp3pbp/1nnqp1p1/6N1/8/1P3QP1/1Pp2P1P/R1B1R1K1 w kq - 0 20"]
+[Motif "File-Infiltration, f7-h7-Sacrifice"]
+[TriggerMove "20. Qxf7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d6 8. exd6
+Qxd6 9. O-O Be6 10. Na3 dxc3 11. Qe2 Bxb3 12. Nb5 Qb8 13. axb3 e6 14. g3 Qc8
+15. Ng5 c2 16. Qh5 g6 17. Qf3 Qd7 18. Re1 Bg7 19. Nd6+ Qxd6 20. Qxf7+ Kd8 21.
+Qxg7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/JKh0nQdO"]
+[Date "2026.09.10"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "atsaynm"]
+[Result "1-0"]
+[WhiteElo "2710"]
+[BlackElo "2692"]
+[ECO "B21"]
+[GameId "JKh0nQdO"]
+[UTCDate "2026.09.10"]
+[UTCTime "06:12:20"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1b2rk1/1p2b1pp/p1n1pp2/q2pP2P/2B5/2N1BN2/P3QP1P/2RR2K1 w - - 1 17"]
+[Motif "Nd5-Sacrifice"]
+[TriggerMove "17. Nxd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. b4
+e6 9. Bf4 Nxb4 10. Qe2 Be7 11. Rfd1 O-O 12. Rac1 Nh5 13. Be3 Nc6 14. e5 d5 15.
+g4 f6 16. gxh5 Qa5 17. Nxd5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/eSHJcVcR"]
+[Date "2026.09.06"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "CXCX83"]
+[Result "1-0"]
+[WhiteElo "2658"]
+[BlackElo "2645"]
+[ECO "B21"]
+[GameId "eSHJcVcR"]
+[UTCDate "2026.09.06"]
+[UTCTime "06:03:02"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bnkb1r/pp3ppp/4pn2/1N2p3/2B5/5N2/PP3PPP/R1B1K2R w KQkq - 0 10"]
+[Motif "Tactical-Blow"]
+[TriggerMove "10. Nc7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 Nf6 7. e5 dxe5 8.
+Qxd8+ Nxd8 9. Nb5 e6 10. Nc7+ Kd7 11. Nxa8 Bd6 12. Be3 Nc6 13. O-O-O Rd8 14.
+Bc5 Ne4 15. Bxd6 Nxd6 16. Bb5 f6 17. Rd2 Ke7 18. Bxc6 bxc6 19. Rhd1 Bb7 20. Nc7
+g5 21. Ne8 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/kVubwqR1"]
+[Date "2026.09.06"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Washington91"]
+[Result "1-0"]
+[WhiteElo "2672"]
+[BlackElo "2605"]
+[ECO "B21"]
+[GameId "kVubwqR1"]
+[UTCDate "2026.09.06"]
+[UTCTime "03:12:07"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-4"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "1nrqr1k1/pp1n1p1p/3p2p1/3p1P2/2P5/1P4RP/P5PN/1B1Q1RK1 w - - 0 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. fxg6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. c4 g6 6. h3 Bg7 7. Nf3 d6 8. O-O
+Nf6 9. Nc3 O-O 10. Be3 Be6 11. Rc1 Rc8 12. b3 Nd7 13. Bb1 Qa5 14. Nd5 Rfe8 15.
+Bd2 Qd8 16. Bc3 Bxc3 17. Rxc3 Nde5 18. Nh2 Bxd5 19. exd5 Nb8 20. Rg3 e6 21. f4
+Ned7 22. f5 exd5 23. fxg6 hxg6 24. Bxg6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/8t4WiRXa"]
+[Date "2026.08.30"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "nolooz"]
+[Result "1-0"]
+[WhiteElo "2584"]
+[BlackElo "2584"]
+[ECO "B21"]
+[GameId "8t4WiRXa"]
+[UTCDate "2026.08.30"]
+[UTCTime "08:31:42"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "2r2rk1/1p1bppbp/p1np1np1/q2N4/2P1P3/4BN1P/PP3PP1/1BRQ1RK1 w - - 6 14"]
+[Motif "Tactical-Blow"]
+[TriggerMove "14. Bb6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 d6 5. c4 Nf6 6. h3 g6 7. Nf3 Bg7 8. O-O
+O-O 9. Nc3 Nc6 10. Be3 a6 11. Rc1 Bd7 12. Bb1 Qa5 13. Nd5 Rac8 14. Bb6 Nxd5 15.
+Bxa5 Nxa5 16. cxd5 Bb5 17. Re1 Bxb2 18. Rxc8 Rxc8 19. Qd2 Nc4 20. Qe2 Bc3 21.
+Rc1 Ne5 22. Qe3 Nxf3+ 23. Qxf3 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/NC7BRJ5s"]
+[Date "2026.08.24"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "NimzoStrikesAgain"]
+[Result "1-0"]
+[WhiteElo "2639"]
+[BlackElo "2567"]
+[ECO "B21"]
+[GameId "NC7BRJ5s"]
+[UTCDate "2026.08.24"]
+[UTCTime "09:27:14"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r4rk1/ppq1nppp/2n1p3/3pN3/Q3PB2/2P5/P4PPP/R2R2K1 w - - 6 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. Ng6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 d5 9. Rd1 Bxc3 10. bxc3 Qc7 11. Bb3 Na5 12. Ba4+ Bd7 13. Bxd7+ Qxd7 14. Ne5
+Qc7 15. Qa4+ Nac6 16. Bf4 O-O 17. Ng6 e5 18. Nxf8 exf4 19. exd5 Nxd5 20. Rxd5
+Rxf8 21. Rad1 f3 22. Qe4 fxg2 23. Rd7 Qa5 24. Rxb7 Qh5 25. Rd5 Qh6 26. Rdd7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/7hyChuv9"]
+[Date "2026.08.19"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "novik70"]
+[Result "1-0"]
+[WhiteElo "2602"]
+[BlackElo "2553"]
+[ECO "B22"]
+[GameId "7hyChuv9"]
+[UTCDate "2026.08.19"]
+[UTCTime "03:03:05"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "2r2bk1/p1q1np2/1p2pBp1/4P3/4Q3/2r2N2/P4PP1/3R1RK1 w - - 0 25"]
+[Motif "File-Infiltration, f7-h7-Sacrifice"]
+[TriggerMove "25. Qh4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 e6 7. cxd4 d6 8. O-O
+Be7 9. Qe2 O-O 10. Nc3 Nxc3 11. bxc3 dxe5 12. dxe5 Qc7 13. Qe4 b6 14. Bg5 Bb7
+15. Bd3 g6 16. Bf6 Rfd8 17. Qe3 Rd5 18. Be4 Rc5 19. Rad1 Bf8 20. h4 Ne7 21. h5
+Rxc3 22. Qf4 Bxe4 23. Qxe4 Rc8 24. hxg6 hxg6 25. Qh4 Bg7 26. Ng5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/SCLgZ0Vq"]
+[Date "2026.08.06"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Jakebr8"]
+[Result "1-0"]
+[WhiteElo "2630"]
+[BlackElo "2837"]
+[ECO "B22"]
+[GameId "SCLgZ0Vq"]
+[UTCDate "2026.08.06"]
+[UTCTime "03:15:57"]
+[WhiteRatingDiff "+8"]
+[BlackRatingDiff "-8"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "r4rk1/pb1q1p1p/1pn2bp1/4p3/3P2R1/PB1Q1N2/1P3PPP/R1B3K1 w - - 2 20"]
+[Motif "File-Infiltration, f7-h7-Sacrifice"]
+[TriggerMove "20. Rxg6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+e6 9. cxd4 Bxd6 10. Nc3 O-O 11. O-O Be7 12. Re1 Bf6 13. Re4 Nd5 14. Bc2 b6 15.
+a3 Bb7 16. Qd3 g6 17. Rg4 e5 18. Nxd5 Qxd5 19. Bb3 Qd7 20. Rxg6+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/amB24Tev"]
+[Date "2026.07.16"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "nekitka0525"]
+[Result "1-0"]
+[WhiteElo "2739"]
+[BlackElo "2671"]
+[ECO "B22"]
+[GameId "amB24Tev"]
+[UTCDate "2026.07.16"]
+[UTCTime "08:46:08"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-4"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "1r1rb1k1/pp2bp1p/2n1p1p1/4P1NP/2B1Q3/2q5/P4PP1/1RB1R1K1 w - - 0 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. hxg6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 e6 7. cxd4 d6 8. O-O
+Be7 9. Qe2 O-O 10. Nc3 Nxc3 11. bxc3 dxe5 12. dxe5 Qa5 13. Rb1 Rd8 14. h4 Rb8
+15. Re1 Bd7 16. Qe4 Be8 17. Ng5 g6 18. h5 Qxc3 19. hxg6 hxg6 20. Nxe6 fxe6 21.
+Bxe6+ Kg7 22. Rb3 Qd4 23. Rh3 Qxe4 24. Bh6+ Kh7 25. Rxe4 g5 26. Bf8+ Kg6 27.
+Rh6# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/DmSleINL"]
+[Date "2024.12.23"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "positionaloldman"]
+[Result "1-0"]
+[WhiteElo "2583"]
+[BlackElo "2631"]
+[ECO "B21"]
+[GameId "DmSleINL"]
+[UTCDate "2024.12.23"]
+[UTCTime "10:33:42"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "6k1/R4p1p/1p2r3/5Np1/3r1n2/1P3P2/P4P1P/5K2 w - - 0 29"]
+[Motif "File-Infiltration, Mating-Attack"]
+[TriggerMove "29. Ra8+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 O-O 9. Rd1 Ng6 10. Bg5 Be7 11. Bxe7 Qxe7 12. Nb5 d5 13. exd5 exd5 14. Bxd5
+Nb4 15. Qb3 Nxd5 16. Qxd5 Be6 17. Qd6 Qxd6 18. Nxd6 b6 19. Rac1 Rad8 20. b3 Nf4
+21. Kf1 Bg4 22. Rc7 Rfe8 23. Rxa7 Re6 24. Rd4 Bxf3 25. gxf3 g5 26. Nf5 Rde8 27.
+Re4 Rd8 28. Rd4 Rxd4 29. Ra8+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/enUfDtJU"]
+[Date "2024.12.20"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Pescaderocalvo"]
+[Result "1-0"]
+[WhiteElo "2640"]
+[BlackElo "2633"]
+[ECO "B22"]
+[GameId "enUfDtJU"]
+[UTCDate "2024.12.20"]
+[UTCTime "11:47:41"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "2rqr1k1/pp3p1p/1n2p1pB/3bb3/2PP4/PB1Q4/5PPP/R3R1K1 w - - 0 21"]
+[Motif "e5-Break-Attack"]
+[TriggerMove "21. cxd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d6 8. exd6
+e6 9. cxd4 Bxd6 10. Nc3 O-O 11. O-O Nb4 12. Re1 N4d5 13. Qd3 Bd7 14. a3 Rc8 15.
+Bc2 g6 16. Bh6 Re8 17. Bb3 Bc6 18. Ne5 Nxc3 19. bxc3 Bd5 20. c4 Bxe5 21. cxd5
+Bf6 22. dxe6 fxe6 23. Bxe6+ Kh8 24. Bxc8 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/7sf8bxA1"]
+[Date "2024.12.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "varunvar"]
+[Result "1-0"]
+[WhiteElo "2678"]
+[BlackElo "2749"]
+[ECO "B21"]
+[GameId "7sf8bxA1"]
+[UTCDate "2024.12.14"]
+[UTCTime "07:47:24"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r3kb1r/1p3ppp/2npp3/qN3b2/7N/3BB3/P4nPP/R2QR1K1 w kq - 0 16"]
+[Motif "File-Infiltration"]
+[TriggerMove "16. Bxf2"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. b4
+Bg4 9. b5 axb5 10. Nxb5 e6 11. Bf4 Nxe4 12. Re1 Bf5 13. Bd3 Qb6 14. Be3 Qa5 15.
+Nh4 Nxf2 16. Bxf2 Bxd3 17. Qxd3 Qd8 18. Nf5 d5 19. Qg3 Kd7 20. Rad1 Ra5 21. a4
+Qb8 22. Qh3 g6 23. Rxd5+ exd5 24. Ng7+ Kd8 25. Re8# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/kgyroheD"]
+[Date "2024.12.12"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "anti-pac"]
+[Result "1-0"]
+[WhiteElo "2724"]
+[BlackElo "2651"]
+[ECO "B21"]
+[GameId "kgyroheD"]
+[UTCDate "2024.12.12"]
+[UTCTime "03:38:39"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r3kb1r/1p1bnp2/pq1p1n1p/3P2p1/5B2/1B6/PP1NQPPP/2RR2K1 w kq - 0 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. Nc4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 Bd7 7. O-O Nf6 8.
+Qe2 e6 9. Rd1 a6 10. Bf4 Qc7 11. Nd5 exd5 12. exd5+ Ne7 13. Rac1 Qb6 14. Bb3 h6
+15. Nd2 g5 16. Nc4 Qa7 17. Nxd6+ Kd8 18. Nxf7+ Ke8 19. Nd6+ Kd8 20. Be3 Qb8 21.
+Bb6+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/jhiQmdNu"]
+[Date "2024.11.22"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "siddy2006"]
+[Result "1-0"]
+[WhiteElo "2589"]
+[BlackElo "2651"]
+[ECO "B21"]
+[GameId "jhiQmdNu"]
+[UTCDate "2024.11.22"]
+[UTCTime "04:29:28"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "rq1r1k2/pp3ppp/3pbn2/5NB1/2BpP3/8/PP2QPPP/2R3K1 w - - 2 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Bxf6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 d6 7. O-O Nf6 8.
+Qe2 Bd7 9. Rd1 Qb8 10. Nd5 Be7 11. Nxe7 Kxe7 12. Bf4 e5 13. Bg5 Be6 14. Rac1
+Rd8 15. Nh4 Nd4 16. Rxd4 exd4 17. Nf5+ Kf8 18. Bxf6 gxf6 19. Qh5 Bxc4 20. Qh6+
+Ke8 21. Rxc4 b5 22. Qxf6 Qb7 23. Ng7+ Kf8 24. Ne6+ Ke8 25. Rc7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/G55kIis8"]
+[Date "2024.11.15"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Viktor_Solovyov"]
+[Result "1-0"]
+[WhiteElo "2575"]
+[BlackElo "2601"]
+[ECO "B21"]
+[GameId "G55kIis8"]
+[UTCDate "2024.11.15"]
+[UTCTime "08:14:36"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r3r3/1p3k1p/p2q4/2bPRpQ1/8/1B6/PP4PP/7K w - - 0 24"]
+[Motif "Mating-Attack"]
+[TriggerMove "24. Rxf5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Qc7 7. Bb3 Ne7 8.
+O-O Nbc6 9. Re1 Ng6 10. Nd5 exd5 11. exd5+ Nce5 12. Nxe5 Nxe5 13. f4 Bc5+ 14.
+Kh1 d6 15. fxe5 dxe5 16. Bf4 f6 17. Rc1 Qd6 18. Qh5+ g6 19. Bxe5 fxe5 20. Rxe5+
+Kf7 21. Qg5 Re8 22. Rf1+ Bf5 23. Rfxf5+ gxf5 24. Rxf5+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/EjHB9cP4"]
+[Date "2024.10.31"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "SustechWarrior"]
+[Result "1-0"]
+[WhiteElo "2702"]
+[BlackElo "2786"]
+[ECO "B22"]
+[GameId "EjHB9cP4"]
+[UTCDate "2024.10.31"]
+[UTCTime "04:53:33"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "r1b1r3/pp3kb1/1nnqpppp/2N5/3p3B/NBP2Q2/PP3PPP/R3R1K1 w - - 4 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Ne4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. O-O g6 10. Ng5 e6 11. Ne4 Qd8 12. Re1 Bg7 13. Bg5 f6 14. Bh4 Kf7 15.
+Qf3 h6 16. Nc5 Re8 17. Na3 Qd6 18. Ne4 Qe5 19. Nb5 Rd8 20. Ned6+ Qxd6 21. Nxd6+
+Rxd6 22. Rad1 a5 23. Bg3 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/zJIDjTiF"]
+[Date "2024.10.24"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "indomie_egg"]
+[Result "1-0"]
+[WhiteElo "2606"]
+[BlackElo "2684"]
+[ECO "B21"]
+[GameId "zJIDjTiF"]
+[UTCDate "2024.10.24"]
+[UTCTime "01:39:48"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bq1rk1/p3n1pp/1pn1pp2/3p2N1/1PB1P3/P1Q5/1B3PPP/R2R2K1 w - - 2 15"]
+[Motif "e5-Break-Attack, f7-h7-Sacrifice"]
+[TriggerMove "15. exd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 O-O 9. Rd1 b6 10. a3 Bxc3 11. Qxc3 d5 12. b4 Bb7 13. Bb2 f6 14. Ng5 Bc8 15.
+exd5 exd5 16. Bxd5+ Nxd5 17. Qxc6 fxg5 18. Rxd5 Qe7 19. Qxa8 Bb7 20. Qxa7 Ra8
+21. Re5 Qc7 22. Rc1 Qf7 23. Qxb6 Rf8 24. Qe3 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/u8zb5AVO"]
+[Date "2024.10.12"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Gettingold72"]
+[Result "1-0"]
+[WhiteElo "2637"]
+[BlackElo "2673"]
+[ECO "B22"]
+[GameId "u8zb5AVO"]
+[UTCDate "2024.10.12"]
+[UTCTime "21:14:01"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[BlackTitle "GM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "2r1k2r/pp3q1p/5pp1/2bnpN2/2Q5/2P5/PP3PPP/R1B2RK1 w k - 2 20"]
+[Motif "Tactical-Blow"]
+[TriggerMove "20. Nd6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 d6 6. Qxd4 e6 7. Nbd2 Nc6 8. Bb5
+Bd7 9. Bxc6 Bxc6 10. Nc4 dxe5 11. Ncxe5 Qb6 12. O-O f6 13. Nxc6 Qxc6 14. Qg4 e5
+15. Nh4 Qd7 16. Qh5+ Qf7 17. Qg4 Bc5 18. Nf5 g6 19. Qc4 Rc8 20. Nd6+ Bxd6 21.
+Qxc8+ Ke7 22. Qxh8 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/ZhQiswM8"]
+[Date "2024.09.22"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "PetarBosnjak"]
+[Result "1-0"]
+[WhiteElo "2584"]
+[BlackElo "2579"]
+[ECO "B21"]
+[GameId "ZhQiswM8"]
+[UTCDate "2024.09.22"]
+[UTCTime "22:43:37"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-12"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "4rrk1/1R1R1pp1/6np/p1q5/4Q2P/5NP1/5P2/6K1 w - - 6 29"]
+[Motif "Tactical-Blow"]
+[TriggerMove "29. Qxg6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 O-O 9. Rd1 Ng6 10. Bg5 Be7 11. Bxe7 Qxe7 12. Nb5 d5 13. exd5 exd5 14. Bxd5
+Nb4 15. Qb3 Nxd5 16. Qxd5 Bg4 17. Re1 Qb4 18. Nbd4 Rad8 19. Qe4 Bxf3 20. Nxf3
+Qxb2 21. Rab1 Qxa2 22. Rxb7 h6 23. h4 Qa5 24. Qe3 Qh5 25. g3 a5 26. Qe4 Ra8 27.
+Rd1 Qc5 28. Rdd7 Rae8 29. Qxg6 Qc3 30. Rxf7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/8Ek9u1Rw"]
+[Date "2024.09.15"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Rizzard_42"]
+[Result "1-0"]
+[WhiteElo "2603"]
+[BlackElo "2623"]
+[ECO "B22"]
+[GameId "8Ek9u1Rw"]
+[UTCDate "2024.09.15"]
+[UTCTime "10:43:05"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "N1brq1k1/pp3ppp/2n1p3/8/2QP1b2/4N3/PP3PPP/2R1R1K1 w - - 12 24"]
+[Motif "Tactical-Blow"]
+[TriggerMove "24. d5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. O-O e6 10. cxd4 Be7 11. Nc3 O-O 12. Re1 Rd8 13. Nb5 Qd7 14. Bf4 Na5 15.
+Nc7 Nxb3 16. Qxb3 Nd5 17. Nxa8 Nxf4 18. Rac1 Bd6 19. Qc2 Nd5 20. Ne5 Qe8 21.
+Nc4 Bf4 22. Ne3 Nb4 23. Qc4 Nc6 24. d5 Bxe3 25. Rxe3 Na5 26. Qc7 b6 27. b4 Bb7
+28. dxe6 Bxa8 29. exf7+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/fCVyJXlZ"]
+[Date "2024.09.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Schmagendorfspieler"]
+[Result "1-0"]
+[WhiteElo "2615"]
+[BlackElo "2695"]
+[ECO "B21"]
+[GameId "fCVyJXlZ"]
+[UTCDate "2024.09.14"]
+[UTCTime "08:43:20"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2rqkbnr/1b3ppp/p1np4/P2p4/1p2P3/1B3N2/1P3PPP/R1BQR1K1 w k - 0 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. exd5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 a6 7. O-O b5 8. Bb3
+Bb7 9. Re1 Rc8 10. a4 b4 11. Nd5 d6 12. a5 exd5 13. exd5+ Be7 14. dxc6 Bxc6 15.
+Nd4 Bd7 16. Qh5 g6 17. Qd5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/mNOlXvZw"]
+[Date "2024.09.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "nugurchess"]
+[Result "1-0"]
+[WhiteElo "2610"]
+[BlackElo "2588"]
+[ECO "B22"]
+[GameId "mNOlXvZw"]
+[UTCDate "2024.09.14"]
+[UTCTime "07:44:32"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "r5k1/5ppp/1qp1p3/p1b3N1/2P3n1/1PB5/P1Q2PPP/R2r2K1 w - - 0 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. Rxd1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 d6 6. Qxd4 e6 7. Nbd2 Nc6 8. Bb5
+Bd7 9. Bxc6 Bxc6 10. Nc4 dxe5 11. Ncxe5 Nf6 12. Nxc6 bxc6 13. Qa4 Qd5 14. O-O
+Be7 15. Rd1 Qb5 16. Qc2 O-O 17. c4 Qb6 18. b3 Rfd8 19. Bb2 a5 20. Bd4 Bc5 21.
+Bc3 Ng4 22. Ng5 Rxd1+ 23. Rxd1 Nxf2 24. Qxh7+ Kf8 25. Qxg7+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/w2yKbUNf"]
+[Date "2024.08.30"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "MysteryMAL"]
+[Result "1-0"]
+[WhiteElo "2653"]
+[BlackElo "2781"]
+[ECO "B21"]
+[GameId "w2yKbUNf"]
+[UTCDate "2024.08.30"]
+[UTCTime "07:55:27"]
+[WhiteRatingDiff "+8"]
+[BlackRatingDiff "-18"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r1bq1rk1/4n1pp/p1n2p2/1p1p4/1PB5/P1Q2N2/1B3PPP/R2R2K1 w - - 0 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Bxd5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Nc6 7. O-O Bb4 8.
+Qc2 Nge7 9. a3 Bxc3 10. Qxc3 O-O 11. Rd1 d5 12. b4 b5 13. Bb2 f6 14. exd5 exd5
+15. Bxd5+ Nxd5 16. Qxc6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/mFGfhMLe"]
+[Date "2024.08.20"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Masterasasin"]
+[Result "1-0"]
+[WhiteElo "2642"]
+[BlackElo "2593"]
+[ECO "B22"]
+[GameId "mFGfhMLe"]
+[UTCDate "2024.08.20"]
+[UTCTime "04:50:01"]
+[WhiteRatingDiff "+4"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "2kr1b1r/1p1q1ppp/p1n1p3/3n4/2NN4/2P1BQ2/PP3PPP/R4RK1 w - - 2 16"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "16. Nxc6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d6 8. exd6
+Qxd6 9. O-O Be6 10. Na3 a6 11. Bxe6 Qxe6 12. Nxd4 Qd7 13. Be3 Nd5 14. Nc4 e6
+15. Qf3 O-O-O 16. Nxc6 Qxc6 17. Ne5 Qc7 18. Nxf7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/VWGKITIW"]
+[Date "2024.07.26"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Parkour1"]
+[Result "1-0"]
+[WhiteElo "2623"]
+[BlackElo "2585"]
+[ECO "B21"]
+[GameId "VWGKITIW"]
+[UTCDate "2024.07.26"]
+[UTCTime "01:43:49"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[BlackTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "r1rq2k1/1p2ppbp/p1npb1p1/3n4/2P1P3/1PBB1N1P/P4PP1/2RQ1RK1 w - - 0 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. exd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. c4 g6 6. h3 Bg7 7. Nf3 d6 8. O-O
+Nf6 9. Nc3 O-O 10. Be3 Be6 11. Rc1 a6 12. b3 Qa5 13. Bd2 Rfc8 14. Nd5 Qd8 15.
+Bc3 Nxd5 16. exd5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/zVw4hGIu"]
+[Date "2025.09.29"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "agustinv04"]
+[Result "1-0"]
+[WhiteElo "2672"]
+[BlackElo "2643"]
+[ECO "B21"]
+[GameId "zVw4hGIu"]
+[UTCDate "2025.09.29"]
+[UTCTime "23:34:12"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-18"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[Termination "Normal"]
+[PuzzleFEN "2r2rk1/3bppbp/p2p2p1/qp1Pn3/2PN4/1P2B2P/P4PP1/1BRQ1RK1 w - - 0 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. f4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. c4 g6 6. h3 Bg7 7. Nf3 d6 8. O-O
+Nf6 9. Nc3 O-O 10. Be3 Bd7 11. Rc1 Rc8 12. b3 a6 13. Bb1 Qa5 14. Nd5 Nxd5 15.
+exd5 Ne5 16. Nd4 b5 17. f4 Bh6 18. Qe2 bxc4 19. fxe5 Bxe3+ 20. Qxe3 cxb3 21. e6
+Rxc1 22. Rxc1 bxa2 23. Bxa2 fxe6 24. Nxe6 Qxa2 25. Nxf8 Kxf8 26. Re1 Kg8 27.
+Qxe7 Bf5 28. Qf6 Qa4 29. Re7 Qd4+ 30. Qxd4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/uyvCvJeK"]
+[Date "2025.09.29"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Sicilian_training"]
+[Result "1-0"]
+[WhiteElo "2663"]
+[BlackElo "2646"]
+[ECO "B22"]
+[GameId "uyvCvJeK"]
+[UTCDate "2025.09.29"]
+[UTCTime "05:52:36"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "4r1rk/p4p1p/1p2pP1Q/6p1/3R4/2q2P2/P4PKP/3R4 w - - 4 27"]
+[Motif "File-Infiltration"]
+[TriggerMove "27. Rd8"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 d6 7. Bc4 Be7 8. O-O
+O-O 9. Qe2 Nc6 10. Nc3 Nxc3 11. bxc3 dxe5 12. dxe5 b6 13. Qe4 Qc7 14. Bg5 Bb7
+15. Bd3 g6 16. Bf6 Bxf6 17. exf6 Nb8 18. Qh4 Nd7 19. Bb5 Bxf3 20. Bxd7 Kh8 21.
+gxf3 Qxd7 22. Rad1 Qc6 23. Kg2 Qxc3 24. Rd4 g5 25. Qh6 Rg8 26. Rfd1 Rae8 27.
+Rd8 g4 28. Qg7+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/w9DvOGGZ"]
+[Date "2025.09.21"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "sfy2011"]
+[Result "1-0"]
+[WhiteElo "2668"]
+[BlackElo "2666"]
+[ECO "B21"]
+[GameId "w9DvOGGZ"]
+[UTCDate "2025.09.21"]
+[UTCTime "05:06:56"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-13"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qkb1r/1p2pppp/p2p1n2/1P2n3/2B1P1b1/2N2N2/P4PPP/R1BQ1RK1 w kq - 1 10"]
+[Motif "Tactical-Blow"]
+[TriggerMove "10. Nxe5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. b4
+Bg4 9. b5 Ne5 10. Nxe5 dxe5 11. Qb3 e6 12. h3 Bh5 13. g4 Bg6 14. Rd1 Qc7 15.
+bxa6 Bc5 16. axb7 Rb8 17. Bb5+ Ke7 18. g5 Nxe4 19. Nxe4 Bxe4 20. Rd7+ Qxd7 21.
+Bxd7 Kxd7 22. Qb5+ Kd6 23. Be3 Bxe3 24. fxe3 Bxb7 25. Qb6+ Kd7 26. Rd1+ Bd5 27.
+Qa7+ Kd6 28. e4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/PH98Zl1m"]
+[Date "2025.09.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Journeytothrpeak96"]
+[Result "1-0"]
+[WhiteElo "2624"]
+[BlackElo "2586"]
+[ECO "B21"]
+[GameId "PH98Zl1m"]
+[UTCDate "2025.09.14"]
+[UTCTime "07:58:11"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2rb1k1/1p2qpp1/p1npp2p/5P1P/3BP3/P7/BP1Q2P1/2RR2K1 w - - 1 23"]
+[Motif "c6-Exchange-Sac"]
+[TriggerMove "23. f6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 O-O 9. Rd1 Ng6 10. Bg5 Qa5 11. Bd2 a6 12. a3 Bxc3 13. Bxc3 Qc7 14. Ba2 d6
+15. Qd2 Rd8 16. h4 Nge5 17. Nd4 Bd7 18. Rac1 Be8 19. h5 h6 20. f4 Nxd4 21. Bxd4
+Nc6 22. f5 Qe7 23. f6 gxf6 24. Rxc6 bxc6 25. Qxh6 e5 26. Rd3 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/voCmCR0Y"]
+[Date "2025.09.04"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Itsnotjusagame"]
+[Result "1-0"]
+[WhiteElo "2739"]
+[BlackElo "2696"]
+[ECO "B21"]
+[GameId "voCmCR0Y"]
+[UTCDate "2025.09.04"]
+[UTCTime "08:48:52"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "3qkb1r/1r1npppp/3p4/3n4/4P3/1Q2BP2/P4P1P/1R3RK1 w k - 0 17"]
+[Motif "File-Infiltration"]
+[TriggerMove "17. Qxb7"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. b4
+Bg4 9. b5 Bxf3 10. gxf3 Ne5 11. bxa6 Nxc4 12. axb7 Ra7 13. Qb3 Nb6 14. Be3 Rxb7
+15. Rab1 Nfd7 16. Nd5 Nxd5 17. Qxb7 Nxe3 18. Rfc1 Nc5 19. Rxc5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/2Es3nY4n"]
+[Date "2025.08.17"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "drawingchest"]
+[Result "1-0"]
+[WhiteElo "2661"]
+[BlackElo "2640"]
+[ECO "B21"]
+[GameId "2Es3nY4n"]
+[UTCDate "2025.08.17"]
+[UTCTime "10:40:45"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[BlackTitle "FM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "2rqk2r/4bpp1/p1npp1np/1p6/3NP3/1B2B3/PP3PPP/R2Q1RK1 w k - 2 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Nxe6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Nc6 7. O-O Nge7 8.
+Bg5 h6 9. Be3 Ng6 10. Bb3 d6 11. Na4 b5 12. Nb6 Rb8 13. Nxc8 Rxc8 14. Nd4 Be7
+15. Nxe6 fxe6 16. Qh5 Bf6 17. Qxg6+ Ke7 18. Rad1 Ne5 19. Qg3 Nc4 20. Bf4 Rc6
+21. Bxc4 bxc4 22. e5 Bg5 23. exd6+ Kd7 24. Qe3 Bxf4 25. Qa7+ Ke8 26. Qxg7 Bxh2+
+27. Kh1 Qh4 28. d7+ Kd8 29. Qxh8+ Kc7 30. d8=Q+ 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/tdMIvHGm"]
+[Date "2025.08.14"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "becoming_principled"]
+[Result "1-0"]
+[WhiteElo "2647"]
+[BlackElo "2601"]
+[ECO "B21"]
+[GameId "tdMIvHGm"]
+[UTCDate "2025.08.14"]
+[UTCTime "06:18:26"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2r2k1/2q1nppp/p1n3b1/1p1B2Q1/P1P5/B4N2/5PPP/R2R2K1 w - - 0 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Bxe7"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nge7 8.
+Qc2 Bxc3 9. bxc3 O-O 10. Rd1 a6 11. a4 Qc7 12. Ba3 d5 13. exd5 exd5 14. Bxd5
+Bf5 15. Qd2 Rfd8 16. c4 Bg6 17. Qg5 b5 18. Bxe7 Nxe7 19. Bxa8 Rxa8 20. axb5
+Qxc4 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/qpetvrsE"]
+[Date "2025.08.07"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "MBA2010"]
+[Result "1-0"]
+[WhiteElo "2621"]
+[BlackElo "2582"]
+[ECO "B21"]
+[GameId "qpetvrsE"]
+[UTCDate "2025.08.07"]
+[UTCTime "08:22:59"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r6k/pb1p1p1N/1p4rQ/4Pp2/7R/2q4P/P4P2/3R1K2 w - - 2 25"]
+[Motif "Tactical-Blow"]
+[TriggerMove "25. Qxg6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nf6 8.
+e5 Ng4 9. Bf4 Bxc3 10. bxc3 Qa5 11. Qe2 O-O 12. h3 Nh6 13. Bxh6 gxh6 14. Rad1
+Kh8 15. Qe3 Rg8 16. Rfe1 Rg7 17. Qxh6 Qxc3 18. Re4 Ne7 19. Bd3 b6 20. Rh4 Nf5
+21. Bxf5 exf5 22. Ng5 Bb7 23. Nxh7 Rxg2+ 24. Kf1 Rg6 25. Qxg6 fxg6 26. Nf6+ Kg7
+27. Rxd7+ Kf8 28. Rh8# 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/4Zevt11V"]
+[Date "2025.07.31"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Kerryxyn"]
+[Result "1-0"]
+[WhiteElo "2619"]
+[BlackElo "2713"]
+[ECO "B21"]
+[GameId "4Zevt11V"]
+[UTCDate "2025.07.31"]
+[UTCTime "04:14:16"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2q1rnk/6pp/p2pQ3/1p3R2/3B4/8/PP4PP/2R3K1 w - - 1 24"]
+[Motif "File-Infiltration, f7-h7-Sacrifice"]
+[TriggerMove "24. Rxf8"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8.
+Bf4 e6 9. Qe2 b5 10. Bb3 Nh5 11. Be3 Be7 12. Rac1 Bd7 13. Nd4 Nxd4 14. Bxd4 Nf6
+15. f4 O-O 16. e5 Ne8 17. f5 exf5 18. e6 Bxe6 19. Bxe6 fxe6 20. Qxe6+ Kh8 21.
+Nd5 Bf6 22. Nxf6 Nxf6 23. Rxf5 Ng8 24. Rxf8 Qxf8 25. Rc7 Nf6 26. Rf7 Qc8 27.
+Rxf6 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/rhlWgqap"]
+[Date "2025.07.24"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "efourwhitewins"]
+[Result "1-0"]
+[WhiteElo "2676"]
+[BlackElo "2761"]
+[ECO "B21"]
+[GameId "rhlWgqap"]
+[UTCDate "2025.07.24"]
+[UTCTime "03:12:50"]
+[WhiteRatingDiff "+7"]
+[BlackRatingDiff "-8"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation"]
+[Termination "Normal"]
+[PuzzleFEN "3q1rk1/ppr1ppb1/1n3npp/3P4/7B/1BN2Q1P/PP3PP1/3RR1K1 w - - 2 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. d6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Nf6 5. Bb5+ Bd7 6. Bc4 dxc3 7. Nxc3 g6 8.
+Nf3 Bg7 9. O-O O-O 10. Re1 Bg4 11. h3 Bxf3 12. Qxf3 Nbd7 13. Bg5 Nb6 14. Bb3
+Rc8 15. Rad1 h6 16. Bh4 Rc7 17. d6 exd6 18. Ne4 g5 19. Rxd6 Nbd7 20. Nxf6+ Bxf6
+21. Bg3 Rc6 22. Qf5 Rxd6 23. Bc2 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/pHKHWsM6"]
+[Date "2025.07.22"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "YEKT-RMH"]
+[Result "1-0"]
+[WhiteElo "2661"]
+[BlackElo "2670"]
+[ECO "B22"]
+[GameId "pHKHWsM6"]
+[UTCDate "2025.07.22"]
+[UTCTime "03:30:49"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-6"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[Termination "Normal"]
+[PuzzleFEN "5bk1/pbq2p1p/1pn1pBp1/4P3/2r1B2Q/2P2N2/P4PPP/3R2K1 w - - 1 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. Ng5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 d6 7. Bc4 Nc6 8. O-O
+Be7 9. Qe2 O-O 10. Nc3 Nxc3 11. bxc3 dxe5 12. dxe5 Qc7 13. Qe4 b6 14. Bg5 Bb7
+15. Bd3 g6 16. Bf6 Rfd8 17. Qe3 Rd5 18. Be4 Rc5 19. Rad1 Rd8 20. Qh6 Bf8 21.
+Qh4 Rxd1 22. Rxd1 Rc4 23. Ng5 h5 24. Qxh5 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/iwzBXeb3"]
+[Date "2025.06.16"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Arkadiy200000"]
+[Result "1-0"]
+[WhiteElo "2599"]
+[BlackElo "2635"]
+[ECO "B21"]
+[GameId "iwzBXeb3"]
+[UTCDate "2025.06.16"]
+[UTCTime "10:41:31"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-7"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation"]
+[Termination "Normal"]
+[PuzzleFEN "r1b1k2r/pp3ppp/2n2n2/4q3/3N4/2B5/PP2QPPP/R3KB1R w KQkq - 3 12"]
+[Motif "Tactical-Blow"]
+[TriggerMove "12. Qxe5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 e5 6. Nf3 Nc6 7. Nc3 Bb4 8.
+Bd2 Bxc3 9. Bxc3 exd4 10. Nxd4 Nf6 11. Qe2+ Qe5 12. Qxe5+ Nxe5 13. Nb5 O-O 14.
+Bxe5 Re8 15. f4 Ng4 16. Nc7 1-0
+
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/J6RBC8LT"]
+[Date "2025.06.07"]
+[Round "-"]
+[White "MassterofMayhem"]
+[Black "Alyosha1991"]
+[Result "1-0"]
+[WhiteElo "2674"]
+[BlackElo "2814"]
+[ECO "B21"]
+[GameId "J6RBC8LT"]
+[UTCDate "2025.06.07"]
+[UTCTime "21:27:22"]
+[WhiteRatingDiff "+8"]
+[BlackRatingDiff "-8"]
+[WhiteTitle "IM"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[Termination "Normal"]
+[PuzzleFEN "r2qkb1r/3p1pp1/p3p2p/np1P1n2/8/2N1BN2/PP3PPP/R2QR1K1 w kq - 1 14"]
+[Motif "File-Infiltration, e5-Break-Attack"]
+[TriggerMove "14. dxe6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 h6 9. Be3 b5 10. Bb3 Bb7 11. Re1 Na5 12. Bd5 Bxd5 13. exd5 Nf5 14. dxe6
+fxe6 15. Ne5 Nxe3 16. Qh5+ Ke7 17. Qf7+ Kd6 18. Rad1+ Nxd1 19. Rxd1+ Kc5 20.
+Nxd7+ Kb4 21. Qxe6 Nc4 22. Qe1 Qe8 23. Nd5+ Ka4 24. N7b6+ Nxb6 25. Nxb6# 1-0
+
+[Event "Gareyev Blindfold Simul"]
+[Site "Las Vegas USA"]
+[Date "2016.12.03"]
+[Round "1.15"]
+[White "Gareev, T"]
+[Black "White, Scott"]
+[Result "1-0"]
+[WhiteElo "2618"]
+[ECO "B21"]
+[PuzzleFEN "3R1rkn/5ppp/5b2/1p2Bq1P/2p5/5N2/1P3PP1/4R1K1 w - - 0 26"]
+[Motif "File-Infiltration"]
+[TriggerMove "26. Rxf8+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Bc4 Nc6 5. Nf3 e6 6. Nxc3 a6 7. Bf4 Nge7 8.
+O-O Ng6 9. Bg3 b5 10. Bb3 Be7 11. Nd5 exd5 12. exd5 O-O 13. dxc6 dxc6 14. Qc2
+Qb6 15. h4 c5 16. Bd5 Bb7 17. Bxb7 Qxb7 18. h5 Nh8 19. Rfe1 Rad8 20. a4 c4 21.
+axb5 axb5 22. Qf5 Bf6 23. Be5 Qd5 24. Rad1 Qe6 25. Rxd8 Qxf5 26. Rxf8+ Kxf8 27.
+Bd6+ Be7 28. Rxe7 Qd3 29. Re6+ 1-0
+
+[Event "Titled Tuesday 10th Nov"]
+[Site "chess.com INT"]
+[Date "2020.11.10"]
+[Round "2"]
+[White "Jobava, Ba"]
+[Black "Jakubowski, K"]
+[Result "1-0"]
+[WhiteElo "2603"]
+[BlackElo "2497"]
+[ECO "B21"]
+[PuzzleFEN "1q2kb1r/rb1n1ppp/p2p4/3Bn3/Q2NPB2/8/PP3PPP/2R1R1K1 w k - 1 17"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "17. Bxe5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O d6 8. Re1
+Qc7 9. Bf4 Ne5 10. Bb3 Nf6 11. Rc1 Qb8 12. Na4 Nfd7 13. Nd4 b5 14. Bxe6 bxa4
+15. Bd5 Bb7 16. Qxa4 Ra7 17. Bxe5 dxe5 18. Bxf7+ Kd8 19. Nf5 g6 20. Qa5+ 1-0
+
+[Event "Titled Tue 13th Dec Early"]
+[Site "chess.com INT"]
+[Date "2022.12.13"]
+[Round "8"]
+[White "Lenderman, A"]
+[Black "Morefield, Jason"]
+[Result "1-0"]
+[WhiteElo "2570"]
+[BlackElo "2238"]
+[ECO "B21"]
+[PuzzleFEN "r4rk1/ppq2pb1/2n1p1pp/4P3/4N2Q/2B5/PP3PPP/4RRK1 w - - 2 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Nf6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. cxd4 d6 7. Bc4 dxe5 8.
+dxe5 Be6 9. O-O g6 10. Qe2 Qa5 11. Bd2 Qb6 12. Nc3 Nxc3 13. Bxc3 Bxc4 14. Qxc4
+e6 15. Ng5 Bg7 16. Rae1 O-O 17. Qh4 h6 18. Ne4 Qc7 19. Nf6+ Kh8 20. Bd2 h5 21.
+Re4 Ne7 22. g4 Rad8 23. gxh5 Nf5 24. hxg6+ Nxh4 25. Rxh4+ Bh6 26. Bxh6 Rd4 27.
+g7# 1-0
+
+[Event "Titled Tue 23rd Aug Early"]
+[Site "chess.com INT"]
+[Date "2022.08.23"]
+[Round "2"]
+[White "Lenderman, A"]
+[Black "Jia, H"]
+[Result "1-0"]
+[WhiteElo "2535"]
+[BlackElo "2331"]
+[ECO "B21"]
+[PuzzleFEN "2rqk1nr/4bppp/Q3p3/4p1B1/8/2N2P2/PP3P1P/R3K2R w KQk - 2 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Rd1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. e5 Bg4 8. Qb3
+e6 9. Qxb7 Na5 10. Qb4 Bxf3 11. gxf3 Nxc4 12. Qxc4 Rc8 13. Qxa6 dxe5 14. Bg5
+Be7 15. Rd1 Qc7 16. Bxe7 Nxe7 17. Nb5 Qc6 18. Nd6+ Kf8 19. Nxc8 1-0
+
+[Event "Titled Arena May 8th 2021"]
+[Site "lichess.org INT"]
+[Date "2021.05.08"]
+[Round "?"]
+[White "Mosadeghpour, Masoud"]
+[Black "Jones, G"]
+[Result "1-0"]
+[WhiteElo "2486"]
+[BlackElo "2677"]
+[ECO "B21"]
+[PuzzleFEN "2rqr1k1/pp1bppbp/5np1/3P1nB1/3N4/1BN2Q1P/PP2RPP1/4R1K1 w - - 17 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Nxf5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 g6 4. Nf3 Bg7 5. Bc4 d5 6. exd5 dxc3 7. Nxc3 Nf6 8.
+O-O O-O 9. h3 Nbd7 10. Re1 Nb6 11. Bb3 Re8 12. Bg5 Bf5 13. Nd4 Bd7 14. Rc1 Rc8
+15. Qf3 Nc4 16. Re2 Nd6 17. Rce1 Nf5 18. Nxf5 Bxf5 19. g4 Bd7 20. d6 Bc6 21.
+dxe7 Bxf3 22. exd8=Q Rexd8 23. Re3 Bd5 24. Nxd5 Nxd5 25. Bxd5 1-0
+
+[Event "JUG-chT"]
+[Site "Niksic"]
+[Date "1996.??.??"]
+[Round "?"]
+[White "Ristic, Nenad"]
+[Black "Mitrovic, Petar"]
+[Result "1-0"]
+[WhiteElo "2445"]
+[BlackElo "2385"]
+[ECO "B21"]
+[PuzzleFEN "r1q1k2r/1n3pbp/p2Bp1p1/1N1n4/8/5Q2/PP3PPP/3RK1NR w Kkq - 0 20"]
+[Motif "Tactical-Blow"]
+[TriggerMove "20. Nc7+"]
+
+1. d4 c5 2. e4 cxd4 3. c3 d5 4. exd5 Nf6 5. Bb5+ Bd7 6. Bc4 dxc3 7. Nxc3 g6 8.
+Qb3 Na6 9. d6 e6 10. Qxb7 Nc5 11. Qf3 Bxd6 12. Bh6 Bf8 13. Bf4 Bg7 14. Bc7 Qc8
+15. Bd6 Nb7 16. Ba6 Bc6 17. Bb5 Bxb5 18. Nxb5 Nd5 19. Rd1 a6 20. Nc7+ Nxc7 21.
+Qc6+ Qd7 22. Qxb7 Rc8 23. Be5 Bxe5 24. Rxd7 Kxd7 25. Nf3 Bd6 26. O-O Rb8 27.
+Qe4 Rxb2 28. Qd4 1-0
+
+[Event "Titled Tuesday 6th July"]
+[Site "chess.com INT"]
+[Date "2021.07.06"]
+[Round "2"]
+[White "Dmitrenko, V"]
+[Black "Zaksaite, S"]
+[Result "1-0"]
+[WhiteElo "2444"]
+[BlackElo "2202"]
+[ECO "B21"]
+[PuzzleFEN "2rq1rk1/p2bbppp/1p2pn2/3PB3/2P5/3B1N2/P3QPPP/2R2RK1 w - - 3 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. d6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. cxd4 e6 6. Nc3 Nxc3 7. bxc3 Qc7 8.
+Bb2 d6 9. exd6 Bxd6 10. Nf3 Nd7 11. Bd3 Nf6 12. Qe2 O-O 13. O-O Bd7 14. c4 b6
+15. Rac1 Rac8 16. d5 Be7 17. Be5 Qd8 18. d6 1-0
+
+[Event "Titled Tue 30th Apr Early"]
+[Site "chess.com INT"]
+[Date "2024.04.30"]
+[Round "6"]
+[White "Alikhanov, F"]
+[Black "Wueest, A"]
+[Result "1-0"]
+[WhiteElo "2434"]
+[BlackElo "2234"]
+[ECO "B21"]
+[PuzzleFEN "r3k1nr/1b3ppp/pq1pp3/1Nb1N3/4P3/1P6/1P2QPPP/R1BR2K1 w kq - 1 14"]
+[Motif "Tactical-Blow"]
+[TriggerMove "14. Nxd6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 b5 7. Bb3 Nc6 8. O-O
+Na5 9. Qe2 Nxb3 10. axb3 Bb7 11. Rd1 Bc5 12. Ne5 d6 13. Nxb5 Qb6 14. Nxd6+ Bxd6
+15. Nc4 Qc7 16. Nxd6+ Kf8 17. Bf4 Nf6 18. Rac1 Qe7 19. Nf5 exf5 20. Bd6 Qxd6
+21. Rxd6 Bxe4 22. f3 Bb7 23. Rc7 Rb8 24. Qe7+ Kg8 25. Qxf7# 1-0
+
+[Event "Titled Tue 11th Feb Early"]
+[Site "chess.com INT"]
+[Date "2025.02.11"]
+[Round "2"]
+[White "Alikhanov, F"]
+[Black "Lenoir Ibacache, G"]
+[Result "1-0"]
+[WhiteElo "2434"]
+[BlackElo "2194"]
+[ECO "B21"]
+[PuzzleFEN "r2q1rk1/1p1bbp1p/p1npp1pP/4n3/4PB2/1BN2N2/PP1Q1PP1/1K1R3R w - - 4 15"]
+[Motif "File-Infiltration"]
+[TriggerMove "15. Bxe5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Ne7 6. Bc4 Ng6 7. h4 d6 8. h5
+Ne5 9. Bb3 Nbc6 10. Bf4 Be7 11. h6 g6 12. Qd2 a6 13. O-O-O Bd7 14. Kb1 O-O 15.
+Bxe5 dxe5 16. Qxd7 Qa5 17. Qxb7 Rfc8 18. Qd7 Bb4 19. Bxe6 fxe6 20. Qxe6+ Kf8
+21. Rd7 Ne7 22. Ng5 Ke8 23. Rhd1 1-0
+
+[Event "PAB Romania Open 2012"]
+[Site "Arad ROU"]
+[Date "2012.07.29"]
+[Round "4.2"]
+[White "Battaglini, G"]
+[Black "Nanu, C"]
+[Result "1-0"]
+[WhiteElo "2419"]
+[BlackElo "2528"]
+[ECO "B21"]
+[PuzzleFEN "2r1r1k1/ppq3pp/3b4/4N3/2bBQ3/P2R4/1P4PP/5RK1 w - - 3 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. Rh3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. cxd4 Nc6 6. Nc3 e6 7. f4 d6 8. Nf3
+dxe5 9. fxe5 Bb4 10. Qd3 f6 11. exf6 Nxf6 12. Be2 e5 13. Nxe5 Nxd4 14. Be3 Nxe2
+15. Qxe2 O-O 16. O-O Be6 17. a3 Bd6 18. Bd4 Re8 19. Rad1 Rc8 20. Ne4 Nxe4 21.
+Qxe4 Qc7 22. Rd3 Bc4 23. Rh3 h6 24. Rxh6 gxh6 25. Qg6+ Qg7 26. Qxg7+ Kxg7 27.
+Nxc4+ 1-0
+
+[Event "Tula GM 2018"]
+[Site "Tula RUS"]
+[Date "2018.04.09"]
+[Round "1"]
+[White "Ismayilov, Ganjali"]
+[Black "Ponomarenko, Vi"]
+[Result "1-0"]
+[WhiteElo "2406"]
+[BlackElo "2183"]
+[ECO "B21"]
+[PuzzleFEN "r2qkb1r/p5pp/n3pn2/8/1p6/4B3/PP2NPPP/R2QK1NR w KQkq - 0 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. Qa4+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Nf6 5. Bb5+ Bd7 6. Bc4 b5 7. Bb3 dxc3 8.
+Nxc3 b4 9. Nce2 Na6 10. Be3 e6 11. dxe6 Bxe6 12. Bxe6 fxe6 13. Qa4+ Qd7 14.
+Qxa6 Nd5 15. Rd1 Bd6 16. Nf3 O-O 17. O-O 1-0
+
+[Event "Titled Tue 15th Oct Early"]
+[Site "chess.com INT"]
+[Date "2024.10.15"]
+[Round "11"]
+[White "Weishaeutel, Moritz"]
+[Black "Timerkhanov, Alexander"]
+[Result "1-0"]
+[WhiteElo "2401"]
+[BlackElo "2283"]
+[ECO "B21"]
+[PuzzleFEN "3k2r1/1p2bpNp/p2pb3/2rNn3/4P3/1B6/PP3PPP/3RR1K1 w - - 4 20"]
+[Motif "Tactical-Blow"]
+[TriggerMove "20. Nxe6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Ne7 7. O-O Ng6 8.
+Re1 d6 9. Ng5 Be7 10. Qh5 Qa5 11. Nxe6 Qxh5 12. Nxg7+ Kd8 13. Nxh5 Be6 14. Nd5
+Nd7 15. Be3 Rc8 16. Bb3 Nc5 17. Bxc5 Rxc5 18. Rad1 Ne5 19. Ng7 Rg8 20. Nxe6+
+fxe6 21. Nf4 Nf3+ 22. Kh1 Nxe1 23. Nxe6+ Kc8 24. Nxc5 Rf8 25. Ne6 1-0
+
+[Event "Titled Tue 10th Sep Early"]
+[Site "chess.com INT"]
+[Date "2024.09.10"]
+[Round "4"]
+[White "Weishaeutel, Moritz"]
+[Black "Grot, Blazej"]
+[Result "1-0"]
+[WhiteElo "2401"]
+[BlackElo "2190"]
+[ECO "B21"]
+[PuzzleFEN "3r2k1/p4ppp/1p1qn3/3pQ3/3r4/2NR2P1/PP3PP1/4R1K1 w - - 0 28"]
+[Motif "File-Infiltration"]
+[TriggerMove "28. Qxd6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 d6 7. Bc4 Be7 8. O-O
+O-O 9. Qe2 b6 10. Rd1 Bb7 11. Bxd5 exd5 12. Nc3 Na6 13. Bf4 Nc7 14. Rac1 Ne6
+15. Bg3 Qd7 16. exd6 Bxd6 17. Ne5 Qe7 18. Nb5 Bb8 19. Nc6 Bxc6 20. Rxc6 Qd7 21.
+Rcc1 Bxg3 22. hxg3 Rfc8 23. Nc3 Rc4 24. Qe5 Rac8 25. Rb1 Rd8 26. Rd3 Qd6 27.
+Re1 Rxd4 28. Qxd6 Rxd3 29. Qxd8+ Nxd8 30. Re8# 1-0
+
+[Event "Titled Tue 6th Aug Early"]
+[Site "chess.com INT"]
+[Date "2024.08.06"]
+[Round "5"]
+[White "Weishaeutel, Moritz"]
+[Black "Barp, Alberto"]
+[Result "1-0"]
+[WhiteElo "2400"]
+[BlackElo "2452"]
+[ECO "B21"]
+[PuzzleFEN "6k1/4p1bp/p2p4/1P1n4/2Q5/1P2q2P/P5P1/5RK1 w - - 0 25"]
+[Motif "Tactical-Blow"]
+[TriggerMove "25. Kh1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. Nf3 d6 6. h3 g6 7. O-O Bg7 8. c4
+Nf6 9. Nc3 O-O 10. Be3 Be6 11. Ng5 Ne5 12. f4 Nxd3 13. Qxd3 Rc8 14. Nxe6 fxe6
+15. Rad1 a6 16. f5 gxf5 17. exf5 Qd7 18. fxe6 Qxe6 19. b3 b5 20. cxb5 Rxc3 21.
+Qxc3 Nd5 22. Rxf8+ Kxf8 23. Rf1+ Kg8 24. Qc4 Qxe3+ 25. Kh1 Qc5 26. Qxc5 dxc5
+27. bxa6 Nc7 28. a7 c4 29. bxc4 Bd4 30. Rb1 1-0
+
+[Event "Titled Tue 8th Feb Late"]
+[Site "chess.com INT"]
+[Date "2022.02.08"]
+[Round "1"]
+[White "Plotkin, Mark"]
+[Black "Garagulya, K"]
+[Result "1-0"]
+[WhiteElo "2400"]
+[BlackElo "2389"]
+[ECO "B21"]
+[PuzzleFEN "r2r2k1/1b1qbppp/p3pn2/1p2B3/3P4/3B4/PP2NPPP/2RQR1K1 w - - 1 17"]
+[Motif "File-Infiltration"]
+[TriggerMove "17. Rc7"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nf6 6. Nf3 e6 7. Nc3 Qd6 8.
+Bd3 Nc6 9. O-O a6 10. Bg5 Be7 11. Re1 O-O 12. Rc1 Rd8 13. Ne2 b5 14. Bf4 Qd7
+15. Ne5 Nxe5 16. Bxe5 Bb7 17. Rc7 Qd5 18. Nf4 Qxa2 19. Rxe7 Bc6 20. Bxf6 gxf6
+21. Qh5 1-0
+
+[Event "Titled Tue 27th Aug Early"]
+[Site "chess.com INT"]
+[Date "2024.08.27"]
+[Round "8"]
+[White "Weishaeutel, Moritz"]
+[Black "Vivaan Vishal Shah"]
+[Result "1-0"]
+[WhiteElo "2400"]
+[BlackElo "2186"]
+[ECO "B21"]
+[PuzzleFEN "r3k2r/pp4pp/2n1p3/5q2/4n3/2BQ4/PP3PPP/3RKB1R w Kkq - 8 17"]
+[Motif "File-Infiltration"]
+[TriggerMove "17. Qd7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nc6 4. cxd4 d5 5. exd5 Qxd5 6. Nf3 e5 7. Nc3 Bb4 8.
+Bd2 Bxc3 9. Bxc3 exd4 10. Nxd4 Nf6 11. Qe2+ Be6 12. Nxe6 fxe6 13. Rd1 Qf5 14.
+Qb5 Qe4+ 15. Qe2 Qf5 16. Qd3 Ne4 17. Qd7+ Kf8 18. Qxg7+ Ke8 19. Qxh8+ 1-0
+
+[Event "Titled Tue 30th May Early"]
+[Site "chess.com INT"]
+[Date "2023.05.30"]
+[Round "11"]
+[White "Ambartsumova, K"]
+[Black "Fiedorek, Michal"]
+[Result "1-0"]
+[WhiteElo "2393"]
+[BlackElo "2333"]
+[ECO "B21"]
+[PuzzleFEN "2rn1r1k/1pN1bp1p/1Bb3p1/4p3/1PB5/P4P2/4K1PP/2RR4 w - - 0 22"]
+[Motif "File-Infiltration"]
+[TriggerMove "22. b5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 Nf6 7. e5 dxe5 8.
+Qxd8+ Nxd8 9. Nb5 Rb8 10. Nxe5 e6 11. Be3 Bb4+ 12. Ke2 O-O 13. a3 Be7 14. Bxa7
+Ra8 15. Bb6 Nd7 16. Nxd7 Bxd7 17. Rhd1 Bc6 18. f3 e5 19. Nc7 Rc8 20. Rac1 Kh8
+21. b4 g6 22. b5 Be8 23. a4 Kg7 24. Nxe8+ Rxe8 25. Rd7 1-0
+
+[Event "Titled Tue 11th Jul Early"]
+[Site "chess.com INT"]
+[Date "2023.07.11"]
+[Round "7"]
+[White "Ezat, M"]
+[Black "Kopczynski, M"]
+[Result "1-0"]
+[WhiteElo "2383"]
+[BlackElo "2225"]
+[ECO "B21"]
+[PuzzleFEN "r4rk1/pp2nppp/2n1p3/3q3b/3P4/2P2N1P/P3BPP1/1RBQ1RK1 w - - 3 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. Rb5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. Nf3 Nc6 6. cxd4 Bg4 7. Be2 e6 8.
+Nc3 Bb4 9. O-O Bxc3 10. bxc3 Nge7 11. h3 Bh5 12. Rb1 O-O 13. Rb5 Bxf3 14. Rxd5
+Bxd5 15. Ba3 Bxa2 16. c4 Rfd8 17. Qc2 Bxc4 18. Qxc4 Rxd4 19. Qb3 b6 20. Bf3
+Rad8 21. Qc2 Rd3 22. Ra1 Rxa3 23. Rxa3 Nd4 24. Rd3 e5 25. Qc7 Re8 26. Qxe5 1-0
+
+[Event "30th ChessOrg Open 2014"]
+[Site "Bad Woerishofen GER"]
+[Date "2014.03.23"]
+[Round "6.9"]
+[White "Pirrot, D"]
+[Black "Zuse, KP"]
+[Result "1-0"]
+[WhiteElo "2379"]
+[BlackElo "2262"]
+[ECO "B21"]
+[PuzzleFEN "r1bqk1n1/4npbr/p2p3p/1p1P2p1/Q7/5N2/PPBB1PPP/2R1R1K1 w q - 0 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. Qa3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 a6 6. Bc4 e6 7. O-O Qc7 8.
+Nd5 exd5 9. exd5 Nce7 10. Bb3 d6 11. Re1 h6 12. Qd4 Rh7 13. Bd2 g5 14. Rac1 Qd8
+15. Bc2 Bg7 16. Qa4+ b5 17. Qa3 Rh8 18. Ba5 Qd7 19. Bd3 Kf8 20. Rc7 Qg4 21.
+Qxd6 Bf6 22. Rexe7 Bxe7 23. Rxe7 Qf4 24. Re8+ Kg7 25. Qf8+ 1-0
+
+[Event "Titled Tuesday 25th Jan"]
+[Site "chess.com INT"]
+[Date "2022.01.25"]
+[Round "2"]
+[White "Skytte, R"]
+[Black "Mekhane, Adam"]
+[Result "1-0"]
+[WhiteElo "2376"]
+[BlackElo "2316"]
+[ECO "B21"]
+[PuzzleFEN "k5nr/pp3p1p/2B3p1/8/5p2/5P2/P2K1P1P/nR6 w - - 0 21"]
+[Motif "File-Infiltration"]
+[TriggerMove "21. Rxb7"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3 Bg4 7. Nc3 Bxf3 8.
+gxf3 Qxd4 9. Qxd4 Nxd4 10. Nb5 Nc2+ 11. Kd1 Nxa1 12. Nc7+ Kd7 13. Nxa8 g6 14.
+Bf4 Bg7 15. Bb5+ Kc8 16. Kd2 Bxb2 17. Rb1 e5 18. Rxb2 exf4 19. Rb1 Kb8 20. Bc6
+Kxa8 21. Rxb7 a5 22. Rxf7+ Kb8 23. Rf8+ Kc7 24. Bd5 Kd6 25. Bxg8 Ke7 26. Rb8 a4
+27. Kc1 a3 28. Kb1 Nb3 29. axb3 1-0
+
+[Event "Titled Tue 14th Nov Early"]
+[Site "chess.com INT"]
+[Date "2023.11.14"]
+[Round "11"]
+[White "Ezat, M"]
+[Black "Burmakin, E"]
+[Result "1-0"]
+[WhiteElo "2371"]
+[BlackElo "2166"]
+[ECO "B21"]
+[PuzzleFEN "r1b1kb1r/1p1qnp1p/p2p2p1/3P4/2BN1Bn1/6P1/PP2QP1P/2R2RK1 w kq - 0 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Nb5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 Nf6 7. O-O Qc7 8.
+Qe2 Ng4 9. g3 a6 10. Nd5 exd5 11. exd5+ Ne7 12. Bf4 d6 13. Rac1 Qd7 14. Nd4 g6
+15. Nb5 Kd8 16. Nxd6 Bg7 17. Nxf7+ Ke8 18. d6 Bf6 19. Nxh8 Bxh8 20. Rfe1 Bf6
+21. dxe7 Bxe7 22. Bg5 b5 23. Qxe7+ Qxe7 24. Rxe7+ Kf8 25. Bd5 Rb8 26. Rf7+ 1-0
+
+[Event "7th Lublin Union Rapid"]
+[Site "Lublin POL"]
+[Date "2015.06.26"]
+[Round "7.3"]
+[White "Stoma, P"]
+[Black "Ksieski, Z"]
+[Result "1-0"]
+[WhiteElo "2359"]
+[BlackElo "2348"]
+[ECO "B21"]
+[PuzzleFEN "r2q1rk1/pp3ppp/3Nb3/4b3/1n2B3/4B3/PP3PPP/R2Q1RK1 w - - 5 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Qh5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. cxd4 d6 6. Nf3 Nc6 7. Be2 dxe5 8.
+Nxe5 e6 9. O-O Bd6 10. Nc4 Be7 11. Nc3 O-O 12. Bf3 Bf6 13. Be3 Nde7 14. d5 exd5
+15. Nxd5 Nxd5 16. Bxd5 Nb4 17. Be4 Be6 18. Nd6 Be5 19. Qh5 f5 20. Nxf5 g6 21.
+Nh6+ 1-0
+
+[Event "Titled Tue 17th May Early"]
+[Site "chess.com INT"]
+[Date "2022.05.17"]
+[Round "1"]
+[White "Skytte, R"]
+[Black "Ahn, Hongjin"]
+[Result "1-0"]
+[WhiteElo "2357"]
+[BlackElo "2303"]
+[ECO "B21"]
+[PuzzleFEN "r3rb2/pp1k1ppp/8/1N1p4/2n5/P3B3/1P1R1PPP/3R2K1 w - - 3 23"]
+[Motif "File-Infiltration"]
+[TriggerMove "23. Rxd5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 d6 6. Bc4 Nb6 7. Bb3 Nc6 8. cxd4
+dxe5 9. d5 Na5 10. Nc3 Nxb3 11. Qxb3 e6 12. Nxe5 exd5 13. O-O Bd6 14. Qb5+ Bd7
+15. Nxd7 Qxd7 16. Re1+ Be7 17. Be3 Qxb5 18. Nxb5 Kd7 19. Rad1 Bb4 20. Re2 Rhe8
+21. a3 Bf8 22. Red2 Nc4 23. Rxd5+ Kc6 24. Rf5 Nxe3 25. fxe3 f6 26. Rc1+ Kb6 27.
+Nc7 Rac8 28. Rb5# 1-0
+
+[Event "Titled Tuesday 31st Aug"]
+[Site "chess.com INT"]
+[Date "2021.08.31"]
+[Round "5"]
+[White "Mezentsev, Iv"]
+[Black "Nurmanova, Alua"]
+[Result "1-0"]
+[WhiteElo "2354"]
+[BlackElo "2221"]
+[ECO "B21"]
+[PuzzleFEN "1rb1k2r/1q2bpp1/pN1pp1np/8/1n2P3/1B2BN2/4QPPP/2RR2K1 w k - 2 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Ba4+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Nc6 7. O-O Nge7 8.
+Qe2 Ng6 9. Rd1 d6 10. Bg5 Qa5 11. a3 b5 12. b4 Qc7 13. Bb3 h6 14. Be3 Be7 15.
+Rac1 Qb7 16. a4 bxa4 17. Nxa4 Nxb4 18. Nb6 Rb8 19. Ba4+ Kf8 20. Qc4 d5 21.
+Qxc8+ Rxc8 22. Rxc8+ Qxc8 23. Nxc8 dxe4 24. Nxe7 Kxe7 25. Bc5+ Kf6 26. Nd2 Nd5
+27. Nxe4+ Ke5 28. Bc2 f5 29. Bd6# 1-0
+
+[Event "Open"]
+[Site "Zadar CRO"]
+[Date "1999.12.14"]
+[Round "2"]
+[White "Zelic, Ml"]
+[Black "Ljubas, A"]
+[Result "1-0"]
+[WhiteElo "2353"]
+[BlackElo "2188"]
+[ECO "B21"]
+[PuzzleFEN "r6r/3bk1p1/p2ppbqp/1p2n3/4N3/1B2B2Q/PP4PP/2R2RK1 w - - 4 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. Nxd6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 d6 5. Bc4 Nc6 6. Nf3 e6 7. O-O a6 8. Qe2
+Nge7 9. Bg5 Qc7 10. Rac1 h6 11. Be3 b5 12. Bb3 Qb8 13. Nd4 Nxd4 14. Bxd4 Nc6
+15. Be3 Bd7 16. f4 Be7 17. f5 Bf6 18. fxe6 fxe6 19. Qh5+ Ke7 20. e5 Nxe5 21.
+Ne4 Qe8 22. Qh3 Qg6 23. Nxd6 Kxd6 24. Rfd1+ Ke7 25. Rxd7+ Nxd7 26. Qxe6+ Kd8
+27. Bb6+ Nxb6 28. Qxb6+ Ke8 29. Qe6+ Kf8 30. Qd6+ 1-0
+
+[Event "4th Open"]
+[Site "Varna BUL"]
+[Date "2010.06.19"]
+[Round "8"]
+[White "Dimitrov, Pa"]
+[Black "Parligras, M"]
+[Result "1-0"]
+[WhiteElo "2351"]
+[BlackElo "2565"]
+[ECO "B21"]
+[PuzzleFEN "3qk2r/1b1rbppp/p1npp2n/1p2P3/5B2/1BN2N2/PP2QPPP/2RR2K1 w k - 1 14"]
+[Motif "Tactical-Blow"]
+[TriggerMove "14. exd6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 d6 6. Bc4 a6 7. O-O Nc6 8. Qe2
+b5 9. Bb3 Ra7 10. Rd1 Rd7 11. Bf4 Be7 12. Rac1 Bb7 13. e5 Nh6 14. exd6 Bxd6 15.
+Bxd6 Rxd6 16. Ne4 Rxd1+ 17. Rxd1 Qe7 18. Nd6+ Kf8 19. Ne5 Nxe5 20. Qxe5 Bd5 21.
+Rc1 Qf6 22. Nf5 1-0
+
+[Event "Titled Tue 12th Dec Early"]
+[Site "chess.com INT"]
+[Date "2023.12.12"]
+[Round "5"]
+[White "Becerra, J"]
+[Black "Kuchava, A"]
+[Result "1-0"]
+[WhiteElo "2351"]
+[BlackElo "2101"]
+[ECO "B21"]
+[PuzzleFEN "r2qkb1r/pQ2ppp1/8/n2pP3/3P1Pbp/2P3N1/P5PP/R1B1KB1R w KQkq - 1 13"]
+[Motif "File-Infiltration"]
+[TriggerMove "13. Bb5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. cxd4 Nc6 6. Nc3 Nxc3 7. bxc3 d5 8.
+f4 Bf5 9. Ne2 h5 10. Ng3 Bg4 11. Qb3 h4 12. Qxb7 Na5 13. Bb5+ Bd7 14. Bxd7+
+Qxd7 15. Qxa8+ Qd8 16. Qxd8+ Kxd8 17. Ne2 e6 18. Be3 Nc4 19. Kf2 Ba3 20. Rab1
+Kc7 21. Rb3 a5 22. Rhb1 Kc6 23. Bc1 Bxc1 24. Nxc1 a4 25. Rb7 h3 26. g3 f6 27.
+Nd3 Nd2 28. R1b6# 1-0
+
+[Event "42nd Tenkes Cup 2018"]
+[Site "Harkany HUN"]
+[Date "2018.11.24"]
+[Round "3.2"]
+[White "Mrazek, L"]
+[Black "Rigo, Ja"]
+[Result "1-0"]
+[WhiteElo "2347"]
+[BlackElo "2247"]
+[ECO "B21"]
+[PuzzleFEN "2r1r1k1/1b3ppp/p7/1p2q3/nP2N3/2P1Q2P/P1B2PP1/R3R1K1 w - - 1 24"]
+[Motif "Tactical-Blow"]
+[TriggerMove "24. Nd6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. Qxd4 dxe4 5. Qxe4 Nf6 6. Bb5+ Nbd7 7. Qe2 a6 8.
+Ba4 b5 9. Bc2 Bb7 10. Nf3 e6 11. O-O Bd6 12. Nd4 Qc7 13. h3 O-O 14. Bg5 Bf4 15.
+Bxf4 Qxf4 16. Nd2 e5 17. Nf5 e4 18. Ng3 Rfe8 19. Qe3 Qe5 20. Rfe1 Nc5 21. b4
+Na4 22. Ndxe4 Nxe4 23. Nxe4 Rac8 24. Nd6 Qxe3 25. fxe3 Nxc3 26. Nxb7 Rc7 27.
+Nc5 a5 28. a3 axb4 29. axb4 Nd5 30. Bd3 1-0
+
+[Event "ch-CZE"]
+[Site "Ostrava CZE"]
+[Date "2010.05.01"]
+[Round "1"]
+[White "Pisk, P"]
+[Black "Weissmann, L"]
+[Result "1-0"]
+[WhiteElo "2333"]
+[BlackElo "2131"]
+[ECO "B21"]
+[PuzzleFEN "2kr3r/1bqn1p1p/pp2p1p1/6b1/3P1P2/2PB3Q/P2B2PP/4RRK1 w - - 0 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. fxg5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 b6 7. Nc3 Nxc3 8.
+bxc3 Bb7 9. Bd3 Qc7 10. Bd2 d6 11. O-O Nd7 12. Ng5 dxe5 13. Qh5 g6 14. Qh3 Be7
+15. Rae1 a6 16. f4 e4 17. Nxe4 O-O-O 18. Ng5 Bxg5 19. fxg5 Nb8 20. Bf4 Qd7 21.
+Rb1 Nc6 22. Rxb6 e5 23. Rfb1 Qxh3 24. gxh3 exf4 25. Rxb7 Rd7 26. R7b6 Rc7 27.
+Bxa6+ Kd7 28. Bb5 Kd6 29. c4 1-0
+
+[Event "Vezerkepzo Summer IM 2023"]
+[Site "Budapest HUN"]
+[Date "2023.07.15"]
+[Round "5.1"]
+[White "Issa, R"]
+[Black "Kolimar, Kristof Pal"]
+[Result "1-0"]
+[WhiteElo "2329"]
+[BlackElo "2276"]
+[ECO "B21"]
+[PuzzleFEN "2r3k1/p4p1p/1pq1p1pQ/7P/2PPR1P1/5r2/P5K1/2R5 w - - 0 28"]
+[Motif "Tactical-Blow"]
+[TriggerMove "28. hxg6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 d6 7. Nc3 Nxc3 8.
+bxc3 Qc7 9. Bd2 Nd7 10. exd6 Bxd6 11. Bd3 b6 12. O-O Bb7 13. h3 O-O 14. Re1 Bf4
+15. Ng5 g6 16. Rc1 Nf6 17. Ne4 Nxe4 18. Bxe4 Bxd2 19. Qxd2 Rfd8 20. Qh6 Rac8
+21. h4 Bxe4 22. Rxe4 Rd5 23. c4 Rf5 24. g4 Rf3 25. Kg2 Rd3 26. h5 Qc6 27. f3
+Rxf3 28. hxg6 Qxe4 29. Qxh7+ Kf8 30. g7+ Ke7 1-0
+
+[Event "21st Wasselonne Open 2017"]
+[Site "Wasselonne FRA"]
+[Date "2017.08.05"]
+[Round "5.4"]
+[White "Braeuning, R"]
+[Black "Gschnitzer, Adrian"]
+[Result "1-0"]
+[WhiteElo "2326"]
+[BlackElo "2330"]
+[ECO "B21"]
+[PuzzleFEN "r2k1bnr/1p2pppp/4n3/1B6/8/4BP2/PP3P1P/R3K2R w KQ - 4 14"]
+[Motif "File-Infiltration"]
+[TriggerMove "14. Bb6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3 Bg4 7. Nc3 Bxf3 8.
+gxf3 Qxd4 9. Qxd4 Nxd4 10. Nb5 Ne6 11. Nxa7 Rxa7 12. Bb5+ Kd8 13. Be3 Ra8 14.
+Bb6+ Kc8 15. Rc1+ Kb8 16. Bd7 1-0
+
+[Event "4th Penang Heritage City Open"]
+[Site "Penang MAS"]
+[Date "2012.12.12"]
+[Round "3.7"]
+[White "Lim, C"]
+[Black "Sean, W"]
+[Result "1-0"]
+[WhiteElo "2324"]
+[BlackElo "2190"]
+[ECO "B21"]
+[PuzzleFEN "r2r4/pb2qpk1/1p2ppp1/8/2PR3N/4Q2P/PP3PP1/2R3K1 w - - 6 23"]
+[Motif "File-Infiltration"]
+[TriggerMove "23. Nf5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. c4 d6 6. Nc3 Nf6 7. h3 e6 8. Nf3
+Be7 9. O-O O-O 10. Qe2 Ne5 11. Rd1 Qc7 12. Bf4 b6 13. Rac1 Ng6 14. Bxd6 Bxd6
+15. Nb5 Qb8 16. Nxd6 Qxd6 17. e5 Qe7 18. Bxg6 hxg6 19. exf6 gxf6 20. Qe3 Bb7
+21. Rd4 Kg7 22. Nh4 Rfd8 23. Nf5+ gxf5 24. Rh4 1-0
+
+[Event "Titled Tue 6th Aug Late"]
+[Site "chess.com INT"]
+[Date "2024.08.06"]
+[Round "5"]
+[White "Domingo Nunez, Alejandro"]
+[Black "Castro Silva, Moises Antonio"]
+[Result "1-0"]
+[WhiteElo "2318"]
+[BlackElo "2260"]
+[ECO "B21"]
+[PuzzleFEN "r2q1rk1/1p4p1/p2ppbQp/n7/4PP2/2N1B3/PP4PP/R4RK1 w - - 1 17"]
+[Motif "e5-Break-Attack"]
+[TriggerMove "17. e5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 h6 9. Be3 Ng6 10. Bb3 d6 11. Nd4 Be7 12. f4 O-O 13. Qh5 Na5 14. Nxe6 Bxe6
+15. Bxe6 fxe6 16. Qxg6 Bf6 17. e5 Be7 18. Qxe6+ Rf7 19. Rad1 Qc8 20. Qxc8+ Rxc8
+21. e6 Rff8 22. Nd5 Rfe8 23. b3 Bf8 24. f5 Nc6 25. Rc1 Ne5 26. Rxc8 Rxc8 27. e7
+Rc2 28. e8=Q 1-0
+
+[Event "MTO"]
+[Site "Biel SUI"]
+[Date "2001.07.23"]
+[Round "1"]
+[White "Musalov, R"]
+[Black "Costantini, R"]
+[Result "1-0"]
+[WhiteElo "2313"]
+[BlackElo "2287"]
+[ECO "B22"]
+[PuzzleFEN "2r1k2r/1p1q1pp1/p1n1p3/1B1n2Bp/1b1P3Q/2N5/PP2RPPP/2R3K1 w k - 0 19"]
+[Motif "Nd5-Sacrifice"]
+[TriggerMove "19. Nxd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 d6 6. cxd4 Nc6 7. Bc4 Nb6 8. Bb5
+dxe5 9. Nxe5 Bd7 10. Nxd7 Qxd7 11. O-O e6 12. Qg4 Nd5 13. Nc3 Qd8 14. Bg5 h5
+15. Qh4 Qd7 16. Rfe1 Bb4 17. Rac1 Rc8 18. Re2 a6 19. Nxd5 Qxd5 20. Bc4 Qxd4 21.
+Bxe6 fxe6 22. Qxd4 Nxd4 23. Rxc8+ Kf7 24. Rxh8 Nxe2+ 25. Kf1 Nd4 26. Rd8 1-0
+
+[Event "Titled Tue 19th Dec Late"]
+[Site "chess.com INT"]
+[Date "2023.12.19"]
+[Round "10"]
+[White "Domingo Nunez, Alejandro"]
+[Black "Sivakumar, Shaashwath"]
+[Result "1-0"]
+[WhiteElo "2313"]
+[BlackElo "2205"]
+[ECO "B21"]
+[PuzzleFEN "r3k2r/p3q1pp/3bpp2/1b6/6Q1/2P1B3/PP3PPP/R3K2R w KQkq - 0 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. Qh5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 d6 6. Qxd4 e6 7. Nbd2 Nc6 8. Bb5
+Bd7 9. Bxc6 Bxc6 10. Nc4 f6 11. exd6 b5 12. Ne3 Bxd6 13. Qg4 Qe7 14. Nd4 Nxe3
+15. Bxe3 Bd7 16. Nxb5 Bxb5 17. Qh5+ g6 18. Qxb5+ Kf7 19. Rd1 Rhd8 20. O-O Rab8
+21. Qe2 Qc7 22. h3 Qa5 23. b4 Qe5 24. g3 Qxc3 25. Bxa7 Rxb4 26. Qa6 Qe5 27.
+Rfe1 Re4 28. Rxe4 Qxe4 29. Rxd6 Qe1+ 30. Kh2 1-0
+
+[Event "Titled Tuesday 13th Oct"]
+[Site "chess.com INT"]
+[Date "2020.10.13"]
+[Round "10"]
+[White "Khnykin, N"]
+[Black "Rowe, D"]
+[Result "1-0"]
+[WhiteElo "2309"]
+[BlackElo "2157"]
+[ECO "B21"]
+[PuzzleFEN "k2r3r/pp4pp/2q2p2/8/3Q4/2PRn3/P4PPP/2K4R w - - 0 20"]
+[Motif "File-Infiltration"]
+[TriggerMove "20. Qxd8+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3 e5 7. Nc3 Bb4 8.
+Be3 Bg4 9. Be2 exd4 10. Nxd4 Bxe2 11. Qxe2 Nge7 12. O-O-O Bxc3 13. bxc3 O-O-O
+14. Nxc6 Qxc6 15. Qc2 Nd5 16. Qf5+ Kb8 17. Qe5+ Ka8 18. Rd3 f6 19. Qd4 Nxe3 20.
+Qxd8+ 1-0
+
+[Event "51st ch-IND B 2013"]
+[Site "Bhopal IND"]
+[Date "2013.10.22"]
+[Round "13.22"]
+[White "Gusain, H"]
+[Black "Prakash, G"]
+[Result "1-0"]
+[WhiteElo "2307"]
+[BlackElo "2255"]
+[ECO "B21"]
+[PuzzleFEN "r2qkb1r/1b2np2/p2pp2p/1p2n1p1/4PN1B/1B3N2/PP3PPP/R2QR1K1 w kq - 0 14"]
+[Motif "Tactical-Blow"]
+[TriggerMove "14. Nxe6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 h6 9. Bh4 b5 10. Bb3 Bb7 11. Nd5 d6 12. Re1 Ne5 13. Nf4 g5 14. Nxe6 Nxf3+
+15. Qxf3 fxe6 16. Bxe6 Qb6 17. Qf7+ Kd8 18. Bg3 Bc8 19. Bd5 Bb7 20. Bxb7 Qxb7
+21. Red1 d5 22. Rxd5+ 1-0
+
+[Event "ch-GER Blitz 2020"]
+[Site "Magdeburg GER"]
+[Date "2020.08.15"]
+[Round "12.11"]
+[White "Holtel, Jasper"]
+[Black "Dobrikov, Marco"]
+[Result "1-0"]
+[WhiteElo "2305"]
+[BlackElo "2290"]
+[ECO "B21"]
+[PuzzleFEN "r3kb1r/1b1pq1pp/p4pn1/1p1P4/5P2/1B2B3/PP2Q1PP/3R1RK1 w kq - 1 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. d6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 b5 7. Bb3 Bb7 8. O-O
+Nc6 9. Qe2 Nge7 10. Bg5 f6 11. Be3 Ng6 12. Rad1 Qc7 13. Nd5 exd5 14. exd5 Nce5
+15. Nxe5 Qxe5 16. f4 Qe7 17. d6 Qe4 18. Rd4 Qf5 19. Bd2+ Be7 20. dxe7 Nh4 21.
+Rf2 Rc8 22. g3 Ng6 23. Bb4 d5 24. Qd2 Qd7 25. Re2 h5 26. Bxd5 Bxd5 27. Rxd5
+Rc1+ 28. Qxc1 Qxd5 29. Qd2 Qxd2 1-0
+
+[Event "Decin op"]
+[Site "Decin"]
+[Date "1996.??.??"]
+[Round "1"]
+[White "Kostin, Alexey"]
+[Black "Vaulin, Alexander"]
+[Result "1-0"]
+[WhiteElo "2300"]
+[BlackElo "2485"]
+[ECO "B21"]
+[PuzzleFEN "rq3rk1/pp3p1p/2b5/6p1/4Pp2/1B3R2/PP3QPP/3R2K1 w - - 0 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. Qc5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. Qe2 Nge7 8.
+O-O Ng6 9. Rd1 Be7 10. Be3 O-O 11. Rac1 d6 12. Bb3 Qb8 13. Nd4 Nxd4 14. Bxd4
+Bd7 15. Qd2 Bc6 16. f4 e5 17. fxe5 dxe5 18. Be3 Bb4 19. Qf2 Bxc3 20. Rxc3 Nf4
+21. Bxf4 exf4 22. Rf3 g5 23. Qc5 Bxe4 24. Qxg5+ Bg6 25. h4 Kh8 26. Qf6+ Kg8 27.
+Rd5 h6 28. h5 Be4 29. Rg5+ 1-0
+
+[Event "ch-VIE"]
+[Site "Dong Thap VIE"]
+[Date "2003.04.01"]
+[Round "13"]
+[White "To Quoc Khanh"]
+[Black "Tran Anh Tri"]
+[Result "1-0"]
+[WhiteElo "2299"]
+[ECO "B21"]
+[PuzzleFEN "5rk1/pb1Rpp1p/5bp1/np1r4/1P6/2P3PP/P3Q1P1/4R1K1 w - - 1 27"]
+[Motif "Tactical-Blow"]
+[TriggerMove "27. Rxd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. Nf3 d6 6. O-O g6 7. Re1 Bg7 8. Bf4
+Nf6 9. h3 O-O 10. Qd2 b6 11. Na3 Bb7 12. Rad1 Nd7 13. Nc4 Nc5 14. Bc2 b5 15.
+Ne3 Ne6 16. Bg3 Na5 17. Qe2 Qe8 18. Nd5 Rc8 19. e5 dxe5 20. Nxe5 Rc5 21. Be4
+Ng5 22. Nd7 Qxd7 23. Nf6+ Bxf6 24. Rxd7 Nxe4 25. b4 Nxg3 26. fxg3 Rd5 27. Rxd5
+Bxd5 28. Qxb5 1-0
+
+[Event "Herlev op"]
+[Site "Herlev"]
+[Date "1997.??.??"]
+[Round "4"]
+[White "Sorensen, Torben"]
+[Black "Christensen, Bo Garner"]
+[Result "1-0"]
+[WhiteElo "2295"]
+[BlackElo "2265"]
+[ECO "B21"]
+[PuzzleFEN "2bqk1nr/3rbppp/p2pp3/np6/P3P3/1BN1BN2/1P2QPPP/R2R2K1 w k - 1 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. Bxe6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O Be7 8.
+Qe2 a6 9. Rd1 b5 10. Bb3 Ra7 11. Be3 Rd7 12. a4 Na5 13. Bxe6 fxe6 14. axb5 Bb7
+15. Nd4 Kf7 16. bxa6 e5 17. axb7 Nf6 18. Nf3 Nxb7 19. Qc4+ Ke8 20. Ng5 d5 21.
+exd5 Bd6 22. Nb5 Ke7 23. Ne6 Qe8 24. Ra7 Qh5 25. Re1 e4 26. Nxd6 Nxd6 27. Rxd7+
+Nxd7 28. Bc5 Qe5 29. Bxd6+ Qxd6 30. Nxg7 1-0
+
+[Event "Dortmund op-A"]
+[Site "Dortmund"]
+[Date "1993.??.??"]
+[Round "3"]
+[White "Dietrich, Ralf"]
+[Black "Gikas, Basilius"]
+[Result "1-0"]
+[WhiteElo "2295"]
+[ECO "B21"]
+[PuzzleFEN "r3k2r/pp3p1p/1q2B1p1/8/1P6/8/P5PP/R2QR1K1 w kq - 1 20"]
+[Motif "Tactical-Blow"]
+[TriggerMove "20. Kh1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 g6 6. Bc4 Bg7 7. e5 Qa5 8.
+O-O Nh6 9. Nd5 Ng4 10. b4 Qd8 11. Bf4 Ngxe5 12. Nxe5 Nxe5 13. Bxe5 Bxe5 14. Re1
+d6 15. f4 e6 16. fxe5 exd5 17. exd6+ Be6 18. Bxd5 Qxd6 19. Bxe6 Qb6+ 20. Kh1
+fxe6 21. Qd5 Ke7 22. Qg5+ Kf7 23. Rf1+ Ke8 24. Qf6 Kd7 25. Rfd1+ 1-0
+
+[Event "ch-LTU"]
+[Site "Siauliai LTU"]
+[Date "2007.05.07"]
+[Round "3"]
+[White "Narmontas, M"]
+[Black "Labuckas, A"]
+[Result "1-0"]
+[WhiteElo "2293"]
+[BlackElo "2317"]
+[ECO "B22"]
+[PuzzleFEN "r3kb1r/ppqn1ppp/2bpp3/4P3/2BP4/2P2N2/P2B1PPP/R2QR1K1 w kq - 5 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. d5"]
+
+1. d4 c5 2. e4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 d6 7. Bc4 Bd7 8. O-O
+Bc6 9. Nc3 Nxc3 10. bxc3 Qa5 11. Bd2 Nd7 12. Re1 Qc7 13. d5 Nb6 14. dxc6 Nxc4
+15. cxb7 Rb8 16. Qa4+ Kd8 17. Bg5+ Be7 18. exd6 Nxd6 19. Ne5 Bxg5 20. Nc6+ Ke8
+21. Nxb8+ Kf8 22. Na6 Qxb7 23. Rab1 Qe7 24. Rb8+ Ne8 25. Nc7 1-0
+
+[Event "Epetium Open"]
+[Site "Stobrec CRO"]
+[Date "2007.08.24"]
+[Round "6"]
+[White "Zelic, Ml"]
+[Black "Deur, Z"]
+[Result "1-0"]
+[WhiteElo "2288"]
+[BlackElo "1943"]
+[ECO "B21"]
+[PuzzleFEN "r1bqkb1r/3p2pp/p4pn1/np1P4/8/1B2BN2/PP3PPP/R2Q1RK1 w kq - 1 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. Re1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O Nge7 8.
+Bg5 f6 9. Be3 b5 10. Bb3 Ng6 11. Nd5 exd5 12. exd5 Na5 13. Re1 Be7 14. d6 Nxb3
+15. axb3 Bb7 16. Bc5 Qc8 17. Rc1 O-O 18. dxe7 Re8 19. Bd6 Bc6 20. Nd4 Qb7 21.
+Qg4 Rac8 22. h4 Bd5 23. Rxc8 Qxc8 24. h5 Nh8 25. Nf5 g6 26. Qd4 Qc6 27. Qxf6
+gxf5 28. Qf8+ 1-0
+
+[Event "Titled Tue 24th Oct Late"]
+[Site "chess.com INT"]
+[Date "2023.10.24"]
+[Round "7"]
+[White "Arman, D"]
+[Black "Urbina Perez, J"]
+[Result "1-0"]
+[WhiteElo "2287"]
+[BlackElo "2266"]
+[ECO "B21"]
+[PuzzleFEN "3qk2r/pp3ppp/r3p3/3nN3/1bPQ4/8/PP3PPP/R1B1K2R w KQk - 1 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Kf1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 d6 6. Qxd4 e6 7. Nbd2 Nc6 8. Bb5
+Bd7 9. Bxc6 Bxc6 10. Nc4 dxe5 11. Nfxe5 Rc8 12. Nxc6 Rxc6 13. Ne5 Ra6 14. c4
+Bb4+ 15. Kf1 Qb6 16. Qg4 O-O 17. cxd5 Qb5+ 18. Qe2 Qxd5 19. Bf4 Rxa2 20. Rxa2
+Qxa2 21. g3 Qd5 22. Qf3 Qd4 23. Qxb7 Bc5 24. Qf3 f6 25. Nc6 Qxb2 26. Kg2 Qb6
+27. Rc1 h6 28. Qe4 e5 29. Qd5+ 1-0
+
+[Event "Titled Tue 29th Aug Late"]
+[Site "chess.com INT"]
+[Date "2023.08.29"]
+[Round "4"]
+[White "Arman, D"]
+[Black "Andrews, T"]
+[Result "1-0"]
+[WhiteElo "2287"]
+[BlackElo "2149"]
+[ECO "B21"]
+[PuzzleFEN "r3kb1r/pbq2ppp/1p2pn2/4p1NQ/3P4/2PB4/P2B1PPP/R4RK1 w kq - 2 14"]
+[Motif "File-Infiltration, f7-h7-Sacrifice"]
+[TriggerMove "14. Bb5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 b6 7. Nc3 Nxc3 8.
+bxc3 Qc7 9. Bd2 Bb7 10. Bd3 d6 11. O-O Nd7 12. Ng5 dxe5 13. Qh5 Nf6 14. Bb5+
+Kd8 15. Nxf7+ Ke7 16. Bg5 g6 17. Qh4 Kxf7 18. Bxf6 Bg7 19. dxe5 Bd5 20. c4 Bb7
+21. Rad1 Bc8 22. Bxg7 Kxg7 23. Qf6+ Kg8 24. Rd8+ Qxd8 25. Qxd8+ Kg7 26. Qf6+
+Kg8 27. Rd1 Bb7 28. Rd7 1-0
+
+[Event "FRA-chT"]
+[Site "FRA"]
+[Date "1991.??.??"]
+[Round "?"]
+[White "Dubois, Jean Marie"]
+[Black "Andruet, Gilles"]
+[Result "1-0"]
+[WhiteElo "2285"]
+[BlackElo "2375"]
+[ECO "B21"]
+[PuzzleFEN "rn2k2r/1bq2ppp/p2bpn2/1p2N3/5B2/1BN5/PP2QPPP/R4RK1 w kq - 5 14"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "14. Nxf7"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 b5 7. Bb3 Bb7 8. Qe2
+d6 9. O-O Nf6 10. e5 dxe5 11. Nxe5 Qb6 12. Be3 Qc7 13. Bf4 Bd6 14. Nxf7 Bxf4
+15. Qxe6+ Kf8 16. Nxh8 Nc6 17. Nd5 Bxh2+ 18. Kh1 Qe5 19. Qf7# 1-0
+
+[Event "31st Avoine Open 2016"]
+[Site "Avoine FRA"]
+[Date "2016.07.26"]
+[Round "4.12"]
+[White "Devallee, J"]
+[Black "Trouve, G"]
+[Result "1-0"]
+[WhiteElo "2284"]
+[BlackElo "2142"]
+[ECO "B21"]
+[PuzzleFEN "4k2r/rp2bppp/p3p1b1/2n5/6P1/2N2BBP/PP3P2/2RR2K1 w k - 8 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Na4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8.
+Bf4 Bg4 9. h3 Bh5 10. g4 Bg6 11. e5 dxe5 12. Nxe5 Nxe5 13. Bxe5 Qxd1 14. Rfxd1
+e6 15. Be2 Nd7 16. Bg3 Be7 17. Bf3 Ra7 18. Rac1 Nc5 19. Na4 b6 20. Nxc5 bxc5
+21. Bb8 Rd7 22. Bc6 O-O 23. Rxd7 Bg5 24. f4 Bf6 25. Be5 Rc8 26. Bxf6 gxf6 27.
+Bb7 1-0
+
+[Event "29th Czech Rapid G1 2018"]
+[Site "Pardubice CZE"]
+[Date "2018.07.19"]
+[Round "7.36"]
+[White "Mosesov, Danylo"]
+[Black "Rosko, L"]
+[Result "1-0"]
+[WhiteElo "2282"]
+[BlackElo "2279"]
+[ECO "B21"]
+[PuzzleFEN "3q1rk1/1p2ppbp/r2P2p1/2n5/1pP5/1P2Bb1P/P2Q1PP1/1BR2RK1 w - - 0 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Bxc5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. c4 Nc6 5. Bxd3 g6 6. Nf3 Bg7 7. O-O d6 8. Nc3
+Nf6 9. h3 O-O 10. Be3 Nd7 11. Rc1 Nc5 12. Bb1 a5 13. b3 Bd7 14. Nd5 Nb4 15.
+Nxb4 axb4 16. e5 Ra6 17. Qd2 Bc6 18. exd6 Bxf3 19. Bxc5 Bc3 20. dxe7 Bxd2 21.
+exf8=Q+ Qxf8 22. Bxf8 Bxc1 23. Rxc1 1-0
+
+[Event "54th ch-IND Challengers"]
+[Site "Noida IND"]
+[Date "2016.07.13"]
+[Round "7.3"]
+[White "Sai, V"]
+[Black "Mehar, C"]
+[Result "1-0"]
+[WhiteElo "2281"]
+[BlackElo "2373"]
+[ECO "B21"]
+[PuzzleFEN "r4rk1/pp3ppp/1nn1p3/3qN3/1b1PN3/4B3/PP3PPP/R2Q1RK1 w - - 6 16"]
+[Motif "Nd5-Sacrifice"]
+[TriggerMove "16. Nf6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. O-O Be6 10. Bxe6 Qxe6 11. cxd4 Qd7 12. Nc3 e6 13. Be3 Bb4 14. Ne4 O-O
+15. Ne5 Qd5 16. Nf6+ 1-0
+
+[Event "Titled Tue 21st Feb Early"]
+[Site "chess.com INT"]
+[Date "2023.02.21"]
+[Round "11"]
+[White "Goroshkov, Maksym"]
+[Black "Guerb, L"]
+[Result "1-0"]
+[WhiteElo "2278"]
+[BlackElo "2295"]
+[ECO "B21"]
+[PuzzleFEN "2k1r2r/pp1b3p/2qp1p1B/4b3/2Q2p2/2PB2P1/PP5P/R3R1K1 w - - 0 22"]
+[Motif "Tactical-Blow"]
+[TriggerMove "22. Qxc6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. Nf3 g6 6. O-O Bg7 7. Na3 Nf6 8. e5
+Ng4 9. Nc4 Ngxe5 10. Ncxe5 Nxe5 11. Nxe5 Bxe5 12. Bh6 Qc7 13. g3 d6 14. Re1 Bd7
+15. Qb3 Qb6 16. Qc4 Qc6 17. Qh4 O-O-O 18. Qxe7 Rde8 19. Qh4 f6 20. Qc4 g5 21.
+f4 gxf4 22. Qxc6+ Bxc6 23. gxf4 Rhg8+ 24. Kf1 1-0
+
+[Event "Titled Tue 15th Nov Early"]
+[Site "chess.com INT"]
+[Date "2022.11.15"]
+[Round "10"]
+[White "Gurvich, Vitaly"]
+[Black "Palencia, W"]
+[Result "1-0"]
+[WhiteElo "2278"]
+[BlackElo "2260"]
+[ECO "B21"]
+[PuzzleFEN "8/4R2p/p2p1nrk/3qn3/1p6/4P1P1/PP3Q1P/5RK1 w - - 1 28"]
+[Motif "File-Infiltration"]
+[TriggerMove "28. Qf4+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 b5 7. Bb3 Bb7 8. O-O
+d6 9. Nd4 Be7 10. Bxe6 fxe6 11. Nxe6 Qc8 12. Nxg7+ Kf7 13. Nf5 Nf6 14. Qb3+ Qc4
+15. Qd1 b4 16. Nd5 Qxe4 17. Nh6+ Kg7 18. Re1 Qxd5 19. Rxe7+ Kg6 20. Qc2+ Kh5
+21. Rxb7 Re8 22. Be3 Rxe3 23. fxe3 Kxh6 24. Re7 Nbd7 25. Qf2 Rg8 26. Rf1 Rg6
+27. g3 Ne5 28. Qf4+ Kh5 29. Qh4# 1-0
+
+[Event "Armed Forces-ch"]
+[Site "USA"]
+[Date "1991.??.??"]
+[Round "10"]
+[White "Moore, Bobby G Jr"]
+[Black "Murillo, Manuel"]
+[Result "1-0"]
+[WhiteElo "2275"]
+[BlackElo "2205"]
+[ECO "B21"]
+[PuzzleFEN "r1b1k2r/1pqp1ppp/p1nbpn2/8/2B1P3/2N2N2/PP2QPPP/R1BR2K1 w kq - 4 10"]
+[Motif "e5-Break-Attack"]
+[TriggerMove "10. Rxd6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. Qe2 a6 8.
+O-O Bd6 9. Rd1 Nf6 10. Rxd6 Qxd6 11. e5 Qe7 12. exf6 gxf6 13. Bf4 d5 14. Bb3 b5
+15. Re1 d4 16. Nd5 1-0
+
+[Event "Rome-B"]
+[Site "Rome"]
+[Date "1980.??.??"]
+[Round "6"]
+[White "Messa, Roberto"]
+[Black "Beggi, Pierluigi"]
+[Result "1-0"]
+[WhiteElo "2265"]
+[BlackElo "2250"]
+[ECO "B22"]
+[PuzzleFEN "1k2r3/pB3Rpp/2nr1n2/8/Q2B2b1/4P3/PP5P/R3KNq1 w Q - 3 22"]
+[Motif "Tactical-Blow"]
+[TriggerMove "22. Bxc6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3 e5 7. Nc3 Bb4 8.
+Bd2 Bxc3 9. Bxc3 e4 10. Nd2 Nf6 11. Bc4 Qg5 12. d5 Qxg2 13. Rf1 Bg4 14. Qa4 e3
+15. fxe3 Nxd5 16. Rf2 Qg1+ 17. Nf1 O-O-O 18. Ba6 Rd6 19. Rxf7 Re8 20. Bxb7+ Kb8
+21. Bd4 Nf6 22. Bxc6 1-0
+
+[Event "Berlin tt"]
+[Site "Berlin-West"]
+[Date "1980.??.??"]
+[Round "?"]
+[White "Messa, Roberto"]
+[Black "Keogh, Eamon"]
+[Result "1-0"]
+[WhiteElo "2265"]
+[BlackElo "2235"]
+[ECO "B21"]
+[PuzzleFEN "r1br2k1/1p1qbppp/p1np1n2/3P4/5B2/1B3N2/PP2QPPP/2RR2K1 w - - 1 15"]
+[Motif "File-Infiltration"]
+[TriggerMove "15. dxc6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 d6 5. Bc4 Nc6 6. Nf3 e6 7. O-O Be7 8.
+Qe2 a6 9. Rd1 Qc7 10. Bf4 Nf6 11. Rac1 O-O 12. Bb3 Rd8 13. Nd5 exd5 14. exd5
+Qd7 15. dxc6 bxc6 16. Ne5 Qb7 17. Nxf7 d5 18. Nxd8 Bxd8 19. Ba4 Bg4 20. Bxc6
+Qxc6 21. Qxg4 Qe8 22. Qf3 Bb6 23. Be3 Bxe3 24. Qxe3 Qd7 25. h3 Re8 26. Qb6 Re6
+27. Qc7 Qxc7 28. Rxc7 1-0
+
+[Event "Titled Tue 15th Feb Early"]
+[Site "chess.com INT"]
+[Date "2022.02.15"]
+[Round "9"]
+[White "Soderstrom, Adrian"]
+[Black "Begunov, K"]
+[Result "1-0"]
+[WhiteElo "2262"]
+[BlackElo "2325"]
+[ECO "B21"]
+[PuzzleFEN "2rq1rk1/pp3pp1/4p2p/3bN3/1n1PN3/6R1/PP3PPP/R2Q2K1 w - - 2 21"]
+[Motif "Tactical-Blow"]
+[TriggerMove "21. Qg4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+e6 9. cxd4 Bxd6 10. O-O Nb4 11. Nc3 O-O 12. Bg5 Be7 13. Ne4 Bxg5 14. Nexg5 h6
+15. Ne4 Bd7 16. Ne5 Bb5 17. Re1 Rc8 18. Re3 Nc4 19. Bxc4 Bxc4 20. Rg3 Bd5 21.
+Qg4 g6 22. Nxg6 f5 23. Ne7+ Kf7 24. Qh5+ Kxe7 25. Rg7+ Rf7 26. Qxf7# 1-0
+
+[Event "Titled Tue 15th Feb Early"]
+[Site "chess.com INT"]
+[Date "2022.02.15"]
+[Round "4"]
+[White "Soderstrom, Adrian"]
+[Black "Lauridsen, JM"]
+[Result "1-0"]
+[WhiteElo "2262"]
+[BlackElo "2215"]
+[ECO "B21"]
+[PuzzleFEN "r1b1k2r/1pq1b1pp/p1n1B3/6N1/4pp2/8/PP2QPPP/R2R2K1 w kq - 0 17"]
+[Motif "Mating-Attack, f7-h7-Sacrifice"]
+[TriggerMove "17. Qh5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O a6 8. Qe2
+Nf6 9. Rd1 Qc7 10. Bf4 Be7 11. e5 Nh5 12. Be3 dxe5 13. Ng5 Nf4 14. Bxf4 exf4
+15. Nce4 f5 16. Bxe6 fxe4 17. Qh5+ g6 18. Bf7+ Kf8 19. Qh6# 1-0
+
+[Event "Titled Tue 25th Feb Early"]
+[Site "chess.com INT"]
+[Date "2025.02.25"]
+[Round "8"]
+[White "Rodriguez Avila, Alvaro"]
+[Black "Paikens, Reinis"]
+[Result "1-0"]
+[WhiteElo "2260"]
+[BlackElo "2202"]
+[ECO "B21"]
+[PuzzleFEN "7r/pBk2p1p/2np1bpB/3bp3/8/5P2/PP4PP/2RR2K1 w - - 3 20"]
+[Motif "Tactical-Blow"]
+[TriggerMove "20. Rxd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nf3 g6 5. Bc4 Bg7 6. Nxc3 Nc6 7. O-O d6 8.
+Nd5 Nf6 9. Nxf6+ Bxf6 10. Bh6 Bg4 11. Qb3 e6 12. Qxb7 Qc8 13. Ba6 e5 14. Rac1
+Bxf3 15. Qxc8+ Rxc8 16. Bxc8 Bxe4 17. Bb7 Kd7 18. f3 Bd5 19. Rfd1 Kc7 20. Rxd5
+1-0
+
+[Event "Titled Tue 26th Nov Late"]
+[Site "chess.com INT"]
+[Date "2024.11.26"]
+[Round "8"]
+[White "Bobkov, Vadim"]
+[Black "Yevchenko, A"]
+[Result "1-0"]
+[WhiteElo "2253"]
+[BlackElo "2276"]
+[ECO "B21"]
+[PuzzleFEN "2rr2k1/pp2bppp/1n1q4/3p4/8/1QN1B3/PP3PPP/R2R2K1 w - - 4 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Nb5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. O-O Be6 10. Nxd4 Nxd4 11. cxd4 Bxb3 12. Qxb3 e6 13. Nc3 Be7 14. Re1 O-O
+15. d5 exd5 16. Rd1 Rfd8 17. Be3 Rac8 18. Nb5 Qg6 19. Nxa7 Nc4 20. Nxc8 Rxc8
+21. Qxb7 Rd8 22. Qxe7 1-0
+
+[Event "ch-HUN Rapid 2025"]
+[Site "Ajka HUN"]
+[Date "2025.07.19"]
+[Round "2.8"]
+[White "Kresz, Adam"]
+[Black "Gonda, L"]
+[Result "1-0"]
+[WhiteElo "2245"]
+[BlackElo "2471"]
+[ECO "B21"]
+[PuzzleFEN "r3k1nr/1b1p2pp/p3pp2/q1bNN1B1/Pp2P3/1Q6/1P3PPP/R3R1K1 w kq - 0 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Nc4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O b5 8. Bb3
+Na5 9. Re1 Nxb3 10. Qxb3 Bb7 11. a4 b4 12. Nd5 Bc5 13. Bg5 Qa5 14. Ne5 f6 15.
+Nc4 Qd8 16. Be3 Bxe3 17. Nd6+ Kf8 18. Nxb7 Qb8 19. Qxb4+ d6 20. Nxe3 Ne7 21.
+Nc4 a5 22. Qb5 Qc7 23. Ncxd6 Rb8 24. Rac1 1-0
+
+[Event "Titled Tue 8th Jul Late"]
+[Site "chess.com INT"]
+[Date "2025.07.08"]
+[Round "6"]
+[White "Garbuz, Vitaliy"]
+[Black "Shapiro, Dan"]
+[Result "1-0"]
+[WhiteElo "2243"]
+[BlackElo "2284"]
+[ECO "B21"]
+[PuzzleFEN "2r1nk1r/5ppp/Q2bp3/4P1q1/8/2N2P1P/PP3P2/R2R2K1 w - - 1 20"]
+[Motif "Tactical-Blow"]
+[TriggerMove "20. Kf1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8.
+Bf4 Bg4 9. h3 Bh5 10. Qb3 e6 11. Qxb7 Na5 12. Qb4 Nxc4 13. Qxc4 Bxf3 14. gxf3
+Be7 15. Qc6+ Kf8 16. Bxd6 Bxd6 17. Rfd1 Ne8 18. e5 Rc8 19. Qxa6 Qg5+ 20. Kf1
+Rxc3 21. exd6 Rc2 22. d7 Qc5 23. dxe8=Q+ Kxe8 24. Qa4+ 1-0
+
+[Event "ch-Lower Saxony 2025"]
+[Site "Verden an der Aller GER"]
+[Date "2025.01.04"]
+[Round "6.8"]
+[White "Jakobeit, D"]
+[Black "Bruns, Kai-Christian"]
+[Result "1-0"]
+[WhiteElo "2243"]
+[BlackElo "2157"]
+[ECO "B21"]
+[PuzzleFEN "2r1k2r/1b1qbppp/2np1n2/1B2p3/4P3/4BN2/PPQ2PPP/2RR2K1 w k - 5 16"]
+[Motif "File-Infiltration"]
+[TriggerMove "16. Nxe5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 a6 7. O-O b5 8. Be2
+Bb7 9. Bf4 d6 10. Rc1 Be7 11. Nxb5 e5 12. Be3 axb5 13. Bxb5 Qd7 14. Qc2 Rc8 15.
+Rfd1 Nf6 16. Nxe5 dxe5 17. Rxd7 Nxd7 18. Qa4 Ndb8 19. Qa7 Bf8 1-0
+
+[Event "HUN-chT2 9394"]
+[Site "?"]
+[Date "1994.??.??"]
+[Round "?"]
+[White "Morvay, Miklos"]
+[Black "Halasz, Csaba"]
+[Result "1-0"]
+[WhiteElo "2240"]
+[BlackElo "2215"]
+[ECO "B22"]
+[PuzzleFEN "4k2r/pp2ppbp/8/2P3p1/n3Q3/8/q4PPP/1R1R2K1 w k - 1 22"]
+[Motif "File-Infiltration, Mating-Attack"]
+[TriggerMove "22. Qc6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. O-O Be6 10. Bxe6 Qxe6 11. Nxd4 Nxd4 12. Qxd4 Rd8 13. Qh4 Qe2 14. Be3
+Qxb2 15. Nd2 Rxd2 16. Rab1 Qxa2 17. Bxd2 Qxd2 18. Rfd1 Qa2 19. Qe4 g5 20. c4
+Bg7 21. c5 Na4 22. Qc6+ 1-0
+
+[Event "Caissa Open"]
+[Site "Kharkov UKR"]
+[Date "2000.02.30"]
+[Round "6"]
+[White "Semerij, Y"]
+[Black "Dubivka, G"]
+[Result "1-0"]
+[WhiteElo "2240"]
+[ECO "B21"]
+[PuzzleFEN "3k3r/pp3ppp/3n4/4N3/8/2R5/PP3PPP/6K1 w - - 3 23"]
+[Motif "File-Infiltration"]
+[TriggerMove "23. Rd3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Qa5 4. Nf3 Nc6 5. Bc4 Nf6 6. O-O Nxe4 7. Nxd4 d5 8.
+Bb5 Bd7 9. c4 dxc4 10. Na3 e5 11. Nxc4 Qc7 12. Re1 O-O-O 13. Nxc6 Bxc6 14. Qg4+
+Qd7 15. Qxd7+ Bxd7 16. Bxd7+ Rxd7 17. Nxe5 Bc5 18. Be3 Rc7 19. Rac1 Bxe3 20.
+Rxc7+ Kxc7 21. Rxe3 Nd6 22. Rc3+ Kd8 23. Rd3 Ke7 24. Rxd6 1-0
+
+[Event "Titled Tue 18th Jun Early"]
+[Site "chess.com INT"]
+[Date "2024.06.18"]
+[Round "4"]
+[White "Babikov, I"]
+[Black "Mamedjarova, T"]
+[Result "1-0"]
+[WhiteElo "2239"]
+[BlackElo "2217"]
+[ECO "B21"]
+[PuzzleFEN "r1bq1rk1/b2pnp2/p1nNp2p/1p2P1p1/7B/3B1N2/PP3PPP/R2Q1RK1 w - - 0 14"]
+[Motif "Tactical-Blow"]
+[TriggerMove "14. Nxg5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Bc4 e6 6. Nf3 Bc5 7. O-O Nge7 8.
+Bg5 h6 9. Bh4 O-O 10. e5 a6 11. Ne4 Ba7 12. Nd6 b5 13. Bd3 g5 14. Nxg5 hxg5 15.
+Qh5 Nf5 16. Bxg5 Qb6 17. Bf6 Nxe5 18. Qh8# 1-0
+
+[Event "Titled Tuesday 17th Nov"]
+[Site "chess.com INT"]
+[Date "2020.11.17"]
+[Round "6"]
+[White "Tymrakiewicz, R"]
+[Black "Fathy, E"]
+[Result "1-0"]
+[WhiteElo "2236"]
+[BlackElo "2307"]
+[ECO "B21"]
+[PuzzleFEN "2r3k1/p2q2pp/1pn1b3/3p2p1/3P1Q2/BB2P2P/P6K/5R2 w - - 0 27"]
+[Motif "File-Infiltration, Mating-Attack"]
+[TriggerMove "27. Qf8+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Bb4 7. O-O Nge7 8.
+Bg5 f6 9. Be3 Bxc3 10. bxc3 d5 11. exd5 exd5 12. Bb3 O-O 13. Re1 Bg4 14. h3 Bh5
+15. Bc5 Re8 16. g4 Bf7 17. Nd4 Nxd4 18. cxd4 Ng6 19. Qf3 b6 20. Ba3 Qd7 21. Re3
+Rxe3 22. fxe3 Rc8 23. Rf1 Be6 24. Kh2 Ne7 25. Qf4 Nc6 26. g5 fxg5 27. Qf8+ 1-0
+
+[Event "Dortmund op-A"]
+[Site "Dortmund"]
+[Date "1992.??.??"]
+[Round "7"]
+[White "Lochte, Thomas"]
+[Black "Kraus, Oliver"]
+[Result "1-0"]
+[WhiteElo "2235"]
+[ECO "B22"]
+[PuzzleFEN "r3kb1r/ppq2ppp/2b1p3/1B6/3Pn3/2P2Q2/P2BNPPP/1R2K2R w Kkq - 12 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. Qxe4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. cxd4 e6 6. Nc3 Nxc3 7. bxc3 Qc7 8.
+Bd2 d6 9. exd6 Bxd6 10. Bd3 Nd7 11. Qg4 Bf8 12. Ne2 Nf6 13. Qf3 Bd7 14. Rb1 Bc6
+15. Bb5 Ne4 16. Qxe4 1-0
+
+[Event "LTU-ch"]
+[Site "Vilnius"]
+[Date "1999.??.??"]
+[Round "?"]
+[White "Asauskas, Henrikas"]
+[Black "Linauskas, Dainius"]
+[Result "1-0"]
+[WhiteElo "2231"]
+[BlackElo "2345"]
+[ECO "B21"]
+[PuzzleFEN "3r2k1/5ppp/p7/1pb1p3/2B1N1b1/1PB2n2/6PP/5R1K w - - 0 26"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "26. Bxf7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. a4 Nc6 7. Bf4 d6 8. Bc4
+Nf6 9. O-O Nxe4 10. Nxe4 d5 11. Qe2 dxe4 12. Ng5 Be7 13. Rad1 Qa5 14. Nxe4 O-O
+15. Ng3 Qxa4 16. Bd2 Nd4 17. Qd3 Rd8 18. Bc3 e5 19. b3 Qc6 20. Qe3 Bg4 21. f3
+Bc5 22. Kh1 Nxf3 23. Rxd8+ Rxd8 24. Qe4 Qxe4 25. Nxe4 b5 26. Bxf7+ Kxf7 27.
+gxf3 Bh5 28. Nxc5 1-0
+
+[Event "Titled Tuesday 22nd Sept"]
+[Site "chess.com INT"]
+[Date "2020.09.22"]
+[Round "10"]
+[White "Mikhailovsky, Vladimir"]
+[Black "Schut, Ha"]
+[Result "1-0"]
+[WhiteElo "2228"]
+[BlackElo "2101"]
+[ECO "B21"]
+[PuzzleFEN "3rkr2/pQ2b3/3qPBp1/5n1p/7P/8/PP3PP1/2R1R1K1 w - - 1 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. Qb5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 g6 4. h4 d5 5. e5 Nc6 6. cxd4 h5 7. Nc3 Nh6 8. Be2
+Nf5 9. Nf3 e6 10. Bg5 Qb6 11. Bb5 Bd7 12. O-O Ncxd4 13. Nxd4 Qxd4 14. Bxd7+
+Kxd7 15. Qb3 Qb4 16. Nxd5 exd5 17. Qxd5+ Ke8 18. e6 Be7 19. Rac1 Qd6 20. Qxb7
+Rd8 21. Rfe1 f6 22. Bxf6 Rf8 23. Qb5+ 1-0
+
+[Event "Titled Tue 20th Jun Late"]
+[Site "chess.com INT"]
+[Date "2023.06.20"]
+[Round "9"]
+[White "Ricaurte Lopez, J"]
+[Black "Calderin Gonzalez, R"]
+[Result "1-0"]
+[WhiteElo "2226"]
+[BlackElo "2413"]
+[ECO "B21"]
+[PuzzleFEN "2k3nr/p4ppp/2p1p3/2b1P3/3r1P2/2N4P/PP4P1/R1B2RK1 w - - 2 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. Be3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. f4 d5 6. e5 d4 7. Nf3 Bg4 8. h3
+Bxf3 9. Qxf3 Qd7 10. O-O O-O-O 11. Be4 e6 12. Bxc6 Qxc6 13. Qxc6+ bxc6 14. cxd4
+Rxd4 15. Nc3 Bc5 16. Be3 Rc4 17. Bxc5 Rxc5 18. Ne4 Nh6 19. Nxc5 Nf5 20. Rfd1
+Ne3 21. Rd7 Nd5 22. Rxf7 g6 23. Rd1 a5 24. Nxe6 Kb8 25. Nd4 c5 26. Nc6+ Kc8 27.
+Rxd5 1-0
+
+[Event "Titled Tue 30th Jan Late"]
+[Site "chess.com INT"]
+[Date "2024.01.30"]
+[Round "1"]
+[White "Kopczynski, M"]
+[Black "Karacsonyi, Gellert"]
+[Result "1-0"]
+[WhiteElo "2225"]
+[BlackElo "2389"]
+[ECO "B21"]
+[PuzzleFEN "1k1r3r/p3ppb1/5np1/pPp1NP2/4P2p/3BB2P/1q4P1/4QR1K w - - 0 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. Nc6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 Nc6 5. f4 g6 6. Nf3 Bg7 7. O-O d6 8. Kh1
+Nf6 9. Qe1 Bg4 10. Be3 Qd7 11. Nbd2 h5 12. Rd1 h4 13. h3 Bxf3 14. Nxf3 O-O-O
+15. b4 Kb8 16. b5 Na5 17. c4 b6 18. c5 dxc5 19. Ne5 Qe6 20. f5 Qxa2 21. Ra1 Qb2
+22. Rxa5 bxa5 23. Nc6+ Kc8 24. Qxa5 Rxd3 25. Qa6+ Kc7 26. Bf4+ Rd6 27. Qxa7+
+Kc8 28. Qb8+ Kd7 29. Qb7+ 1-0
+
+[Event "Titled Tue 23rd Jul Early"]
+[Site "chess.com INT"]
+[Date "2024.07.23"]
+[Round "1"]
+[White "Kopczynski, M"]
+[Black "Tarigan, Gilbert Elroy"]
+[Result "1-0"]
+[WhiteElo "2225"]
+[BlackElo "2359"]
+[ECO "B21"]
+[PuzzleFEN "3r1k1r/pp2npp1/4b2p/4q1B1/Q2bN3/P7/1P2BPPP/3R1RK1 w - - 2 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Bxe7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3 e5 7. Nc3 Bb4 8.
+Be2 e4 9. Nd2 Qxd4 10. Nb5 Qe5 11. O-O Be6 12. a3 Bc5 13. Nxe4 Rd8 14. Qc2 Nd4
+15. Nxd4 Bxd4 16. Bg5 Ne7 17. Rad1 h6 18. Qa4+ Kf8 19. Bxe7+ Kxe7 20. Bf3 f5
+21. Qb4+ Kf7 22. Ng3 b6 23. Rfe1 Qc5 24. Bh5+ Kf6 25. Qd2 Be5 26. Qe2 Rxd1 27.
+Rxd1 Rc8 28. Re1 Bc4 29. Qf3 Bd5 30. Qe2 1-0
+
+[Event "Titled Tue 16th Dec 2025"]
+[Site "chess.com INT"]
+[Date "2025.12.16"]
+[Round "3"]
+[White "Kopczynski, M"]
+[Black "Evenshaug, Amadeus Hestvik"]
+[Result "1-0"]
+[WhiteElo "2225"]
+[BlackElo "2239"]
+[ECO "B21"]
+[PuzzleFEN "r2q1rk1/pp2ppbp/3p2pn/n7/2b1PP1Q/2NB1N2/PP4PP/R1B2R1K w - - 6 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. Bxc4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. f4 g6 6. Nf3 Bg7 7. Bc4 Nh6 8.
+O-O O-O 9. Kh1 d6 10. Qe1 Na5 11. Bd3 Be6 12. Qh4 Bc4 13. Bxc4 Nxc4 14. f5 Qb6
+15. Bxh6 Qxb2 16. Nd5 Ne5 17. Nxe7+ Kh8 18. Ng5 Nd3 19. Bxg7+ Qxg7 20. f6 1-0
+
+[Event "Titled Tue 14th Mar Early"]
+[Site "chess.com INT"]
+[Date "2023.03.14"]
+[Round "6"]
+[White "Kopczynski, M"]
+[Black "Mirzanurov, B"]
+[Result "1-0"]
+[WhiteElo "2225"]
+[BlackElo "2232"]
+[ECO "B21"]
+[PuzzleFEN "r4rk1/1b1p1ppp/pqn1p3/1pb1P3/1n2NP2/5NQ1/PP4PP/RBB2R1K w - - 9 15"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "15. Nf6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. f4 a6 6. Nf3 b5 7. Bd3 Bb7 8. O-O
+Bc5+ 9. Kh1 Nf6 10. e5 Nd5 11. Qe1 Qb6 12. Ne4 Nb4 13. Bb1 N8c6 14. Qg3 O-O 15.
+Nf6+ Kh8 16. Nxh7 Rfe8 17. Nf6 gxf6 18. exf6 1-0
+
+[Event "Titled Tue 13th Jun Early"]
+[Site "chess.com INT"]
+[Date "2023.06.13"]
+[Round "8"]
+[White "Kopczynski, M"]
+[Black "Lenoir Ibacache, G"]
+[Result "1-0"]
+[WhiteElo "2225"]
+[BlackElo "2225"]
+[ECO "B21"]
+[PuzzleFEN "r1bq1rk1/1p2bppp/p1n1pn2/4P3/5P2/2NBpN2/PP4PP/3RQR1K w - - 0 14"]
+[Motif "File-Infiltration, f7-h7-Sacrifice"]
+[TriggerMove "14. exf6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. f4 d6 6. Nf3 a6 7. Bd3 Nf6 8. O-O
+e6 9. Kh1 Be7 10. Qe1 O-O 11. Be3 d5 12. e5 d4 13. Rd1 dxe3 14. exf6 Bxf6 15.
+Bxh7+ Kxh7 16. Rxd8 Rxd8 17. Ne4 Be7 18. Nfg5+ Kg8 19. Qxe3 e5 20. f5 Bxg5 21.
+Qxg5 Kf8 22. f6 gxf6 23. Qxf6 Be6 24. Qxe6 Rd1 25. Qxf7# 1-0
+
+[Event "Titled Tue 21st Jun Early"]
+[Site "chess.com INT"]
+[Date "2022.06.21"]
+[Round "1"]
+[White "Kopczynski, M"]
+[Black "Hamidi, Amir Mohammad"]
+[Result "1-0"]
+[WhiteElo "2225"]
+[BlackElo "2217"]
+[ECO "B21"]
+[PuzzleFEN "r2q1rk1/1b2ppbp/p1np1np1/5P2/1p2P2Q/1BN2N2/PP4PP/R1B2R1K w - - 0 14"]
+[Motif "Tactical-Blow"]
+[TriggerMove "14. fxg6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. f4 d6 6. Nf3 g6 7. Bc4 Bg7 8. O-O
+Nf6 9. Kh1 O-O 10. Qe1 a6 11. Qh4 b5 12. Bb3 Bb7 13. f5 b4 14. fxg6 bxc3 15.
+Ng5 h6 16. Nxf7 Rxf7 17. Bxf7+ Kf8 18. Bxh6 cxb2 19. Rab1 e5 20. Rxf6 Qxf6 21.
+Qxf6 1-0
+
+[Event "Titled Tue 17th May Late"]
+[Site "chess.com INT"]
+[Date "2022.05.17"]
+[Round "11"]
+[White "Kopczynski, M"]
+[Black "Stanisz, P"]
+[Result "1-0"]
+[WhiteElo "2225"]
+[BlackElo "2199"]
+[ECO "B21"]
+[PuzzleFEN "5rrk/p6p/3p4/4pn2/3b4/2N2R1P/PP1B2PK/R7 w - - 0 28"]
+[Motif "Tactical-Blow"]
+[TriggerMove "28. Raf1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. Bd3 Nc6 5. f4 d6 6. Nf3 Bg4 7. O-O g6 8. cxd4
+Bxf3 9. Rxf3 Nxd4 10. Qa4+ Nc6 11. Nc3 Bg7 12. Be3 Ng4 13. Bd2 O-O 14. h3 Bd4+
+15. Kh1 Nf2+ 16. Kh2 Nxd3 17. Rxd3 e5 18. f5 Kh8 19. Bh6 Re8 20. Qb3 Qh4 21.
+Bd2 gxf5 22. exf5 Rg8 23. Qxf7 Raf8 24. Qxb7 Ne7 25. Qe4 Qf2 26. Qf3 Qxf3 27.
+Rxf3 Nxf5 28. Raf1 1-0
+
+[Event "Titled Tue 16th May Early"]
+[Site "chess.com INT"]
+[Date "2023.05.16"]
+[Round "4"]
+[White "Kopczynski, M"]
+[Black "Srebrnic, A"]
+[Result "1-0"]
+[WhiteElo "2225"]
+[BlackElo "2149"]
+[ECO "B21"]
+[PuzzleFEN "r1b1k1nr/1pq1ppbp/p1np2p1/8/2B1PP2/2N2N2/PP4PP/R1BQ1R1K w kq - 2 10"]
+[Motif "Tactical-Blow"]
+[TriggerMove "10. Nd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. f4 d6 6. Nf3 g6 7. Bc4 Bg7 8. O-O
+a6 9. Kh1 Qc7 10. Nd5 Qb8 11. Nb6 Ra7 12. Be3 Ra8 13. Nxa8 Qxa8 14. e5 dxe5 15.
+Nxe5 Nxe5 16. fxe5 e6 17. Qf3 Nh6 18. Bxh6 Bxh6 19. Qxf7+ Kd8 20. Rad1+ 1-0
+
+[Event "Szansa Open Rapid 2023"]
+[Site "Warsaw POL"]
+[Date "2023.09.17"]
+[Round "5.13"]
+[White "Kopczynski, M"]
+[Black "Drozdowski, Konrad"]
+[Result "1-0"]
+[WhiteElo "2225"]
+[BlackElo "2104"]
+[ECO "B21"]
+[PuzzleFEN "r2qk2r/pQ2nppp/8/2bpP3/5P2/2NBp3/PP4KP/R4R2 w kq - 1 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. Qb5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 e5 4. cxd4 exd4 5. f4 d5 6. e5 Nh6 7. Nf3 Nc6 8. Bd3
+Nf5 9. O-O Ne3 10. Bxe3 dxe3 11. Nc3 Bc5 12. Kh1 Bg4 13. Qb3 Bxf3 14. Qxb7
+Bxg2+ 15. Kxg2 Ne7 16. Qb5+ Qd7 17. Qxc5 Rc8 18. Qb5 Nc6 19. Qxd5 1-0
+
+[Event "II Colonia Open 2023"]
+[Site "Colonia de Sant Jordi ESP"]
+[Date "2023.06.16"]
+[Round "7.1"]
+[White "Khandelwal, A"]
+[Black "Arakhamia-Grant, K"]
+[Result "1-0"]
+[WhiteElo "2221"]
+[BlackElo "2319"]
+[ECO "B21"]
+[PuzzleFEN "2r1r1k1/1p1b1pb1/1q1pp1p1/p7/P1PNP3/1nN1B2P/2Q3P1/3R1RK1 w - - 0 24"]
+[Motif "Tactical-Blow"]
+[TriggerMove "24. Nf5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 g6 5. c4 Bg7 6. Ne2 Nf6 7. Nbc3 Nc6 8. O-O
+O-O 9. h3 Ne5 10. f4 Nxd3 11. Qxd3 d6 12. Be3 a6 13. a4 Be6 14. Nd4 Nd7 15. b3
+Nc5 16. Qc2 Bd7 17. f5 a5 18. Rad1 Rc8 19. Nde2 Re8 20. Nd5 e6 21. fxg6 hxg6
+22. Ndc3 Qb6 23. Nd4 Nxb3 24. Nf5 Qb4 25. Nxg7 Re7 26. Rb1 Qxc4 27. Qxb3 Kxg7
+28. Qxc4 Rxc4 29. Bg5 Re8 30. Rxb7 1-0
+
+[Event "Mlada Boleslav op"]
+[Site "?"]
+[Date "1995.??.??"]
+[Round "?"]
+[White "Bednar, Jaromir"]
+[Black "Dalecky, Bretislav"]
+[Result "1-0"]
+[WhiteElo "2220"]
+[ECO "B21"]
+[PuzzleFEN "rq2k1nr/3pbppp/p3p3/1p2P3/8/1PN1Bb2/1P2QPPP/2RR2K1 w kq - 0 15"]
+[Motif "Tactical-Blow"]
+[TriggerMove "15. Qxf3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 Nc6 7. O-O Be7 8.
+Qe2 b5 9. Bb3 Qc7 10. Rd1 Bb7 11. Be3 Na5 12. Rac1 Qb8 13. e5 Nxb3 14. axb3
+Bxf3 15. Qxf3 f6 16. Bf4 g5 17. exf6 gxf4 18. Qh5+ Kd8 19. fxe7+ Nxe7 20. Ne4
+d5 21. Ng5 Kd7 22. Nxe6 Kxe6 23. Re1+ Kd7 24. Qg4+ Kd8 25. Rxe7 Kxe7 26. Re1+
+Kd6 27. Qe6+ Kc5 28. Rc1+ Kb4 29. Qe1+ 1-0
+
+[Event "Titled Tue 25th Mar Early"]
+[Site "chess.com INT"]
+[Date "2025.03.25"]
+[Round "9"]
+[White "Ocampos, I"]
+[Black "Mateus, Al"]
+[Result "1-0"]
+[WhiteElo "2219"]
+[BlackElo "2237"]
+[ECO "B21"]
+[PuzzleFEN "1rbqrnk1/1p1p1ppp/p3p3/4P2P/P1B1Q1Pn/B1P2N2/5P2/R2R2K1 w - - 1 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Bd6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Bc4 Bb4 6. Nf3 Nc6 7. O-O Nce7 8.
+Qe2 Ng6 9. Rd1 a6 10. e5 Bxc3 11. bxc3 N8e7 12. a4 O-O 13. h4 Re8 14. h5 Nf8
+15. Ba3 Nf5 16. Qe4 Rb8 17. g4 Nh4 18. Bd6 Ra8 19. a5 h6 20. Rd4 f5 21. gxf5
+Nxf5 22. Qxf5 b5 23. Bb3 Bb7 24. Qd3 Nh7 25. Bc2 Nf8 26. Rf4 Bxf3 27. Rxf8+
+Rxf8 28. Qh7+ 1-0
+
+[Event "Titled Tue 10th Jun Early"]
+[Site "chess.com INT"]
+[Date "2025.06.10"]
+[Round "8"]
+[White "Ocampos, I"]
+[Black "Skliarov, V"]
+[Result "1-0"]
+[WhiteElo "2216"]
+[BlackElo "2334"]
+[ECO "B21"]
+[PuzzleFEN "3r1rk1/ppq1p1bp/2n3p1/3pPp2/4nP1Q/2PBBN1P/PP4P1/3R1RK1 w - f6 0 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. Bxe4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 g6 5. f4 Bg7 6. Nf3 d6 7. Be3 Bg4 8. h3
+Bxf3 9. Qxf3 Nc6 10. Nd2 Nf6 11. O-O O-O 12. Rad1 Qc7 13. Qg3 Rad8 14. Nf3 d5
+15. e5 Ne4 16. Qh4 f5 17. Bxe4 dxe4 18. Ng5 h6 19. Ne6 Qc8 20. Nxd8 Rxd8 21. g4
+b6 22. Rxd8+ Nxd8 23. Rd1 Kf7 24. gxf5 gxf5 25. Qh5+ Kf8 26. Qg6 Nf7 27. e6 Nd6
+28. Rxd6 exd6 29. Qf7# 1-0
+
+[Event "Titled Tue 27th Jun Late"]
+[Site "chess.com INT"]
+[Date "2023.06.27"]
+[Round "10"]
+[White "Villa Tornero, Alex"]
+[Black "Zavortink, Matt"]
+[Result "1-0"]
+[WhiteElo "2216"]
+[BlackElo "2135"]
+[ECO "B21"]
+[PuzzleFEN "2rr2k1/p2b1pbp/1pn3p1/2BN4/4P3/5N1P/PP3PP1/R2R2K1 w - - 0 20"]
+[Motif "Tactical-Blow"]
+[TriggerMove "20. Ne7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Nf3 g6 5. Bxd3 Bg7 6. O-O Nc6 7. c4 d6 8. h3
+Nf6 9. Nc3 O-O 10. Be3 Nd7 11. Qe2 Nde5 12. Rfd1 Nxd3 13. Qxd3 Bd7 14. c5 Qa5
+15. cxd6 exd6 16. Qxd6 Rfd8 17. Qc5 Qxc5 18. Bxc5 Rac8 19. Nd5 b6 20. Ne7+ Nxe7
+21. Bxe7 Bxb2 22. Rab1 Re8 23. Rxd7 Ba3 24. Bxa3 1-0
+
+[Event "Zlin op"]
+[Site "Zlin"]
+[Date "1996.??.??"]
+[Round "4"]
+[White "Maslik, Miroslav"]
+[Black "Balazec, Ludovit"]
+[Result "1-0"]
+[WhiteElo "2215"]
+[ECO "B21"]
+[PuzzleFEN "rqb2rk1/3p1ppp/p1n1pn2/1p6/1b2P3/2NB1N1P/PP1BQPP1/2R2RK1 w - - 2 13"]
+[Motif "e5-Break-Attack, f7-h7-Sacrifice"]
+[TriggerMove "13. e5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 Nf6 7. Qe2 Qc7 8.
+h3 Bb4 9. Bd2 O-O 10. O-O a6 11. Rac1 b5 12. Bd3 Qb8 13. e5 Bxc3 14. Rxc3 Nd5
+15. Bxh7+ Kh8 16. Qe4 Nxc3 17. Qh4 g5 18. Qh6 1-0
+
+[Event "ch-AUT"]
+[Site "Linz AUT"]
+[Date "2011.07.28"]
+[Round "6"]
+[White "Theuretzbacher, K"]
+[Black "Poetz, F"]
+[Result "1-0"]
+[WhiteElo "2209"]
+[BlackElo "2416"]
+[ECO "B21"]
+[PuzzleFEN "r4rk1/1p4pp/p3bR2/2n1B3/1q2PP2/2R5/2B3PP/3Q2K1 w - - 1 26"]
+[Motif "File-Infiltration"]
+[TriggerMove "26. Rxf8+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O d6 8. Qe2
+Nge7 9. Bg5 Qa5 10. Rad1 Ng6 11. Bb3 Nge5 12. Be3 Be7 13. Nd4 O-O 14. f4 Nxd4
+15. Rxd4 Nd7 16. a3 Bf6 17. Rxd6 Bxc3 18. bxc3 Qxa3 19. Qd1 Nc5 20. Bc2 Qxc3
+21. Bd4 Qc4 22. Rf3 e5 23. Bxe5 f6 24. Rc3 Qb4 25. Rxf6 Be6 26. Rxf8+ Rxf8 27.
+Qd6 b6 28. f5 Bf7 29. h3 Re8 30. Bxg7 1-0
+
+[Event "Titled Tue 24th Jun Late"]
+[Site "chess.com INT"]
+[Date "2025.06.24"]
+[Round "6"]
+[White "Sitbon, Itay"]
+[Black "Foldes, Marton Gabor"]
+[Result "1-0"]
+[WhiteElo "2206"]
+[BlackElo "2295"]
+[ECO "B21"]
+[PuzzleFEN "2r1k2r/pp1b1p1p/4p1p1/q1bpPn2/N2P2P1/1P3N2/P4P1P/2RQ1RK1 w k - 0 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. Nxc5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 g6 4. cxd4 d5 5. e5 Nc6 6. Nc3 Bg7 7. Bb5 Bd7 8. Nf3
+e6 9. O-O Nge7 10. b3 Rc8 11. Ba3 Qa5 12. Bxc6 Rxc6 13. Na4 Rc7 14. Bd6 Rc8 15.
+Rc1 Nf5 16. Bc5 Bf8 17. g4 Bxc5 18. Nxc5 Nxd4 19. Qxd4 Bc6 20. b4 Qb5 21. a4
+Qb6 22. b5 Bd7 23. Rc3 Ke7 24. Rfc1 Be8 25. Qb4 1-0
+
+[Event "11th Open"]
+[Site "Kavala GRE"]
+[Date "2002.08.15"]
+[Round "7"]
+[White "Khomeriki, G"]
+[Black "Marcetic, N"]
+[Result "1-0"]
+[WhiteElo "2205"]
+[BlackElo "2365"]
+[ECO "B21"]
+[PuzzleFEN "r1bq4/1p3Rpk/p2p2p1/3Qn1b1/3BP3/8/PP4PP/5RK1 w - - 10 23"]
+[Motif "File-Infiltration"]
+[TriggerMove "23. Rf8"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Bc5 6. Bc4 Ne7 7. O-O a6 8.
+Ng5 Ng6 9. Qh5 Qc7 10. Nd5 exd5 11. Bxd5 Rf8 12. Be3 Be7 13. Nxf7 Rxf7 14. f4
+d6 15. Bxf7+ Kxf7 16. f5 Kg8 17. fxg6 hxg6 18. Qd5+ Kh7 19. Rf7 Nc6 20. Rc1 Qd8
+21. Rcf1 Ne5 22. Bd4 Bg5 23. Rf8 Be6 24. Rxd8 Bxd5 25. Rxa8 1-0
+
+[Event "Titled Tue 3rd Sep Early"]
+[Site "chess.com INT"]
+[Date "2024.09.03"]
+[Round "5"]
+[White "Garbuz, Vitaliy"]
+[Black "Balint, Peter"]
+[Result "1-0"]
+[WhiteElo "2199"]
+[BlackElo "2345"]
+[ECO "B21"]
+[PuzzleFEN "r4b1r/pp1k2pp/3qp3/3n1p2/8/P4Q2/1P3PPP/RNB1R1K1 w - - 0 16"]
+[Motif "File-Infiltration"]
+[TriggerMove "16. Nc3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. cxd4 d6 7. a3 Nc6 8. Bd3
+Qc7 9. O-O dxe5 10. dxe5 Nxe5 11. Nxe5 Qxe5 12. Bb5+ Bd7 13. Bxd7+ Kxd7 14. Re1
+Qd6 15. Qf3 f5 16. Nc3 g6 17. Nxd5 exd5 18. Bf4 Qc5 19. Rac1 Qa5 20. b4 Qb5 21.
+Rc7+ Kd8 22. Rd1 Ke8 23. Rxd5 Qb6 24. Qe2+ 1-0
+
+[Event "Titled Tue 1st Apr Early"]
+[Site "chess.com INT"]
+[Date "2025.04.01"]
+[Round "2"]
+[White "Sitbon, Itay"]
+[Black "Suvradeepta, D"]
+[Result "1-0"]
+[WhiteElo "2195"]
+[BlackElo "2324"]
+[ECO "B21"]
+[PuzzleFEN "rqb2rk1/pp3ppp/3N1b2/4p3/2BnP3/5N2/PP2QPPP/R2R2K1 w - - 1 15"]
+[Motif "e5-Break-Attack"]
+[TriggerMove "15. Nxd4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O Nf6 8.
+Qe2 Be7 9. Rd1 Qc7 10. Nb5 Qb8 11. Bf4 e5 12. Bg5 O-O 13. Bxf6 Bxf6 14. Nxd6
+Nd4 15. Nxd4 Qxd6 16. Nf5 Qb6 17. Rd6 1-0
+
+[Event "9th Open"]
+[Site "Foxwoods USA"]
+[Date "2007.04.06"]
+[Round "5"]
+[White "Colding, E"]
+[Black "Castaneda, An"]
+[Result "1-0"]
+[WhiteElo "2186"]
+[BlackElo "2183"]
+[ECO "B22"]
+[PuzzleFEN "r2qkb1r/pp1n1ppp/2bpp3/4P3/2BP4/2P2N2/P4PPP/R1BQ1RK1 w kq - 1 11"]
+[Motif "Tactical-Blow"]
+[TriggerMove "11. d5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. cxd4 d6 6. Bc4 e6 7. Nf3 Bd7 8. O-O
+Bc6 9. Nc3 Nxc3 10. bxc3 Nd7 11. d5 exd5 12. exd6 Bxd6 13. Re1+ Kf8 14. Bxd5
+Nf6 15. Bxc6 bxc6 16. Nd4 Qc7 17. Nf5 Re8 18. Rxe8+ Nxe8 19. Nxd6 Qxd6 20.
+Qxd6+ Nxd6 21. Ba3 1-0
+
+[Event "Goodbye Summer Open"]
+[Site "Omis CRO"]
+[Date "2004.10.06"]
+[Round "1"]
+[White "Ivic, M"]
+[Black "Amizic, Ivan"]
+[Result "1-0"]
+[WhiteElo "2186"]
+[ECO "B50"]
+[PuzzleFEN "r2qk2r/pp1bbppp/3p1n2/3Pn3/8/2N2N2/PP2BPPP/R1BQ1RK1 w kq - 1 11"]
+[Motif "Tactical-Blow"]
+[TriggerMove "11. Nxe5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d6 4. cxd4 e6 5. Nf3 Nc6 6. Nc3 Nf6 7. Be2 Be7 8. O-O
+Bd7 9. d5 exd5 10. exd5 Ne5 11. Nxe5 dxe5 12. d6 Bf8 13. Nb5 Bxb5 14. Bxb5+ Nd7
+15. Qd5 f6 16. Qe6+ Be7 17. dxe7 Qxe7 18. Bxd7+ Kf8 19. Qxe7+ Kxe7 1-0
+
+[Event "Split"]
+[Site "Split"]
+[Date "1998.??.??"]
+[Round "2"]
+[White "Hrvacic, Pavle"]
+[Black "Videki, Sandor"]
+[Result "1-0"]
+[WhiteElo "2185"]
+[BlackElo "2430"]
+[ECO "B22"]
+[PuzzleFEN "rqb2rk1/pp2b1pp/1nn1pp2/1N2N3/8/1B4P1/PB3P1P/R2QR1K1 w - - 0 16"]
+[Motif "Tactical-Blow"]
+[TriggerMove "16. Nxc6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 Nc6 6. Bc4 Nb6 7. Bb3 d5 8. exd6
+Qxd6 9. Na3 dxc3 10. Nb5 Qb8 11. O-O e6 12. g3 Be7 13. Re1 cxb2 14. Bxb2 O-O
+15. Ne5 f6 16. Nxc6 bxc6 17. Nd4 Qb7 18. Nxe6 Bxe6 19. Rxe6 Kh8 20. Qh5 g6 21.
+Qh6 Rad8 22. Rae1 Nc8 23. Bc2 Rf7 24. Bxg6 Rg7 25. Rxe7 Nxe7 26. Bxf6 Ng8 27.
+Qxh7# 1-0
+
+[Event "Landesliga Sued 9899"]
+[Site "Bayern"]
+[Date "1998.??.??"]
+[Round "?"]
+[White "Fauth, Dietmar"]
+[Black "Bensch, Patrick"]
+[Result "1-0"]
+[WhiteElo "2185"]
+[BlackElo "2140"]
+[ECO "B22"]
+[PuzzleFEN "r3k2r/1p1b1ppp/p3p1n1/6N1/2n2P2/N1P3P1/PP5P/1K1R3R w kq - 0 20"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "20. Nxc4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Qxd4 e6 6. Nf3 Nc6 7. Qe4 Qc7 8. Bc4
+Nde7 9. Bf4 Ng6 10. Bg3 d5 11. exd6 Bxd6 12. Na3 a6 13. O-O-O Bf4+ 14. Kb1 Bd7
+15. Ng5 Qe5 16. Bxf4 Nxf4 17. Qxe5 Nxe5 18. g3 Nfg6 19. f4 Nxc4 20. Nxc4 Bc6
+21. Nd6+ Ke7 22. Rhe1 Raf8 23. f5 h6 24. Nxe6 1-0
+
+[Event "4NCL Online Div1 2020"]
+[Site "lichess.org INT"]
+[Date "2020.05.05"]
+[Round "5.93"]
+[White "Terryn, Ezra"]
+[Black "Verma, Aditya"]
+[Result "1-0"]
+[WhiteElo "2184"]
+[BlackElo "2169"]
+[ECO "B21"]
+[PuzzleFEN "r2k1br1/1p1n1Qpp/p7/q3p1N1/3n1p2/2N5/PP3PPP/3R2K1 w - - 2 19"]
+[Motif "File-Infiltration, Mating-Attack"]
+[TriggerMove "19. Ne6+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O a6 8. Qe2
+Nf6 9. Rd1 Bd7 10. Bf4 e5 11. Ng5 exf4 12. Bxf7+ Ke7 13. e5 dxe5 14. Qc4 Qa5
+15. Bg8 Rxg8 16. Qf7+ Kd8 17. Rxd7+ Nxd7 18. Rd1 Nd4 19. Ne6+ Kc8 20. Qe8+ 1-0
+
+[Event "BL9900 (Women)"]
+[Site "Germany"]
+[Date "1999.10.17"]
+[Round "2.3"]
+[White "Regan, Natasha"]
+[Black "Eckhardt, Claudia"]
+[Result "1-0"]
+[WhiteElo "2184"]
+[BlackElo "2166"]
+[ECO "B21"]
+[PuzzleFEN "r4rk1/2qnbppp/1pbpp3/1p3P2/N1PNP3/3QB2P/P5P1/2R2RK1 w - - 0 19"]
+[Motif "c6-Exchange-Sac"]
+[TriggerMove "19. cxb5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 d6 5. c4 e6 6. Nc3 Nf6 7. Nf3 Nbd7 8. O-O
+a6 9. h3 Qc7 10. Be3 Nc5 11. Rc1 Nxd3 12. Qxd3 Be7 13. Na4 Nd7 14. b4 b6 15.
+Nd4 Bb7 16. f4 O-O 17. f5 Bc6 18. b5 axb5 19. cxb5 Rxa4 20. Rxc6 Qa7 21. fxe6
+Nf6 22. exf7+ Rxf7 23. Rc8+ Bf8 24. Ne6 Qd7 25. Rxf8+ Rxf8 26. Nxf8 1-0
+
+[Event "1st 3-0 Thu 1st Jan 2026"]
+[Site "chess.com INT"]
+[Date "2026.01.01"]
+[Round "4"]
+[White "Dyulgerov, Volen"]
+[Black "Mikhailova, I"]
+[Result "1-0"]
+[WhiteElo "2181"]
+[BlackElo "2166"]
+[ECO "B21"]
+[PuzzleFEN "3q1rk1/1b1rbppp/p2p4/n2Bp1N1/1p2P2P/3RB3/PP2QPP1/2R3K1 w - - 1 19"]
+[Motif "Tactical-Blow"]
+[TriggerMove "19. Qh5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 a6 7. O-O d6 8. Qe2
+Be7 9. Rd1 b5 10. Bb3 Ra7 11. Bf4 Rd7 12. Rac1 Bb7 13. h4 Nf6 14. Ng5 O-O 15.
+Rd3 e5 16. Be3 b4 17. Nd5 Nxd5 18. Bxd5 Na5 19. Qh5 Bxg5 20. Bxg5 Qe8 21. Bf6
+Bxd5 22. Qg5 g6 23. Qh6 1-0
+
+[Event "Titled Tue 22nd Jul Early"]
+[Site "chess.com INT"]
+[Date "2025.07.22"]
+[Round "6"]
+[White "Dyulgerov, Volen"]
+[Black "Zaichenko, D"]
+[Result "1-0"]
+[WhiteElo "2181"]
+[BlackElo "2104"]
+[ECO "B21"]
+[PuzzleFEN "r2qkb1r/pp2pppp/3p1n2/4n3/2B3b1/2N2N2/PP3PPP/R1BQ1RK1 w kq - 0 9"]
+[Motif "Tactical-Blow"]
+[TriggerMove "9. Nxe5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Bc4 Nf6 6. Nf3 d6 7. O-O Bg4 8.
+e5 Nxe5 9. Nxe5 dxe5 10. Qb3 e6 11. Qxb7 Be7 12. Bb5+ Kf8 13. Be3 Nd5 14. Bxa7
+Rc8 15. Nxd5 exd5 16. Rac1 Rxc1 17. Rxc1 g6 18. Rc7 Be6 19. Bb6 d4 20. Qc6 d3
+21. Rxe7 Qxe7 22. Bc5 d2 23. Bxe7+ Kxe7 24. Ba4 Rd8 25. Qc7+ Kf6 26. Qxd8+ 1-0
+
+[Event "SVK-ch"]
+[Site "Topolcianky"]
+[Date "1994.??.??"]
+[Round "1"]
+[White "Bednar, Jaromir"]
+[Black "Maslik, Miroslav"]
+[Result "1-0"]
+[WhiteElo "2180"]
+[ECO "B21"]
+[PuzzleFEN "r2r2k1/2q1bppp/p1npbn2/1p2p1B1/1P2P3/PBN2N1P/4QPP1/2RR2K1 w - - 2 17"]
+[Motif "Nd5-Sacrifice"]
+[TriggerMove "17. Nd5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. O-O Nf6 8.
+h3 d6 9. Qe2 a6 10. Bf4 Be7 11. Rac1 O-O 12. Rfd1 Rd8 13. a3 Bd7 14. b4 e5 15.
+Bg5 b5 16. Bb3 Be6 17. Nd5 Qb7 18. Rxc6 1-0
+
+[Event "Ljubljana op"]
+[Site "Ljubljana"]
+[Date "1994.??.??"]
+[Round "?"]
+[White "Pinter, Andrej"]
+[Black "Jaksa, Cvetko"]
+[Result "1-0"]
+[WhiteElo "2175"]
+[ECO "B22"]
+[PuzzleFEN "rb1qbrk1/pp3pp1/1n2pn1p/4N3/3P3B/1BN5/PP3PPP/R2Q1RK1 w - - 6 17"]
+[Motif "Tactical-Blow"]
+[TriggerMove "17. Ng4"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 e6 6. Bc4 Nb6 7. Bb3 d6 8. exd6
+Bxd6 9. cxd4 N8d7 10. O-O O-O 11. Nc3 Nf6 12. Nb5 Bb8 13. Bg5 h6 14. Bh4 Bd7
+15. Nc3 Bc6 16. Ne5 Be8 17. Ng4 Nbd7 18. Ne4 Qc7 19. Nexf6+ Nxf6 20. Bxf6 gxf6
+21. Nxh6+ Kh7 22. f4 Kxh6 23. Qg4 Bc6 24. d5 Bxd5 25. Bxd5 Qc5+ 26. Kh1 Qxd5
+27. Rf3 Qxf3 28. gxf3 1-0
+
+[Event "XIV Carlos Torre"]
+[Site "Merida MEX"]
+[Date "2001.12.14"]
+[Round "1"]
+[White "Hernandez, T"]
+[Black "Wojtkiewicz, A"]
+[Result "1-0"]
+[WhiteElo "2174"]
+[BlackElo "2573"]
+[ECO "C89"]
+[PuzzleFEN "3r1rk1/2qb1ppp/p1npp1n1/1p6/4P2P/1B1NQN2/PP3PP1/2RR2K1 w - - 1 18"]
+[Motif "Tactical-Blow"]
+[TriggerMove "18. h5"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. Qe2 a6 8.
+O-O Nge7 9. Be3 Ng6 10. Rac1 Bd6 11. Bb3 Bf4 12. Rfd1 O-O 13. Na4 Bxe3 14. Qxe3
+b5 15. Nc5 d6 16. Nd3 Bd7 17. h4 Rad8 18. h5 Nge7 19. h6 e5 20. Qg5 Ng6 21. Nh4
+gxh6 22. Qxh6 Kh8 23. Nf5 Rg8 24. Nb4 1-0
+
+[Event "Titled Tue 25th Nov 2025"]
+[Site "chess.com INT"]
+[Date "2025.11.25"]
+[Round "5"]
+[White "Mata Gonzalez, J"]
+[Black "Huber, E"]
+[Result "1-0"]
+[WhiteElo "2164"]
+[BlackElo "2116"]
+[ECO "B21"]
+[PuzzleFEN "6r1/4k2p/p2p1p1b/3p3b/1p1rPP2/4N2P/PP4P1/4RR1K w - - 0 23"]
+[Motif "Tactical-Blow"]
+[TriggerMove "23. Nf5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8.
+Bg5 b5 9. Bb3 Bg4 10. Bxf6 gxf6 11. Bxf7+ Kxf7 12. Qd5+ e6 13. Qxc6 Qc8 14.
+Qxc8 Rxc8 15. Nd4 Rg8 16. Kh1 Ke7 17. h3 Bh5 18. Rae1 Rc4 19. Nc2 Bh6 20. f4 b4
+21. Ne3 Rd4 22. Ncd5+ exd5 23. Nf5+ Kd7 24. Nxd4 dxe4 25. Rxe4 Rc8 26. Rfe1 Bf8
+27. Ne6 Bh6 28. Rxb4 Re8 29. Rb7+ 1-0
+
+[Event "Haarlem AKN op"]
+[Site "Haarlem"]
+[Date "1998.??.??"]
+[Round "5"]
+[White "Regan, Natasha"]
+[Black "Woestenburg, Jochem"]
+[Result "1-0"]
+[WhiteElo "2160"]
+[ECO "B21"]
+[PuzzleFEN "r1bk1b1r/pp3ppp/2n1pn2/4p1N1/2B5/2N5/PP3PPP/R1B1K2R w KQ - 0 10"]
+[Motif "Tactical-Blow"]
+[TriggerMove "10. Nxf7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 Nf6 7. e5 dxe5 8.
+Qxd8+ Kxd8 9. Ng5 e6 10. Nxf7+ Ke7 11. Nxh8 Nd4 12. O-O g6 13. b3 Bg7 14. Ba3+
+Ke8 15. Nb5 Nxb5 16. Bxb5+ Nd7 17. Rac1 a6 18. Rxc8+ Rxc8 19. Bxd7+ Kxd7 20.
+Nf7 Rc2 21. Rd1+ Ke8 22. Nd6+ Kf8 23. Nxb7+ Kg8 24. Rd8+ Kf7 25. Rd7+ Kf6 26.
+g4 Rxa2 27. Be7+ Kf7 28. Nd6+ 1-0
+
+[Event "Titled Tuesday 1st Feb B"]
+[Site "chess.com INT"]
+[Date "2022.02.02"]
+[Round "8"]
+[White "Peterson, Er"]
+[Black "Gracia Alvarez, Gerardo Antonio"]
+[Result "1-0"]
+[WhiteElo "2157"]
+[BlackElo "2237"]
+[ECO "B21"]
+[PuzzleFEN "r1b1kb1r/2qp2pp/4p3/pp1nPp2/3n3N/2P3P1/PP2QPBP/RNB1K2R w KQkq - 2 12"]
+[Motif "Tactical-Blow"]
+[TriggerMove "12. Qh5+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Qxd4 e6 6. Nf3 Nc6 7. Qe4 f5 8. Qe2
+Qc7 9. g3 b5 10. Bg2 a5 11. Nh4 Nd4 12. Qh5+ g6 13. Nxg6 hxg6 14. Qxg6+ Kd8 15.
+Bg5+ Be7 16. cxd4 1-0
+
+[Event "23rd Schlosspark-Open"]
+[Site "Wiesbaden GER"]
+[Date "2011.08.28"]
+[Round "6.48"]
+[White "Ruppert, W"]
+[Black "Beck, Andreas"]
+[Result "1-0"]
+[WhiteElo "2155"]
+[ECO "B21"]
+[PuzzleFEN "r1b2rk1/5pp1/p3R3/1p5Q/5P1P/qB2p1P1/P1R5/6K1 w - - 1 26"]
+[Motif "File-Infiltration"]
+[TriggerMove "26. Re8"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 d6 5. Bc4 Nc6 6. Nf3 Nf6 7. Bg5 e6 8.
+O-O Be7 9. Qe2 a6 10. Rfd1 O-O 11. Rac1 b5 12. Bb3 Bb7 13. e5 Ne8 14. Ne4 Bxg5
+15. Nexg5 Nxe5 16. Nxe5 Qxg5 17. Ng4 h5 18. Ne3 d5 19. g3 Nd6 20. h4 Qf6 21.
+Qxh5 d4 22. f4 dxe3 23. Rxd6 Qxb2 24. Rc2 Qa3 25. Rxe6 Bc8 26. Re8 Bb7 27.
+Qxf7+ Kh8 28. Qh5# 1-0
+
+[Event "ITA-chT"]
+[Site "Italy"]
+[Date "1995.??.??"]
+[Round "?"]
+[White "Spinelli, Doriano"]
+[Black "Marcoli, Paolo"]
+[Result "1-0"]
+[WhiteElo "2155"]
+[ECO "B21"]
+[PuzzleFEN "r1b1k2r/1pq1bppp/p2p1n2/2n1p1B1/2N1P3/2PB1N2/PP2QPPP/R2R2K1 w kq - 2 13"]
+[Motif "Tactical-Blow"]
+[TriggerMove "13. Bxf6"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 4. Bxd3 e6 5. Nf3 d6 6. O-O Nf6 7. Qe2 Nbd7 8. Rd1
+Qc7 9. Bf4 a6 10. Na3 Be7 11. Nc4 e5 12. Bg5 Nc5 13. Bxf6 gxf6 14. Ne3 Be6 15.
+Nh4 O-O-O 16. Bc2 h5 17. Nhf5 h4 18. b4 Bxf5 19. exf5 Ne6 20. fxe6 fxe6 21. Bf5
+exf5 22. Nd5 Qb8 23. Nxe7+ Kd7 24. Nxf5 Ke6 25. Qg4 Kf7 26. Qg7+ Ke6 27. Nd4+
+exd4 28. Rxd4 Rh5 29. Qg4+ 1-0
+
+[Event "Titled Tue 16th Sep 2025"]
+[Site "chess.com INT"]
+[Date "2025.09.16"]
+[Round "5"]
+[White "Fikiet, Alex"]
+[Black "Shapiro, Dan"]
+[Result "1-0"]
+[WhiteElo "2151"]
+[BlackElo "2284"]
+[ECO "B21"]
+[PuzzleFEN "4rbk1/3b2pp/pq1p1r2/1p1R2N1/2n2P2/1B5P/PP2Q1PB/2R4K w - - 1 24"]
+[Motif "Tactical-Blow"]
+[TriggerMove "24. Qd3"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. Bf4 Nf6 8. h3
+e6 9. O-O Qc7 10. Rc1 Qb8 11. Qe2 Ne5 12. Bb3 Be7 13. Rfd1 O-O 14. Nd4 Bd7 15.
+Bh2 b5 16. f4 Nc4 17. e5 Nd5 18. Nxd5 exd5 19. e6 fxe6 20. Nxe6 Qb6+ 21. Kh1
+Rf6 22. Ng5 Bf8 23. Rxd5 Re8 24. Qd3 g6 25. Bg1 Bc6 26. Bxb6 1-0
+
+[Event "28th Czech Rapid G1 2017"]
+[Site "Pardubice CZE"]
+[Date "2017.07.20"]
+[Round "7.72"]
+[White "Dovzhenko, V"]
+[Black "Mutl, Jan"]
+[Result "1-0"]
+[WhiteElo "2151"]
+[ECO "B21"]
+[PuzzleFEN "r1b1k1nr/pp1pqppp/8/n3p3/1bB1P3/1QN2N2/PP3PPP/R1B2RK1 w kq - 6 9"]
+[Motif "f7-h7-Sacrifice"]
+[TriggerMove "9. Bxf7+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Bc4 e5 6. Nf3 Bb4 7. Qb3 Qe7 8.
+O-O Na5 9. Bxf7+ Kf8 10. Bg5 Nxb3 11. Bxe7+ Kxe7 12. Bxb3 Bxc3 13. bxc3 d6 14.
+Ng5 Nf6 15. f4 h6 16. Nf7 Rf8 17. fxe5 Nxe4 18. exd6+ Kd7 19. Ne5+ Ke8 20. Ba4+
+1-0
+
+[Event "Titled Tuesday 8th June"]
+[Site "chess.com INT"]
+[Date "2021.06.08"]
+[Round "5"]
+[White "Iljushina, O"]
+[Black "Hartikainen, J"]
+[Result "1-0"]
+[WhiteElo "2150"]
+[BlackElo "2142"]
+[ECO "B21"]
+[PuzzleFEN "2rr2k1/5pp1/p3p1p1/1pb5/3P2P1/1P2PB1P/3R4/2R3K1 w - - 0 27"]
+[Motif "Tactical-Blow"]
+[TriggerMove "27. Rdc2"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 Nc6 6. Nf3 Bg4 7. Be2 e6 8.
+Nc3 Qa5 9. O-O Nf6 10. h3 Bh5 11. g4 Bg6 12. Be3 Be7 13. Qb3 Qb4 14. Nb5 O-O
+15. Rac1 a6 16. Nc3 Qxb3 17. axb3 Nb4 18. Ne5 Rac8 19. Bf3 Nfd5 20. Rfd1 Rfd8
+21. Rd2 Nxc3 22. bxc3 Nd5 23. c4 Nxe3 24. fxe3 b5 25. Nxg6 hxg6 26. c5 Bxc5 27.
+Rdc2 Bxd4 28. Rxc8 Bxe3+ 29. Kg2 1-0
+
+[Event "Gibraltar Masters 2017"]
+[Site "Caleta ENG"]
+[Date "2017.01.28"]
+[Round "5.111"]
+[White "Lochte, T"]
+[Black "Lochte, S"]
+[Result "1-0"]
+[WhiteElo "2070"]
+[BlackElo "1829"]
+[ECO "B21"]
+[PuzzleFEN "r4rk1/pp2bppp/2b1qn2/6B1/3Q4/2N2N2/PP3PPP/2KR3R w - - 4 14"]
+[Motif "Tactical-Blow"]
+[TriggerMove "14. Rhe1"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d5 4. exd5 Qxd5 5. cxd4 e5 6. Nf3 exd4 7. Qxd4 Nf6 8.
+Nc3 Qe6+ 9. Be3 Nc6 10. Bb5 Bd7 11. Bxc6 Bxc6 12. O-O-O Be7 13. Bg5 O-O 14.
+Rhe1 Qf5 15. Rxe7 Bxf3 16. Re5 1-0
+
+[Event "La Habana olm fin-C"]
+[Site "La Habana"]
+[Date "1966.??.??"]
+[Round "4"]
+[White "Papapostolou, Christos"]
+[Black "Vergara, Pablo"]
+[Result "1-0"]
+[ECO "B21"]
+[PuzzleFEN "2rqr2k/1b1p2bp/p1nQ1pp1/1p6/1P5B/PB3N2/5PPP/2R1R1K1 w - - 3 24"]
+[Motif "File-Infiltration"]
+[TriggerMove "24. Rxe8+"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 g6 5. Bc4 Nc6 6. Nf3 Bg7 7. Qd5 e6 8.
+Qd3 Nge7 9. O-O O-O 10. Rd1 a6 11. a3 b5 12. Bb3 Qc7 13. Bg5 f6 14. Bh4 Rd8 15.
+Rac1 Kh8 16. Nd5 exd5 17. exd5 Qb6 18. dxc6 Nxc6 19. Qd6 Rf8 20. Re1 Qd8 21.
+Bd5 Bb7 22. b4 Rc8 23. Bb3 Re8 24. Rxe8+ Qxe8 25. Re1 Qd8 26. Ba2 Bf8 27. Qd5
+Nxb4 28. Qg8# 1-0
+

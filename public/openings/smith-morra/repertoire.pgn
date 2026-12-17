@@ -1,0 +1,227 @@
+[Event "Mayhem in the Morra: Siberian 1"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Siberian Variation"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Siberian 1"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Qc7 7. O-O Nf6 8. Nb5 { Provoking the Black queen off the c7-square before launching e5. } 8... Qb8 (8... Qd8 9. Bf4 d6 10. Re1) (8... Qa5 9. Bf4 Nh5 10. Bc7 Qb4 11. Rc1 Qxb2 12. Bd6 Bxd6 13. Qxd6) (8... Qb6 9. Bf4 d5 10. Nc7+ Kd8) 9. e5 { Opening the e-file and kicking the f6-knight away from defending d6 and h7. } 9... Ng4 (9... Nxe5? { Trap: Capturing the e5-pawn walks into an unstoppable pin down the e-file. } 10. Nxe5 Qxe5 11. Re1 Qc5 (11... Qb8? { Leaving the queen on the b8-h2 diagonal allows White to seize the dark squares. } 12. Qd4 d6 (12... a6 13. Bf4 d6 14. Bxd6 Bxd6 15. Nxd6+ Kf8 16. Ne4 Qc7 17. Nxf6 gxf6) 13. Bf4 e5 14. Rxe5+ dxe5 15. Bxe5) 12. Bf1 Nd5 13. Bg5 f6 14. Rc1 Qe7 15. Bf4 Nxf4 16. Nc7+ Kf7 17. Nxa8 Qd8 18. Qd4 Nd5 19. Bc4 Bb4 20. Red1 Nb6 21. Bxe6+ Kxe6 22. Nc7+ Kf7 23. Qxb4 d5 24. a4) (9... a6 10. exf6 axb5 11. fxg7 Bxg7 12. Bxb5) 10. Bf4 a6 11. Nd6+ Bxd6 12. exd6 O-O 13. h3 Nf6 14. Ne5 *
+
+[Event "Mayhem in the Morra: Siberian 2"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Siberian 2"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Bc4 Nf6 7. Qe2 { Supporting the e5 advance and preparing Rd1 against Black's d-file. } 7... Qc7 8. e5 Ng4 (8... d5 9. exf6 dxc4 10. Bg5) 9. Bf4 d5 (9... f6 10. Nd5 { Exploiting the pin on the e-file to invade the d5 outpost. }) 10. Bb3 *
+
+[Event "Mayhem in the Morra: Scheveningens 1"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Scheveningen Formation"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Scheveningens 1"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O Nf6 8. Qe2 Be7 9. Rd1 { Lining up the rook with Black's queen and d6-pawn to threaten e5. } 9... e5 (9... Qc7 10. Nb5 Qb8) (9... O-O 10. e5) (9... Bd7 10. Nb5) 10. Be3 O-O 11. Rac1 { Completing development with full central control and pressure along the c- and d-files. } *
+
+[Event "Mayhem in the Morra: Scheveningens 2"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Scheveningen Formation"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Scheveningens 2"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O Be7 8. Qe2 a6 9. Rd1 Qc7 10. Bf4 { Adding pressure to d6 and preparing Rac1 before Black can comfortably develop. } 10... Nf6 (10... Ne5?? { Trap: Trading on e5 opens the c-file straight onto Black's queen. } 11. Bxe5 dxe5 12. Rac1) 11. Rac1 *
+
+[Event "Mayhem in the Morra: Scheveningens 3"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Scheveningen Formation"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Scheveningens 3"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O Nf6 8. Qe2 a6 9. Rd1 Qc7 10. Bf4 Be7 (10... Ne5 11. Bb5+ { Intermediate check wins material or ruins Black's coordination. }) 11. e5 { Breaking open the center while Black's king is still uncastled. } 11... Nh5 (11... dxe5 12. Nxe5 Nxe5 13. Bxe5) 12. Bg5 *
+
+[Event "Mayhem in the Morra: Into the Deep 1"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Kan Formation"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Into the Deep 1"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 b5 7. Bb3 Bb7 8. O-O b4 9. Nd5 { Classic Morra knight sacrifice to rip open the e-file against Black's uncastled king. } 9... exd5 10. Re1 { Keeping the e-file rook in reserve before recapturing on d5 maximizes the pin. } (10. exd5 d6 11. Re1+ Be7 12. Bf4 Kf8 13. Nd4 a5 14. Qf3 a4 15. Bc4 a3 16. bxa3 Rxa3 17. Bb3 Qd7 18. Re2 h5) 10... dxe4 11. Ng5 d5 12. Nxe4 { Sacrificing a second piece to expose Black's king in the center. } *
+
+[Event "Mayhem in the Morra: Chicago Defense"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Chicago Defense"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Chicago Defense"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 a6 6. Bc4 d6 (6... b5 7. Bb3 d6 8. O-O Ra7 9. Be3 Rd7 10. Nd4) 7. O-O Nc6 8. Qe2 b5 9. Bb3 Ra7 10. Be3 Rd7 11. a4 { Undermining Black's overextended queenside pawns before Black can consolidate. } 11... b4 12. Na2 *
+
+[Event "Mayhem in the Morra: Dragon"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Fianchetto Defense"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Dragon"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 (4... g6 5. Nf3 Bg7 6. Bc4 d6 7. Qb3) 5. Nf3 g6 6. Bc4 Bg7 (6... d6 7. Qb3) 7. e5 { Chasing away the f6-defender and targeting the weak f7-square. } 7... Nh6 (7... Nxe5 8. Nxe5 Bxe5 9. Bxf7+ Kxf7 10. Qd5+ Kg7 (10... e6?? 11. Qxe5 Qf6 12. Qg3 { Preserving the queen on the kingside dark squares keeps a decisive attack. } 12... Qf5) 11. Qxe5+ Nf6 12. O-O d6 13. Qe2) 8. O-O O-O 9. Bf4 d6 10. exd6 exd6 11. Re1 Bg4 12. Qd2 *
+
+[Event "Mayhem in the Morra: Professional's Choice 1"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Paulsen Formation"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Professional's Choice 1"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 a6 7. O-O Nge7 8. Bg5 { Pinning the e7-knight to provoke weakening pawn moves on the kingside. } 8... f6 (8... h6 9. Be3 Ng6 (9... b5 10. Bb3) 10. Bb3) 9. Be3 Ng6 (9... b5 10. Bb3 Bb7 (10... Na5 11. Nd4) 11. Nd5) 10. Bb3 Be7 (10... b5 11. Nd5) 11. Na4 { Taking advantage of the b6-outpost left behind by ...a6. } *
+
+[Event "Mayhem in the Morra: Professional's Choice 2"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Professional's Choice 2"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 Nge7 7. Bg5 { Provoking ...f6 or ...h6 before Black plays ...a6. } 7... a6 (7... f6? { Weakening the a2-g8 diagonal prematurely gives White an easy target. } 8. Be3 Ng6 9. O-O Be7 10. Nb5) 8. O-O h6 9. Bh4 g5 10. Bg3 Ng6 11. Nd5 d6 12. Ne3 *
+
+[Event "Mayhem in the Morra: Early Bishop Out 1"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Early Bishop Out 1"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Bc5 (5... Bb4 6. Qd4 { Double attack on b4 and g7 disrupts Black's coordination immediately. }) 6. Bc4 Ne7 7. O-O Ng6 (7... a6 8. e5) 8. h4 { Launching an immediate flank attack against the misplaced g6-knight. } 8... Nxh4 9. Ng5 Ng6 10. Qh5 Be7 11. Bf4 a6 12. Rad1 *
+
+[Event "Mayhem in the Morra: Early Bishop Out 2"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Morphy Defense"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Early Bishop Out 2"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 e6 5. Nf3 Nc6 6. Bc4 Bc5 (6... Bb4 7. O-O Nge7 8. Qc2) (6... a6 7. O-O Qc7 8. Nd5) 7. O-O Nge7 8. e5 { Seizing space and preparing Ne4 to invade the weakened d6-square. } *
+
+[Event "Mayhem in the Morra: Taylor's Temple of Doom"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Taylor's Temple of Doom"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 Nf6 7. e5 { Trading queens to trap Black's king in the center with a lead in development. } 7... dxe5 (7... Ng4 8. exd6) 8. Qxd8+ Nxd8 (8... Kxd8 9. Ng5 Na5 10. Bb5) 9. Nb5 Rb8 10. Nxe5 *
+
+[Event "Mayhem in the Morra: Taylor's Temple of Doom 2"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Classical Formation"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Taylor's Temple of Doom 2"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 a6 7. O-O Nf6 8. Bf4 { Controlling the h2-b8 diagonal and preventing ...e5 while preparing Qe2 and Rfd1. } 8... e6 (8... Bg4 9. h3 Bxf3 (9... Bh5 10. g4) 10. Qxf3 e6 11. Rfd1) 9. Qe2 *
+
+[Event "Mayhem in the Morra: Finegold's Line"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Finegold Defense"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Finegold's Line"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 d6 5. Nf3 e6 6. Bc4 a6 7. O-O Be7 8. Qe2 Nf6 9. Rd1 b5 (9... Nbd7 10. e5 dxe5 11. Nxe5 O-O 12. Bf4) 10. e5 { Ignoring the attacked bishop to shatter Black's center and kingside pawn structure. } 10... bxc4 11. exf6 gxf6 12. Nd2 *
+
+[Event "Mayhem in the Morra: Searching for Refutation"]
+[Date "2022.06.01"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Accepted, Chicago Defense"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Searching for Refutation"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 d6 5. Nf3 e6 6. Bc4 a6 7. O-O Nf6 8. Qe2 b5 9. Bb3 Nbd7 10. Rd1 Bb7 (10... Be7 11. e5 dxe5 12. Nxe5 Qb6 13. Be3 Qb7 14. Bd4) 11. Bf4 b4 (11... Qb8? { Passive defense of d6 lets White strike immediately with Nd5. } 12. Nd5) 12. Nd5 *
+
+[Event "Mayhem in the Morra: Declining the Gambit"]
+[Date "2022.06.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Declining the Gambit"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 (2... d6 3. dxc5) (2... e6 3. d5) 3. c3 d5 (3... e5 4. Nf3 Nc6 5. Bc4 Nf6 6. Ng5) (3... d6 4. cxd4) (3... Qa5 4. Bd2) (3... g6 4. Nf3 Bg7 5. cxd4) 4. exd5 Qxd5 (4... Nf6 5. Bb5+ { Developing with check and disrupting Black's piece coordination. }) 5. cxd4 e5 (5... Nc6 6. Nf3 Bg4 7. Nc3 Bxf3 8. Nxd5) 6. Nf3 exd4 (6... Nc6 7. Nc3 Bb4 8. Bd2 Bxc3 9. Bxc3 e4 10. Ne5 Nxe5 11. dxe5) 7. Qxd4 { Reaching a favorable IQP-free endgame/middlegame with active piece play. } *
+
+[Event "Mayhem in the Morra: Morra-Maroczy"]
+[Date "2022.06.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B21"]
+[Opening "Sicilian Defense: Smith-Morra Gambit Declined, Push Variation"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "Morra-Maroczy"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 d3 (3... dxc3 4. Nxc3 Nc6 5. Nf3 e6 6. Be2 Qc7 7. O-O Nf6 8. Qa4) 4. Bxd3 { Transitioning into a Maroczy Bind structure with a lead in development. } 4... d6 (4... d5 5. Bb5+) 5. c4 Nc6 6. h3 g6 7. Nf3 Bg7 8. O-O Nf6 9. Nc3 O-O 10. Be3 *
+
+[Event "Mayhem in the Morra: 3...Nf6"]
+[Date "2022.06.02"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B22"]
+[Opening "Sicilian Defense: Alapin Variation, Smith-Morra Declined"]
+[StudyName "Mayhem in the Morra"]
+[ChapterName "3...Nf6"]
+[Orientation "white"]
+
+1. e4 c5 2. d4 cxd4 3. c3 Nf6 4. e5 Nd5 5. Nf3 d6 (5... e6 6. cxd4 d6 7. a3) (5... Nc6 6. Bc4 Nb6 7. Bb3) 6. Qxd4 { Pressuring the d5-knight immediately and preparing Nbd2-c4. } 6... e6 7. Nbd2 Nc6 8. Bb5 Bd7 9. Bxc6 Bxc6 10. Nc4 dxe5 11. Ncxe5 *

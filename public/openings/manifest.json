@@ -1,0 +1,18 @@
+[
+  {
+    "id": "smith-morra",
+    "name": "Smith-Morra Gambit",
+    "subtitle": "1. e4 c5 2. d4 cxd4 3. c3",
+    "side": "white",
+    "repertoirePath": "/openings/smith-morra/repertoire.pgn",
+    "puzzlesPath": "/openings/smith-morra/puzzles.json"
+  },
+  {
+    "id": "kings-gambit",
+    "name": "King's Gambit",
+    "subtitle": "1. e4 e5 2. f4",
+    "side": "white",
+    "repertoirePath": "/openings/kings-gambit/repertoire.pgn",
+    "puzzlesPath": "/openings/kings-gambit/puzzles.json"
+  }
+]

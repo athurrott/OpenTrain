@@ -1,0 +1,1024 @@
+[Event "King's Gambit | Full Repertoire: KGA: Fischer Defense 3...d6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Fischer Defense 3...d6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/lLHwjwGS"]
+[ECO "C34"]
+[Opening "King's Gambit Accepted: Fischer Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 d6 $1
+{ The Fischer Defense, named after the 11th world champion: Robert Fischer. This is also Stockfish's favorite option for black. Fischer called 3... d6 "a high-class waiting move." The idea of it is to free up the LSB and take away the e5 square for the white knight. }
+4. Bc4 { Developing and getting ready to castle. } 4... h6 $1
+{ This move might look weird at first, but it actually makes a lot of sense, because it prepares for g5 on the next move. The most popular move for white is to castle, but black's going to get a very comfy position after g5. }
+5. h4 $1
+{ This is an important move because g5 is no longer possible for black. } 5...
+Nf6 { A developing move. } ( 5... Nc6 6. d4 { Taking the center } 6... Nf6 7.
+Nc3 { Protecting e4. } 7... Nh5 8. d5 $1
+{ Kicking away the knight and freeing up the d4 square for our f3 knight. }
+8... Ne7 ( 8... Ne5 $4
+{ The most popular move, but this simply loses a piece. } 9. Nxe5 $1 dxe5 10.
+Qxh5 $18 ) ( 8... Nb8 9. Ne2 $13 { A very sharp position again. } ) 9. Nd4 $13
+{ A very sharp position. Stockfish likes black more slightly, but white is the one with an 80% winrate. }
+) 6. Nc3 $1
+{ The only good move, white protect e4. Now it's definitely not great to castle kingside, that would be suicide because black would do a massive pawnstorm. White should now focus on trying to castle queenside. }
+6... Bg4 ( 6... Be7 7. d4 { Taking the center. } 7... Nh5
+{ Black wants to hop a knight to g3. We have a nice counter: } 8. Ne2 $1
+{ Controlling g3 } 8... O-O 9. Bxf4 Bg4 10. Qd2 Nd7 11. O-O-O $14
+{ Material is equal, white has a massive center, fully developed, and good piece placement. The engine-o-meter says it's equal, but I think most people prefer white here ;) }
+) ( 6... Nc6 7. d4 { Taking the center } 7... Nh5 8. Nd5 $1 Ng3 9. Bxf4 Nxh1
+10. Qd2 Be7 11. O-O-O ) 7. d4
+{ Dominating the center and attacking f4, there's no way to stop white from winning that pawn. }
+7... Be7 { Preparing to O-O } ( 7... Nh5 $2
+{ The most popular move, but it's a mistake because of this brilliant sequence! :D }
+8. Ne5 $3 { Sacrificing the QUEEEEEEN! } 8... Bxd1 $4 ( 8... dxe5 9. Qxg4 Nf6
+10. Qf5 Qxd4 ( 10... exd4 11. Nd5 Nc6 12. Bxf4 $16
+{ White's position is really great. } ) 11. Qc8+ Qd8 $4 12. Bxf7+ $1
+{ Forcing the king away from the queen. If black takes the bishop, we just grab the free queen. }
+12... Ke7 13. Qe6# { Checkmate! } ) 9. Bxf7+ Ke7 $7 10. Nd5#
+{ A nice legal's mate! } ) 8. Bxf4 O-O ( 8... Nh5 9. Be3 Ng3 10. Rg1 Bxh4 11.
+Bf2 { White's ok, just castle queenside. Mr. Fish gives +1 } ) 9. Qd2 $14
+{ Next up is O-O-O and white gets a pretty comfortable position. } *
+
+[Event "King's Gambit | Full Repertoire: KGA: MacLeod Defense 3...Nc6?!"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: MacLeod Defense 3...Nc6?!"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/28KgogES"]
+[ECO "C34"]
+[Opening "King's Gambit Accepted: MacLeod Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 Nc6 $6
+{ This is the MacLeod Defense, it is the most popular move at under-2000 level. It's not great because it allows white to gain the center with 4. d4! }
+4. d4 $1 { These pawns control a lot of squares! Also f4 is left undefended. }
+4... d5 { The most popular move from black. } ( 4... g5 { Protecting f4. } 5.
+h4 $1 g4 ( 5... f6 $4 { A common beginner mistake. } 6. Nxg5 $1
+{ Opening up the diagonal for the queen. } 6... fxg5 7. Qh5+ Ke7 8. Qxg5+ Nf6 (
+8... Ke8 9. Qh5+ Ke7 10. Bxf4
+{ With lot's of compensation for white. The engine gives +4.2. } ) 9. e5 $18
+{ the engine gives +2.4 } ) 6. Ne5 Nxe5 7. dxe5 $10
+{ It's equal. White will pick up some pawns later on. } ) 5. exd5 Qxd5
+{ White can now gain tempo by kicking the queen away. } 6. Nc3 $1 Bb4
+{ Black pins the knight so that that the queen is no longer under attack. } (
+6... Qe6+ $2
+{ The most popular move. This is no problem for us, white wants to castle anyway. }
+7. Be2 $1
+{ We can castle on the next move, most of black's pieces haven't even left the 8th rank. Surprisingly, 70% blunders the basic fork tactic :) }
+7... Qf6 ( 7... Bb4 $4 8. d5 { We win a free piece! } ) ( 7... Nf6 $4 8. d5
+{ Same thing! } ) ( 7... Bd6 $4 8. d5 { And again! } ) 8. O-O
+{ White is almost fully developed, meanwhile black's king is still in the center, queen is awkwardly placed, and most pieces are undeveloped. The engine gives +1.7 }
+) 7. Bd3 $1 { Getting ready to castle. } 7... Bg4 ( 7... Nxd4 $4
+{ Another common beginner mistake, we can go ahead and happily take it. } 8.
+Nxd4 $1 Qxd4 9. Bb5+ $1
+{ Giving a check and now the black queen is left undefended. We can grab it on the next move. }
+) 8. O-O $16 { White is a bit better, Stockfish gives +0.9 for white. } *
+
+[Event "King's Gambit | Full Repertoire: KGA: Modern Defense 3...d5 with 4...Qxd5?!"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Modern Defense 3...d5 with 4...Qxd5?!"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/ehicX2so"]
+[ECO "C36"]
+[Opening "King's Gambit Accepted: Modern Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 d5 $5
+{ An interesting option from black. Black intends to immediately open up the position. }
+4. exd5 Qxd5 $6
+{ This is the Modern Defense, although it ain't great because white gets tempo by kicking the queen around. A much better move would be 4...Nf6!: the Abbazia Defense, covered in the next chapter. }
+5. Nc3 $1 { Hitting the queen while developing. } 5... Qe6+ ( 5... Qd8 6. d4
+Bd6 7. Bc4 Ne7 $4 { A common blunder. White has only one winning move. } ( 7...
+Nf6 8. Qe2+ Qe7 9. Qxe7+ Kxe7 10. O-O $14
+{ White is ahead in development, also black's f4 pawn is very weak. Stockfish gives +0.5 for white. }
+) 8. Ng5 $1 { double attacking f7. } 8... O-O 9. Qh5 { A fork. } 9... h6 10.
+Nxf7 Rxf7 11. Qxf7+ Kh8 12. Bxf4 Bxf4 13. Qxf4 $18 { White is up an exchange. }
+) 6. Be2 { Blocking the check but also preparing to castle kingside. } 6... Bd6
+7. O-O { Bringing the king out of the center. } 7... Ne7
+{ Black prepares to castle too. } 8. d4 $14
+{ Giving the DSB some space to breathe. Stockfish gives +0.2. Black is a bit behind in development and the queen is awkwardly placed. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Abbazia Defense 3...d5 with 4...Nf6!"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Abbazia Defense 3...d5 with 4...Nf6!"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/nDwV5ty3"]
+[ECO "C36"]
+[Opening "King's Gambit Accepted: Abbazia Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5 Nf6
+{ This is the Abbazia Defense, black doesn't immediately recapture the d pawn, instead continues developing, and our d pawn is still hanging. It's very easy to go wrong here for white. }
+5. Bc4 { This is the most popular move at master level. Preparing to castle. }
+5... Nxd5 6. O-O Be6 ( 6... Be7 7. d4 { Striking the center. } 7... O-O 8. Bxd5
+{ Removing the defender of the f pawn. } 8... Qxd5 9. Bxf4 $10 ) 7. Bb3
+{ Bringing the bishop to a safer square, where it's protected. } 7... Bd6 8. c4
+{ Gaining space in the center. } 8... Nf6 9. d4 O-O 10. Nc3 $10
+{ It's an equal game with chances for either side. } *
+
+[Event "King's Gambit | Full Repertoire: KGA: Schallopp Defense 3...Nf6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Schallopp Defense 3...Nf6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/2UmOnMWv"]
+[ECO "C34"]
+[Opening "King's Gambit Accepted: Schallopp Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 Nf6 $1
+{ This is the Schallopp Defense. It's one of the better options for black. } 4.
+e5 { Kicking away the horse. } 4... Nh5 ( 4... Nd5 $2 5. Nc3 $1 Nxc3 6. dxc3
+{ Opening up the d file and freeing the DSB. } 6... d5 7. Bxf4 Be7 8. Qd2 O-O
+9. O-O-O $14
+{ Material is equal, our king is safe, and 2 pieces are developed. Next up is to start a pawn storm on the kingside with h4. }
+) ( 4... Ne4 $2 5. d3 Nc5 ( 5... Ng5 6. Bxf4 Nxf3+ 7. Qxf3 $14 ) 6. d4
+{ Supporting the e pawn and hitting the knight. } 6... Ne4 7. Bd3 $16 ) ( 4...
+Qe7 $2 { black pins the pawn. } 5. Qe2 $1 { Breaking the pin. } 5... Nd5 6. c4
+Nb4 7. d4 $16 { We control the center. White has a +1.4 advantage. } ) ( 4...
+Ng4 $2 5. h3 $1 Nh6 6. d4 $16 ) 5. Qe2 Be7 6. d4 { Taking the center. } 6...
+O-O 7. Bd2 d6 8. Nc3 Bg4 9. O-O-O $15
+{ White castles queenside, securing the king's safety. Stockfish says black is slightly better, but both sides have chances. It 's still a double edged position. You can't always get the advantage every time \('-')/. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Cunningham Defense 3...Be7"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Cunningham Defense 3...Be7"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/t9A6aG5Y"]
+[ECO "C35"]
+[Opening "King's Gambit Accepted: Cunningham Defense, Bertin Gambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 Be7
+{ This is the Cunningham Defense, it gets seen much more often at +1800 level. Black just wants to castle as fast as possible }
+4. Bc4 $1 { Aiming at f7. } 4... Bh4+
+{ You will see this pretty much every time. Black forces white to move the king if he doesn't want to lose more pawns from his army. White has 2 options: Play Kf1 and you get an 'ok' game, or spice things up a bit with g3! }
+5. g3 $5
+{ White's winrate immediately spikes up to 56%! This is the Bertin Gambit, one of the most craziest gambits in the King's Gambit. We'll sac 3 pawns! }
+5... fxg3 6. O-O $1 { The absolute best move! } 6... gxh2+ 7. Kh1 $1
+{ Black is up "3 pawns"! But we can take h2 anytime we want. For now we'll use it as an 'umbrella pawn'. }
+7... d6 $2 ( 7... d5
+{ The best move from black. Blocking white from getting any action on f7. But many players might miss this, and then white gets the advantage. }
+8. exd5 Bg4 9. Qe2+ Ne7 10. d6 Qxd6 ( 10... cxd6 $4 11. Bxf7+ Kxf7 ( 11... Kf8
+12. Be6 $18 ) 12. Nxh4+ Kg8 13. Qxg4 $18 ) 11. Bxf7+ Kxf7 $4 ( 11... Kd8 12.
+Qg2 $13
+{ It's an unclear position, black is a bit better, but both sides get chances. }
+) 12. Nxh4+ Ke8 13. Qxg4 $16 ) ( 7... Nh6 $2 8. d4 $1
+{ White has full compensation for the 3 pawns. Next we want to grab the knight on h6 (if it doesn't move away). }
+) ( 7... Bg3 $2 8. Bxf7+ Kxf7 9. d4 $1 Nf6 ( 9... Ke8 10. Bg5 Nf6 ( 10... Ne7
+11. Nh4 $16 ) 11. e5 ) 10. Ng5+ Kf8 11. e5 ) ( 7... Be7 $4
+{ this leads to checkmate. } 8. Bxf7+ $3 Kxf7 9. Ne5+ $1
+{ Opening up the rook. } 9... Ke8 10. Qh5+ g6 11. Nxg6 Nf6 12. Rxf6 $3 Bxf6 13.
+Ne5+ $1 { Now just give checks. } 13... Ke7 14. Qf7+ Kd6 15. Nc4+ Kc5 16. Qd5+
+Kb4 17. a3+ Ka4 18. b3# ) 8. Bxf7+ $1 { Bringing the king to the f file. } 8...
+Kxf7 9. Ng5+ $1 Kg6 ( 9... Ke8 10. Qh5+ { A fork. } 10... g6 11. Qxh4
+{ Black's king is exposed, cannot castle, and completely not developed. } 11...
+h6 $4 { Another fun variation I want to show. } 12. Rf8+ $3 Kxf8 13. Ne6+
+{ White wins the queen!! } ) 10. Nf7
+{ The best move from black is 10...Nh6! temporarily sacrificing the queen, but black wins it back later on. }
+10... Qe7 $4 ( 10... Nh6 $3 11. Nxd8 Bg4 12. Rf3 Rf8 13. Rxf8 Bxd1 14. Ne6 $10
+{ With perfect play, it's equal. But it's really easy for black to mess up. } )
+11. Nxh8+ $1 Kh6 12. d4+ g5 13. Nc3 $1
+{ Black's king is way too weak. White has a +2 advantage. } *
+
+[Event "King's Gambit | Full Repertoire: KGA: Becker Defense 3...h6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Becker Defense 3...h6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/DlRbGOaL"]
+[ECO "C34"]
+[Opening "King's Gambit Accepted: Becker Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 h6 $5
+{ This is the Becker Defense. The idea of 3...h6 is to prepare for g5. } 4. Nc3
+{ Simply developing and supporting e4. } 4... g5 5. d4
+{ Taking the center and freeing up the bishop. } 5... Bg7
+{ The bishop is most active here. } ( 5... g4 $2 6. Bxf4 $1
+{ The top engine move! } 6... gxf3 7. Qxf3
+{ White has more than enough compensation for the knight. Stockfish give +2.6 for white. }
+) 6. g3 $1 { Trying to get rid of black's annoying f pawn. } 6... fxg3
+{ Here we're gonna play a much rarer move: } ( 6... g4
+{ Black absolutely doesn't want to trade the f4 pawn. This is no problem, we just move away. }
+7. Nh4 $1 { Rerouting to f5 } 7... f3 8. Nf5 $16
+{ White has pawns in the center and 2 well placed knights. Black has 2 overextended pawns, and only a bishop developed. Stockfish gives +1.2 for white. }
+) 7. Qe2 $1
+{ There is no need to take the pawn right away, development comes first! } 7...
+gxh2 8. Be3 $1
+{ Again, just keep developing. We can grab h2 any time we want. } 8... d6 9.
+O-O-O $13
+{ White is fully developed (except the LSB, but we can develop that soon enough), All of black's pieces are still on the 8th rank except the bishop. It's about equal with perfect play. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Bonsch-Osmolovsky Variation 3...Ne7"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Bonsch-Osmolovsky Variation 3...Ne7"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/v6SG3r7B"]
+[ECO "C34"]
+[Opening "King's Gambit Accepted: Bonsch-Osmolovsky Variation"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 Ne7
+{ Preparing for a flexible development. The game takes a strategic turn. Black plans to reroute to g6. This is called the Bonsch-Osmolovsky Variation, It's pretty rare so you won't face it so often :) }
+4. Nc3 Ng6 { Controlling e5 and supporting f4. } 5. d4 Bb4
+{ The bishop enters the game, pinning the knight. } 6. h4 $1
+{ White injects energy with a pawn storm. } 6... d5
+{ Black opts for a solid central break. } ( 6... h5
+{ Stopping white from pushing further. } 7. Bc4 d6 $2 { A common mistake. } 8.
+Ng5 $1 { Double attacking f7. } 8... Be6
+{ Castling doesn't work because it would leave the h pawn hanging. } 9. Bxe6
+fxe6 10. O-O $16 ) 7. h5 { Pushing further into black's territory. } 7... Ne7
+8. e5 $14
+{ White advances, clamping down on the center. White is slightly better. } *
+
+[Event "King's Gambit | Full Repertoire: KGA: 3...Bc5?"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: 3...Bc5?"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/Fese2HVt"]
+[ECO "C34"]
+[Opening "King's Gambit Accepted: King's Knight's Gambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 Bc5 $2
+{ A common beginner mistake, this doesn't do anything for black. White can now continue developing while hitting the bishop. }
+4. d4 $1 { Kicking the bishop and freeing up the DSB to grab the f pawn. } 4...
+Bb6 5. Bxf4 $16
+{ White has a massive center, material is equal, two pieces developed, and an open f file for the rook. Meanwhile black has only a bishop on b6 chilling. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Wagenbach Defense 3...h5"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Wagenbach Defense 3...h5"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/M0XFaH3s"]
+[ECO "C34"]
+[Opening "King's Gambit Accepted: Wagenbach Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 h5 $6
+{ This is the Wagenbach Defense. You'll probably never face this, but I included it anyway. :) }
+4. d4 { Taking control of the center. } 4... g5
+{ Gaining space on the kingside. } 5. h4 { Challenging the g pawn. } 5... g4 6.
+Ng5
+{ You might think; Wait, black traps the knight after f6!, and yes, you are correct, but we'll get some compensation for it. }
+6... f6 7. Bxf4 $1
+{ This is the King's Gambit, sacrifices are normal ;) This is the top engine move. White will get enough compensation for it. }
+7... fxg5 8. Bxg5 Be7 ( 8... Ne7 9. Nc3 d6 10. Bc4 $16
+{ Mr. Fish gives +2.4 for white. Next we'll castle and black will have HUGE problems along the f file. }
+) 9. Qd2 $1
+{ The only move that keeps the advantage, white supports the bishop on g5. }
+9... Bxg5 10. hxg5
+{ We're down material, we don't want to take the queens off the board. } 10...
+d6 11. Nc3 Nc6 ( 11... Be6 12. Bd3 Ne7 13. O-O-O $16
+{ The next step is to break through the center with d5 or e5. Stockfish gives black a +1.5 advantage. }
+13... Qd7 14. d5 Bf7 15. e5 dxe5 16. Qe3 ) 12. Bc4
+{ Next up is O-O and black will have HUGE problems along the f file! It's +2.2 for white! }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Classical Variation with 4...d5"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Classical Variation with 4...d5"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/JvZUH9do"]
+[ECO "C39"]
+[Opening "King's Gambit Accepted: King's Knight's Gambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5
+{ The pawns advance, and the battle for space begins. This is called the Classical Variation from the KGA. It's the most popular move. }
+4. h4 { Challenging the g pawn. } 4... d5 $1
+{ Black begins to open files and challenge the center. } 5. exd5 g4
+{ Gaining space on the kingside. } 6. Ne5 Qxd5 7. d4
+{ Supporting the knight and opening up the DSB. } 7... Nc6 8. Nxc6 Qxc6 9. Bxf4
+{ Finally recapturing. } 9... Bf5 10. Qd2 $10
+{ White plans to castle queenside. Note: white isn't giving away the c pawn, black's will be hanging too. The position is equal. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Punish 4...f6??"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Punish 4...f6??"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/hryv87g2"]
+[ECO "C39"]
+[Opening "King's Gambit Accepted: King's Knight's Gambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 $1 g5 4. h4 f6 $4
+{ A VERYYY common blunder, made over 120,000 times! :D It's good to be prepared for this, because you'll probably face this from time to time. Now white has a nice move: }
+5. Nxg5 $1 { Clearing the way for the queen. } 5... fxg5 6. Qh5+
+{ Forcing the king to bongloud } 6... Ke7 $7 { The only move } 7. Qxg5+
+{ just keep checking! } 7... Ke8 $2 { It's now +10 already! } ( 7... Nf6 8. e5
+$18 { This is very winning for white, the engine gives +5.2 } ) 8. Qh5+ $1
+{ The only move that secures the win } 8... Ke7 9. Qe5+
+{ Now we just want to bring the black king closer to us. } 9... Kf7 $7 10. Bc4+
+$1 { There's no need to grab the rook, we just bring the king closer to us. }
+10... Kg6 11. h5+ Kh6 $7 { the only move } 12. Qxf4+ Qg5 ( 12... Kg7 13. h6+
+Nxh6 14. Qxh6# ) 13. Qxf8+ Qg7 $7 14. d4# { Checkmate! } *
+
+[Event "King's Gambit | Full Repertoire: KGA: Kieseritzky Gambit 5. Ne5 Nf6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Kieseritzky Gambit 5. Ne5 Nf6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/DQSuGfni"]
+[ECO "C39"]
+[Opening "King's Gambit Accepted: Kieseritzky Gambit, Berlin Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5
+{ This marks the beginning of the Kieseritzsky Gambit. } 5... Nf6 6. Nxg4
+{ White takes g4, but black can now grab e4. } 6... Nxe4 7. d3
+{ Kicking away the knight from the center. } 7... Ng3
+{ Attacking the rook, but white has a really brilliant response: } 8. Bxf4 $3
+{ The only good move! Rh3/Rg1 would be responded with with Qe7+!, which will be a nightmare for white. }
+8... Qe7+ { The most popular move. } ( 8... Nxh1
+{ This line leads to a pretty drawish position. } 9. Qe2+ $3 Qe7 ( 9... Be7 $4
+{ A HUGE blunder! It blunders mate in 2! } 10. Nf6+ Kf8 $7 11. Bh6#
+{ Checkmate! } ) 10. Nf6+ $1 { The only move that doesn't lose! } 10... Kd8 11.
+Bxc7+ $3 { Forcing the king to come out. } 11... Kxc7 $7 12. Nd5+
+{ Forking the king and queen. } 12... Kd8 13. Nxe7 Bxe7 $10
+{ Black's still up a bit of material, but it's still 0.0, although good to note that white has a 54% winrate :D }
+) 9. Be2 Nxh1 $4
+{ The most popular move, but it loses due to this brilliant sequence: } ( 9...
+Rg8 $1 { The best move for black. } 10. Bxg3 $1 Rxg4 $1
+{ The queen is pinning the LSB, so black is able to pick up this piece. } 11.
+Bf2 $1 Rxg2 12. Nc3 $13
+{ Stockfish says 0.0, but it's still dangerous for either side. This position has been reached a dozen of times in the masters database, most of them ended in a draw. }
+) 10. Bg5 $1 { Controlling e7 and d8. White prepares for Nf6+ } 10... Qb4+
+{ The most popular move, it just postpones black's downfall. } ( 10... Qe6 11.
+Nf6+ $1
+{ Forcing black's king to move to the dark squares, where he will meet with our monster dark-squared bishop. }
+11... Kd8 12. Nd5+ $1 f6 ( 12... Be7 13. Bxe7+ Ke8 14. Nxc7+ Kxe7 15. Nxe6 Kxe6
+$18 { White's up material } ) 13. Bxf6+ Ke8 14. Nxc7+ Kf7 15. Nxe6 Kxf6 16.
+Nxf8 Rxf8 $18
+{ White's up 3 points of material. Also, all black's pieces placement are really trash. Stockfish says +7 for white. }
+) ( 10... Qd6 11. Nf6+ Kd8 12. Ne4+ $18 ) 11. c3 $1
+{ Kicking the queen. There really isn't anything black can do. the Nf6+ threat is still there. }
+11... Qxb2 12. Nf6+ $1 Kd8 ( 12... Ke7 13. Qa4 $3
+{ The queen is going to e4, the } 13... Qxa1 ( 13... Ng3
+{ Controlling the e4 square. } 14. Nd5+ Kd6 15. Qf4+ Kxd5 16. Bf3+ Kc5 17. Qd4+
+Kb5 18. c4+ Ka6 19. Qxb2 $18
+{ White is totally winning, the king is really weak. } ) 14. Qe4+ Kd6 15. Qd5+
+Ke7 16. Qe5+ Kd8 17. Qe8# ) 13. Nd5+ Be7 ( 13... Ke8 14. Nxc7# { Checkmate! } )
+14. Bxe7+ Ke8 15. Ba3 $1 Qxa1 16. Bh5 $3
+{ An absolutely BRILLIANT move! Every other move loses! The LSB Prepares to sacrifice himself on f7 to bring the king out. }
+16... Qxa2 ( 16... Kd8 17. Be7+ Ke8 18. Bxf7+ Kxf7 19. Qf3+ Ke6 20. Qf6+ Kxd5
+21. c4# ) 17. Bxf7+ Kxf7 18. Qf3+
+{ Now white just gives checks to lure the king forward. } 18... Ke6 19. Nxc7+
+Ke5 20. d4#
+{ An absolutely astonishing checkmate! White checkmates black while being down 10 points of material!! }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Kieseritzky Gambit 5. Ne5 h5"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Kieseritzky Gambit 5. Ne5 h5"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/7nY6dK6I"]
+[ECO "C39"]
+[Opening "King's Gambit Accepted: Kieseritzky Gambit, Long Whip"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. h4 g4 5. Ne5 h5
+{ This variation of the Kieseritzsky Gambit is called the "Long Whip" :) Black defends the g pawn. }
+6. Bc4 Nh6 { Black protects f7. } ( 6... Rh7 { Another way to protect f7. } 7.
+d4 { Taking the center. } 7... d6 8. Bxf7+ $1
+{ It's ok, to sacrifice 2 pieces for the rook, usually don't do it, but this position is an exception, because black gets a weaker king. }
+8... Rxf7 9. Nxf7 Kxf7 10. Bxf4 $13
+{ It's equal, but white has a 65% winrate! } ) 7. d4 { Taking the center. }
+7... d6 8. Nd3 $14
+{ Retreating the knight. It's well placed here. We'll win back the sacrificed pawn on the next move, white is slightly better. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Single Muzio Gambit"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Single Muzio Gambit"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/CcrvhcZJ"]
+[ECO "C37"]
+[Opening "King's Gambit Accepted: Muzio Gambit, Sarratt Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 g4 5. O-O $1
+{ You have to play this move, trust me. Moving the knight away, would be responded with Qh4+, and you don't want to deal with that. Black didn't develop a single piece yet and he has made his kingside weaker. So, the sacrificed knight is justified for white. }
+5... gxf3 6. Qxf3 Qf6 7. d3 $5
+{ Okay, I'm first showing this line, for people that are not a huge fan of sacrificing 7 points worth of material to be a show-off to their opponent. This is the safe line of the Muzio Gambit, it's not even close to the chaos of the Double Muzio Gambit. }
+7... Bh6 { Protecting f4. } 8. Bxf4
+{ White willingly trades material for an attacking position. } 8... Bxf4 9.
+Qxf4 Qxf4 10. Rxf4
+{ A symphony of exchanges. The material count narrows, but White's rook looms ominously. }
+10... Nh6 { Defending the f7 pawn. } 11. Nc3 c6
+{ Preparing for a solid fortress. White's knight can no longer go to d5/b5. }
+12. Raf1 $13
+{ Stockfish gives black a slight edge (0.5), considering that white is down a horse, that ain't bad! Also, white is the one with a whopping 55% winrate! :D }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Double Muzio Gambit"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Double Muzio Gambit"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/Uqn6KF39"]
+[ECO "C37"]
+[Opening "King's Gambit Accepted: Double Muzio Gambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4
+{ Now I'm going to show you the most INSANE, the most AGGRESSIVE, the most CHAOTIC gambit; presenting....The Double Muzio Gambit!! }
+4... g4 5. O-O $1 { There goes the first piece! } 5... gxf3 6. Qxf3 Qf6
+{ You'll see this move pretty much every time, it's the Sarratt Defense. } 7.
+e5 $5
+{ We sacrifices the e5 pawn, bringing black into a labyrinth of threats! } 7...
+Qxe5 8. Bxf7+ $3
+{ A bishop sacrifice! The king is forced to dance amid the chaos! This is top engine btw. }
+8... Kxf7 9. d4 $3 Qxd4+ $6
+{ The engine gives 1.8 in favor for black, but considering that white is down 7 points in material, that's not bad at all!! }
+( 9... Qf5 $1
+{ The top engine move! This will be the perfect line for black, if black plays this at the end black gets the advantage. }
+10. Bxf4 Nf6 $1 { All other moves lead the an equal position. } ( 10... d6 $4
+11. Qe3 Nf6 12. Bg5 Qxf1+ 13. Kxf1 $16 ) 11. Nc3 Bg7 12. Qe3 $17
+{ Black has a 2.3 advantage, that's not that bad, the position is still very doubled-edged, but it's easy for white to make a mistake too. This is the drawback of the Double Muzio Gambit, if black's well prepared, they get the advantage. }
+) 10. Be3 $1 { The only good move! The f pawn is pinned. } 10... Qf6 $2
+{ By far the most popular move. It's crazy how black is up 7 points of material but the engine says 0.0! :D }
+( 10... Qxb2 $2 { Fails immediately: } 11. Qxf4+ Nf6 ( 11... Qf6 12. Qc4+ $18
+d5 13. Qxc7+ $1 $18 ) 12. Bd4 $18 ) ( 10... Qg7 $1
+{ A much rarer move, but the only good move for black! } 11. Nc3 $13
+{ A very double edged position, black can go wrong very soon. I won't be covering more, because it's much too complex and in-dept, I recommend practicing this position a few times with a training bot. }
+) 11. Nc3 c6 $4
+{ A very natural looking move and also the most popular, black prevents white from bringing the knight to d5, but there's one problem...we can hop to e4. }
+( 11... fxe3 $4 { The second most popular move. White has a simple response: }
+12. Qh5+ $1
+{ We pick up the queen next, and because black's king is super weak, white is totally winning. }
+) ( 11... Ne7 { This move leads to a draw. } 12. Nd5 $1 Qf5
+{ The only good move. Every other move leads to a huge advantage for white. }
+13. Rad1 $1 $13 { The only good move for white. } 13... Na6 ( 13... d6 14. Bxf4
+$1 Na6 15. Ne3 Qf6 16. Nd5 Qf5 17. Ne3 $10 ) 14. Bxf4 d6 15. Ne3 Qf6 16. Nd5
+Qf5 17. Ne3
+{ A draw by repetition. Any other move leads to the other side getting an advantage. }
+) 12. Ne4 $1 { The only winning move. It's done for black now. } 12... Qf5 (
+12... Qg6 13. Qxf4+ Nf6 14. Nxf6 Kg7 15. Nh5+ Qxh5 16. Qf6+ Kg8 17. Qxf8# ) (
+12... Qh6 13. Bxf4 $1 Qg6 14. Be5+ Nf6 15. Bxf6 $18 ) 13. g4 $1
+{ Forcing the queen away. } 13... Qg6 ( 13... Qe5 14. Bxf4 $1
+{ The only winning move. } 14... Qd5 15. Bg5+ Ke6 16. Qf7+ Ke5 17. Bf6+ Kxe4
+18. Rae1# ) 14. Qxf4+ $18
+{ There is nothing black can do, it's over, all white's pieces come flowing in. Also, notice how all black's pieces are still stuck on the backrank. It doesn't matter if you're up a bunch of material if you haven't developed yet. :) }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Triple Muzio Gambit"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Triple Muzio Gambit"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/7LfBaIBQ"]
+[ECO "C37"]
+[Opening "King's Gambit Accepted: Double Muzio Gambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 g4 5. O-O $1 gxf3
+{ There goes the first piece! } 6. Qxf3 Qf6 7. e5 Qxe5 8. Bxf7+ $3
+{ ...the second! } 8... Kxf7 9. d4 $1 Qxd4+ $6 10. Be3
+{ We can't always play a "Triple Muzio Gambit". It's not really sacrificing a third piece because we win the queen back. }
+10... Qg7 $1 { We can now grab the free f pawn. } 11. Qxf4+ Nf6 12. Nc3
+{ Bringing an extra piece into action. } 12... Rg8 $6
+{ Threatening checkmate on g2. } ( 12... Be7 13. Nd5 $1 d6 14. Nxc7 Nc6 15.
+Qc4+ Kf8 16. Nxa8 $13 ) 13. Qe4 $1 { Defending g2. } 13... d6 14. Rxf6+ $1
+{ The third!....but we win the queen now. } 14... Qxf6 15. Rf1 { A skewer. }
+15... Qxf1+ 16. Kxf1 $13
+{ Black is still up 4 points of material, but because of black's weak king and undeveloped army, it's almost equal. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGA: Traditional Variation 4...Bg7"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: Traditional Variation 4...Bg7"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/DCH1Uo4O"]
+[ECO "C38"]
+[Opening "King's Gambit Accepted: Traditional Variation"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 Bg7
+{ Not always does black go into the Muzio lines, this is one of them. This is called the Traditional Variation. Black decides to just castle as soon as possible. Although it's still hard for black to castle because if the Knight goes to f6 or e7 we just grab g5. }
+5. Nc3 { A developing move. } 5... h6 ( 5... d6 6. h4
+{ Striking the kingside. } 6... h6 7. d4 Bg4 8. Qd3 $13
+{ Next up is Bd2 and O-O-O. } ) 6. g3 fxg3 7. d4 $1
+{ We grab the center. Developing comes first! } 7... gxh2 ( 7... d6 8. Be3 $1
+{ Next up is Qe2 and O-O-O! } 8... g4 { Something you have to be ready for. }
+9. O-O $1 { Saving the knight would lead to black getting the advantage. } 9...
+gxf3 10. Qxf3 $1 { We triple up on f7! } 10... gxh2+ 11. Kh1 $1
+{ Using it as an umbrella pawn. } 11... Qd7 $1 { The only surviving move. } (
+11... Nf6 $2 12. e5 $1 { Every thing falls apart. } ) 12. Rf2 $1
+{ Getting ready to stack the next piece! White has more than enough compensation for the 5 points of material sacrificed. If you want you can dig deeper into this position, but I won't go to in-dept in this. }
+) 8. Rxh2 $14 { Stockfish gives a slight edge for white. } *
+
+[Event "King's Gambit | Full Repertoire: KGA: 4...d6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGA: 4...d6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/fNe7sK0B"]
+[ECO "C37"]
+[Opening "King's Gambit Accepted: King's Knight's Gambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 d6 $6 { The third most popular move. } 5.
+h4 $1
+{ The only good move!, we now get something very similar to the Wagenbach Defense. }
+5... g4 6. Ng5 { Double attacking f7. } 6... Nh6
+{ The only way to protect f7. } 7. d4
+{ Taking the center. Although this does allow black to trap our knight, but that's okay :) }
+7... f6 $2 8. Bxf4 $3
+{ The only good move! We get more than enough compensation. } 8... fxg5 9. Bxg5
+Qd7 ( 9... Be7 10. Bxh6 Bxh4+ 11. Ke2 $3
+{ The only move that keeps most of the advantage! We keep the f file open. Kd2?? would be met with Qf6, which is really annoying }
+) 10. O-O $18
+{ Black gets lots of problems along the f file, so it's really hard to develop. White has a +3.6 advantage and a 69% winrate. :D }
+*
+
+[Event "King's Gambit | Full Repertoire: KGD: Falkbeer Countergambit 2...d5 with 3...exf4"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Falkbeer Countergambit 2...d5 with 3...exf4"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/vakZq2Cn"]
+[ECO "C36"]
+[Opening "King's Gambit Accepted: Modern Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 d5 $5
+{ This is the Falkbeer Countergambit, it's one of the most popular responses to the King's Gambit. There are lot's of options for black, so the next few chapters will still be about this opening. }
+3. exd5 exf4 4. Nf3
+{ We have transposed to the same position as chapter 5 and 6. } *
+
+[Event "King's Gambit | Full Repertoire: KGD: Falkbeer Countergambit 2...d5 with 3...e4"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Falkbeer Countergambit 2...d5 with 3...e4"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/kMf9znVb"]
+[ECO "C32"]
+[Opening "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit, Main Line"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 d5 3. exd5 e4 $5
+{ This is the most popular move. The idea of this move is to take away the f3 square from the knight, making it harder for white to develop. This is called the Staunton line. }
+4. d3 $1 { Trying to get rid of that annoying pawn. } 4... Nf6 ( 4... exd3 5.
+Bxd3 Nf6 6. Nf3 Bc5 7. Qe2+ Qe7 8. Nc3 Qxe2+ 9. Bxe2 O-O 10. Bd2 Re8 11. O-O-O
+$16 { White is up a clean pawn } ) 5. dxe4 $1 Nxe4 6. Nf3 $1
+{ Controlling the h4 square. } 6... Bc5 ( 6... Be7 7. c4 $14
+{ Next up is Bd3 and O-O. } ) 7. Qe2 Bf5 ( 7... O-O 8. Qxe4 $1 Re8 9. Ne5 f6
+10. Bd3 g6 11. Nc3 fxe5 12. fxe5 $16 { White is simply up 2 pawns } ) 8. Nc3
+Qe7 9. Be3 Nxc3 10. Bxc5 Qxe2+ 11. Bxe2 Nxe2 12. Kxe2 $16
+{ White is up a clean pawn. The next step is to bring the h1 rook to e1 and get the king to f1. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGD: Falkbeer Countergambit 2...d5 with 3...c6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Falkbeer Countergambit 2...d5 with 3...c6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/0LPMs9LM"]
+[ECO "C31"]
+[Opening "King's Gambit Declined: Falkbeer Countergambit, Nimzowitsch-Marshall Countergambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 d5 3. exd5 c6 $5
+{ This something King's Gambit players struggle with a LOT. The winrates for black are insane. Example: fxe5 loses on the spot because of Qh4+ - Qe4 fork. This is called the Nimzowitsch-Marshall countergambit. }
+4. Qe2 $1 { The only move that keeps the advantage! } 4... cxd5 5. fxe5
+{ We can safely grab the e pawn. Qh4+ is nothing to worry about anymore because our queen controls the e4 square. }
+5... Nc6 6. Nf3 $1 Bg4 7. Nc3 Nd4 $2
+{ The most popular move. But it doesn't do anything. } ( 7... Bc5 $2 8. Qb5
+Bxf3 ( 8... Bb6 9. Qxd5 Bxf3 10. Qxf3 $16 ) 9. Qxc5 Qh4+ ( 9... d4 10. gxf3
+Qh4+ 11. Kd1 dxc3 12. Ba6 $1 $18 ) 10. Qf2 $18 ) ( 7... d4 8. Ne4 Qd5 9. c4 $1
+dxc3 10. bxc3 $16 Nxe5 11. d4 Nxf3+ 12. gxf3 Be6 13. Rb1 $16 ) ( 7... a6
+{ the top engine move. } 8. Qf2 $1
+{ Getting out of the pin and controlling d4. The plan now is to try to castle queenside. }
+) 8. Qd3 $1 Nxf3+ 9. gxf3 Qh4+ 10. Kd1 { We just move over. } 10... Be6 11.
+Qb5+ Bd7 12. Qxb7 { White is up 2 pawns. } *
+
+[Event "King's Gambit | Full Repertoire: KGD: 2...d6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: 2...d6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/3xR1nJVH"]
+[ECO "?"]
+[Opening "?"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 d6 { Another popular option for solid players. } 3. d3
+{ Building a solid pawn chain. } 3... Nc6 4. Nf3
+{ We just continue developing. } 4... Bg4 ( 4... f5 5. Nc3 Nf6 6. g3 g6 7. Bg2
+Bg7 8. O-O $10 { It's an equal game, with chances for either side. } ) ( 4...
+Nf6 5. Nc3 g6 6. Be2 Bg7 7. O-O O-O 8. Qe1 $1 ) 5. Be2 { Breaking the pin. }
+5... Nf6 6. O-O Be7 7. Nc3 O-O 8. Kh1 $1
+{ Preparing to get some activity along the g file. White can later try something like h3 followed by g4, and then bring the rook over to g1. White has a 59% winrate :) }
+*
+
+[Event "King's Gambit | Full Repertoire: KGD: Queen's Knight Defense 2...Nc6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Queen's Knight Defense 2...Nc6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/Du3dCbrM"]
+[ECO "C30"]
+[Opening "King's Gambit Declined: Queen's Knight Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 Nc6
+{ Black decides to simply protect the pawn. This is the Queen's Knight Defense, it's the second most popular move from black after 2. f4. }
+3. Nf3 d5 ( 3... d6 4. d3
+{ We have transposed to the same position as chapter 27. } ) ( 3... g5 $5
+{ The Zilbermints Double Gambit, this is good for white, but often times white messes up. }
+4. fxg5 $1 { We can just grab it, it's free. } 4... h6
+{ Grabbing h6 would lose most of the advantage. } 5. Nc3 { A develoing move }
+5... hxg5 6. d4 $16 { White gets a good game. } ) 4. exd5 Qxd5 5. Nc3 Qe6 (
+5... Qd8 $2 { This hangs e5. } 6. fxe5 $1
+{ White's up a clean pawn. Black got absolutely 0 compensation for that gambit. }
+) ( 5... Qa5 $6 { The second most popular move. White has a nice response. } 6.
+Bb5 $1 { Pinning the knight and obstructing the queen from defending e5. } 6...
+Bd7 { We can now go grab that juicy pawn. } ( 6... exf4
+{ Black grabs the f pawn in order not to lose the pawn. } 7. Ne5 $1
+{ We start building up pressure on the c6 knight. } 7... Ne7 8. Qf3 $1
+{ Adding more pressure. } 8... Bd7 ( 8... Qb6 9. d4 $1 $16
+{ The queen is unable to take d4 because it would have to leave the knight. White gets a great game. }
+) 9. Nxd7 Kxd7 10. d4 $1 $16
+{ Next up is O-O, grab the f pawn, and white has a sweet advantage. } ) 7. fxe5
+O-O-O 8. O-O $14 ) 6. Bb5 exf4+ 7. Kf2 Bc5+ $4
+{ The most popular move for unknown reasons. \|'-'|/ This move is total trash, because of our very simple response: }
+( 7... Be7 $6
+{ The second most popular move. Black avoids getting skewered on the e file with Re1. }
+8. Re1 Qd6 ( 8... Qf5 9. d4 $16 ) ( 8... Qh6 9. d4 $14
+{ White gets a good game! } ) 9. Ne4 $1
+{ d4 works too, but let's have some fun kicking the queen around :) } 9... Qb4
+( 9... Qg6 10. Ne5 Qf5 11. d4 $14
+{ We got two horsies in the center. Stockfish gives + 0.6 } ) ( 9... Qh6 10. d4
+{ everything's nicely placed. } ) 10. Qe2
+{ Black's been dancing the queen around for the past few moves. White's completely fine. The king has just artificially castled and is now safe. }
+) ( 7... Bd7 $4
+{ The third mos popular move. It completely ignores our main threat. } 8. Re1
+$1 $18 { We pick up the queen on the next move. } ) ( 7... Qh6 $1
+{ The best move, being played 2% of the time lol. } 8. d4 $1
+{ The position is equal, you get a good game. } ) ( 7... Ne7 8. d4 $1 $14
+{ Threatening an immediate d5. You get a good game, white's slightly better. }
+) 8. d4 $1
+{ Black is in big trouble. White has 3 threats: 1. Re1, skewering the queen 2. simply taking the bishop on c5 3. d5, forking the queen and horse. So, white wins in all lines, it's gg. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGD: Petrov's Defense 2...Nf6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Petrov's Defense 2...Nf6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/8160VNRk"]
+[ECO "C30"]
+[Opening "King's Gambit Declined: Petrov's Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 Nf6 $5
+{ The Petrov's Defense, putting pressure on the e4 pawn early on. This move aims to create imbalances and disturb White's initial plans. }
+3. fxe5 $1 Nxe4 4. Nf3 Be7 { Preparing to castle. } ( 4... d5 $6 5. d3 Nc5 6.
+d4 Ne6 7. Nc3 $16
+{ White gets a good game. Next up is Bd3 and O-O and white gets some activity along the f file. }
+) ( 4... Bc5 $2 { This allows white to gain tempo with d4. } 5. d4 $1 Bb6 6.
+Bd3 $16 ) 5. d3 { Kicking the knight around. } 5... Ng5 6. d4
+{ Solidifying the center. } 6... O-O
+{ Black responds by castling kingside, securing the king's safety. } ( 6...
+Nxf3+ 7. Qxf3 O-O 8. Bd3 $14 { White controls the center. } ) 7. Bd3 Nxf3+ 8.
+Qxf3 d6 9. Bf4 $10 { It's an equal game. } *
+
+[Event "King's Gambit | Full Repertoire: KGD: Classical Variation 2...Bc5"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Classical Variation 2...Bc5"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/mHeGgO4f"]
+[ECO "C30"]
+[Opening "King's Gambit Declined: Classical Variation"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 Bc5
+{ The Classical Variation. Black develops his kingside bishop and already make it a bit harder for white to castle. Keep in mind that the e5 pawn ain't hanging, because of Qh4+, which completely wins for black. }
+3. Nf3 { Controlling the h4 square. } 3... d6 ( 3... exf4 $2 4. d4 $16
+{ Transposing to the same position as chapter 11. } ) 4. c3 $1
+{ White plays c3, preparing for d4 and creating a pathway for the queen to come into play. This move strengthens the center and sets the stage for dynamic pawn play. }
+4... Nc6 ( 4... Qe7 { A fun trap arises from this move. } 5. d4 $1 exd4 6. cxd4
+$1 Qxe4+ $4 7. Kf2 $3 { the only winning move! } 7... Bb6 8. Bb5+ $1 Kd8 9. Re1
+$1 Qf5 10. Re8# { Checkmate! } ) 5. d4
+{ White executes a central pawn advance, gaining space. Black responds by developing the bishop to b6, maintaining the tension in the center. }
+5... exd4 6. cxd4 Bb6
+{ Black retreats the bishop to b6, maintaining the tension in the center. } 7.
+Nc3 Bg4 ( 7... f5 8. exf5 Bxf5 9. Bb5 $13 { Make sure to play Kf2 after Qe7+! }
+) 8. Bb5 a6 9. Bxc6+ bxc6 10. Be3 $14
+{ White has a nice big center and is ready to castle. Black, on the other hand, has doubled c pawns, an isolated a pawn, and no real active piece. White has a 55% winrate! }
+*
+
+[Event "King's Gambit | Full Repertoire: KGD: Norwalde Variation 2...Qf6?"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Norwalde Variation 2...Qf6?"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/MXdj5GNL"]
+[ECO "C30"]
+[Opening "King's Gambit Declined: Norwalde Variation, Bücker Gambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 Qf6 $6
+{ The Nordewalde Variation. Black maximizes pressure on f4. Make sure not to take e5! }
+3. Nf3 $1 $10 { Attacking e5. } 3... Qxf4 4. Nc3 Bb4 $4
+{ By far the most popular move, it leads to a really cool line! } ( 4... Qf6 5.
+Bc4 $18
+{ Next up is O-O and white gets a great game. Black just has an akward queen on f6 chilling. }
+) ( 4... Qg4 5. Bc4 Qxg2 6. Rg1 Qh3 7. Bxf7+ $3 Kxf7 ( 7... Kd8 8. Rg3 Qh6 9.
+d4 $18 ) 8. Ng5+ ) 5. Bc4 $1 { The absolute best move. } 5... Bxc3 6. O-O $3
+{ The only good move! Every other move results in black gaining the advantage. White lines the rook up with the queen and the bishop is still under attack. }
+6... Ba5 $4
+{ Black thinks he just picked up a free piece, but blacks up for a disappointment. It's +5.5 for white btw. Here's a cool sample game played by two masters: https://lichess.org/IZLPqeyQ#40 }
+( 6... Bd4+
+{ This move just gives the piece back and lets white get an amazing position. }
+7. Nxd4
+{ Simply picking up the free piece. Also black attacks both the queen and f7. }
+7... Qxe4 8. Bxf7+ Kd8 9. Nf5 $18 { A completely dominating position. } ) (
+6... Qxe4 $2 7. Bxf7+ $1 Kxf7 ( 7... Kd8 8. dxc3 $18 ) 8. Ng5+ ) 7. d4 $1
+{ The only move that wins. White frees up the bishop. } 7... Qxe4 8. Bxf7+ $3
+Kxf7 ( 8... Kd8 9. Bxg8
+{ Getting rid of the knight. We can now play Bg5+, and black can't block the check with the knight. }
+9... Rxg8 10. Bg5+ $1 Ke8 11. Nxe5
+{ There's way to much threats for black to stop. It's +6 for white. } ) 9. Ng5+
+{ A royal fork. } 9... Ke8 10. Nxe4 $18
+{ White has a great position, it's +7 :D } *
+
+[Event "King's Gambit | Full Repertoire: KGD: Naroditsky Defense 2...c6"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Naroditsky Defense 2...c6"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/tEqMlhT5"]
+[ECO "?"]
+[Opening "?"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 c6 $1
+{ This move is actually really good, it has been popularized by GM Daniel Naroditsky. This opening doesn't actually have a name (correct me if I'm wrong), so I'll just name it the Naroditsky Defense for now. I first heard of this opening from this study: https://lichess.org/study/Ql5bksBa }
+3. Nc3 exf4 ( 3... d6 4. d4 exd4 5. Qxd4 Nf6 6. Be3 $16
+{ White gets a good game. } ) 4. Qf3 $1
+{ The top-engine move! It's really rare. } 4... g5 $2
+{ The most popular move, but it's bad because of the following move: } ( 4...
+d5 5. d4 dxe4 6. Qxe4+ Qe7 7. Bxf4 Qxe4+ 8. Nxe4 { It's an equal game. } ) 5.
+h4 $1 { Challenging g5. } 5... h6 ( 5... f6 $4 6. Qh5+ $1
+{ Forcing the king to bongcloud. } 6... Ke7 7. hxg5 $18
+{ We win the pawn back. } ) ( 5... h5 6. d4 $16
+{ Black has some trouble keeping those kingside pawns intact. White should just keep developing now. }
+) ( 5... gxh4 6. d4 $16
+{ Black has double h pawns and we're about to grab f4. } ) 6. hxg5 Qxg5 7. d4
+{ Freeing up the bishop and taking the center. } 7... Qg3+ 8. Qxg3 fxg3 9. Bf4
+$16 { g3 is undefended, we got an open rook, and the king's ready to castle. }
+*
+
+[Event "King's Gambit | Full Repertoire: KGD: Punish the stupid 2...f6?"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Punish the stupid 2...f6?"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/ogKqzeIf"]
+[ECO "?"]
+[Opening "?"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 f6 $2
+{ A really bad move. We now have a trap similar to the notorious Damiano Trap. }
+3. fxe5 fxe5 $4 { Played 92% of the time. We win immediately now. } ( 3... Nc6
+{ The Soller-Zilbermints Gambit. } 4. Bb5 fxe5 ( 4... Nxe5 5. d4 Ng6 6. h4 $16
+) ( 4... Bc5 5. Bxc6 dxc6 6. Nc3 $16 ) 5. Bxc6 dxc6 6. Qh5+ $16 ) 4. Qh5+
+{ Winning the e pawn and much more later on. } 4... g6
+{ Opening the diagonal to the rook. } ( 4... Ke7 5. Qxe5+ Kf7 6. Bc4+
+{ Giving checks. Forcing the king farther away from his camp. Mate will come very soon. }
+) 5. Qxe5+ { Giving a check and winning the rook. } 5... Qe7 6. Qxh8 $18
+{ White is completely winning. It's +9 :D } *
+
+[Event "King's Gambit | Full Repertoire: KGD: 2...Bd6?"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: 2...Bd6?"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/mq7cbfn9"]
+[ECO "?"]
+[Opening "?"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 Bd6 $2
+{ A mouse slip or a beginner mistake? Don't put you pieces in front of you central pawns ;D }
+3. Nf3 $1 { Controlling h4. } 3... exf4 4. d4 $16
+{ White is obviously better. White enjoys a 69% winrate. } *
+
+[Event "King's Gambit | Full Repertoire: KGD: Panteldakis Countergambit 2...f5?!"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Panteldakis Countergambit 2...f5?!"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/KrdMjqL3"]
+[ECO "C30"]
+[Opening "King's Gambit Declined: Panteldakis Countergambit"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 f5 $6 { The Panteldakis Countergambit, it's not that great. } 3.
+exf5 $1 Qe7 ( 3... exf4 $2 { Black has missed our threat of Qh5+ } 4. Qh5+ g6
+5. fxg6 Qe7+ 6. Be2 Kd8 7. Nc3 $16
+{ White is up a pawn with a great position. } ) 4. Nf3 $1
+{ Castling is white's top priority. } 4... exf4+ 5. Be2 { Blocking the check. }
+5... Nc6 6. O-O $16 { White's king is safe and it's easy to develop. } *
+
+[Event "King's Gambit | Full Repertoire: KGD: Keene's Defense 2...Qh4+?!"]
+[Site "?"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ChapterName "KGD: Keene's Defense 2...Qh4+?!"]
+[ChapterURL "https://lichess.org/study/ACmyH8gC/pcVYvodJ"]
+[ECO "C30"]
+[Opening "King's Gambit Declined: Keene Defense"]
+[Orientation "white"]
+[StudyName "King's Gambit | Full Repertoire"]
+[Variant "Standard"]
+
+1. e4 e5 2. f4 Qh4+ $6
+{ The Keene's Defense. This move doesn't achieve anything except damage white's pawn structure a bit. }
+3. g3 Qe7 4. Nc3 $1 { Simply developing. } 4... exf4 5. d4 $1
+{ Taking the center. gxf4? would be bad because of Qh4+. } 5... fxg3 6. hxg3
+$16
+{ White's a pawn down but has lot's of compensation. A falf-open file for the rook, A big fat center, and a developed knight. }
+*
+
