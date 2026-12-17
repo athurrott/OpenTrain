@@ -47,6 +47,11 @@ function uciToKeys(uci: string): [Key, Key] {
   return [uci.slice(0, 2) as Key, uci.slice(2, 4) as Key];
 }
 
+function withBase(path: string): string {
+  const base = import.meta.env.BASE_URL || '/';
+  return `${base}${path.replace(/^\/+/, '')}`;
+}
+
 export function App() {
   const [mode, setMode] = useState<TrainerMode>('opening');
   const [openings, setOpenings] = useState<OpeningConfig[]>([]);
@@ -127,7 +132,7 @@ export function App() {
     let cancelled = false;
     async function loadManifest() {
       try {
-        const res = await fetch('/openings/manifest.json');
+        const res = await fetch(withBase('openings/manifest.json'));
         if (!res.ok) throw new Error('Failed to load openings manifest.');
         const list = (await res.json()) as OpeningConfig[];
         if (cancelled) return;
@@ -184,8 +189,8 @@ export function App() {
     async function loadOpeningData() {
       try {
         const [pgnRes, jsonRes] = await Promise.all([
-          fetch(opening.repertoirePath),
-          fetch(opening.puzzlesPath),
+          fetch(withBase(opening.repertoirePath)),
+          fetch(withBase(opening.puzzlesPath)),
         ]);
         if (!pgnRes.ok || !jsonRes.ok) {
           throw new Error(`Failed to load ${opening.name} repertoire or puzzle files.`);

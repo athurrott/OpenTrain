@@ -46,7 +46,7 @@ export class StockfishClient {
     if (this.worker && this.ready) return Promise.resolve();
     return new Promise((resolve, reject) => {
       try {
-        const w = new Worker('/stockfish/stockfish-nnue-16-single.js');
+        const w = new Worker(`${import.meta.env.BASE_URL}stockfish/stockfish-nnue-16-single.js`);
         this.worker = w;
         w.onmessage = (e: MessageEvent<string>) => {
           const line = typeof e.data === 'string' ? e.data : String(e.data);
