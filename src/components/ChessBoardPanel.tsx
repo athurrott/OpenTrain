@@ -91,6 +91,10 @@ export function ChessBoardPanel({
   const crumbsScrollRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
+    setPendingPromo(null);
+  }, [fen, boardRevision]);
+
+  useEffect(() => {
     if (!crumbsExpanded && crumbsScrollRef.current) {
       crumbsScrollRef.current.scrollLeft = crumbsScrollRef.current.scrollWidth;
     }
@@ -196,7 +200,7 @@ export function ChessBoardPanel({
               }`}
             >
               {breadcrumbs.length === 0 ? (
-                <span className="text-slate-500 italic">Starting position — 1. e4</span>
+                <span className="text-slate-500 italic">Starting position</span>
               ) : (
                 breadcrumbs.map((b, i) => {
                   const isWhite = b.ply % 2 === 1;
@@ -239,14 +243,24 @@ export function ChessBoardPanel({
 
       <div className="flex items-stretch gap-2.5 w-full">
         {showEvalBar && (
-          <div className="w-7 bg-[#1b2028] border border-[#2a313c] rounded-md overflow-hidden flex flex-col justify-end relative select-none shrink-0">
+          <div
+            className={`w-7 bg-[#1b2028] border border-[#2a313c] rounded-md overflow-hidden flex flex-col relative select-none shrink-0 ${
+              orientation === 'black' ? 'justify-start' : 'justify-end'
+            }`}
+          >
             <div
               className="w-full bg-slate-100 transition-all duration-300"
               style={{ height: `${evalInfo.pct}%` }}
             />
             <span
               className={`absolute inset-x-0 text-[10px] font-mono font-bold text-center py-1 ${
-                evalInfo.pct > 55 ? 'bottom-0 text-slate-900' : 'top-0 text-slate-100'
+                orientation === 'black'
+                  ? evalInfo.pct > 55
+                    ? 'top-0 text-slate-900'
+                    : 'bottom-0 text-slate-100'
+                  : evalInfo.pct > 55
+                  ? 'bottom-0 text-slate-900'
+                  : 'top-0 text-slate-100'
               }`}
             >
               {evalInfo.label}

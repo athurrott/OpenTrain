@@ -11,24 +11,25 @@ import {
   type ReplaySpeedOption,
 } from './components/AttackPatternPanel';
 import type { ExploreHistoryEntry } from './components/StockfishExplorePanel';
-import { buildRepertoireGraph, normalizeFen } from './lib/pgnGraph';
+import { buildRepertoireGraph, getPathForNode, normalizeFen } from './lib/pgnGraph';
 import {
   createNewCard,
   edgeMatchesChapters,
   exportBackup,
   getSessionStats,
   importBackup,
+  isCardDueOrNew,
   loadAttackProgress,
   loadSelectedOpeningId,
   loadSettings,
   loadSrsCards,
-  pickBlackBranch,
+  pickOpponentBranch,
   reviewCard,
   saveAttackProgress,
   saveSelectedOpeningId,
   saveSettings,
   saveSrsCards,
-  selectNextWhiteCard,
+  selectNextCard,
 } from './lib/fsrs';
 import { StockfishClient, type EngineEval } from './lib/stockfishWorker';
 import type {
@@ -81,6 +82,7 @@ export function App() {
   const [shapes, setShapes] = useState<DrawShape[]>([]);
   const [breadcrumbs, setBreadcrumbs] = useState<BreadcrumbMove[]>([]);
   const [isAnimating, setIsAnimating] = useState(false);
+  const [isOpponentReplying, setIsOpponentReplying] = useState(false);
   const animTimerRef = useRef<number | null>(null);
 
   // Stockfish Exploration & Move History State
@@ -99,6 +101,7 @@ export function App() {
   const [hadMistakeOnCurrent, setHadMistakeOnCurrent] = useState(false);
   const [canRate, setCanRate] = useState(false);
   const visitedDrillFensRef = useRef<Set<string>>(new Set());
+  const preReviewCardRef = useRef<{ id: string; state: SrsCardState } | null>(null);
   const [srsFeedback, setSrsFeedback] = useState<DrillFeedback>({
     type: 'prompt',
     text: 'Loading repertoire...',
@@ -108,6 +111,7 @@ export function App() {
   const [selectedMotif, setSelectedMotif] = useState<string>('All Motifs');
   const [selectedTabiya, setSelectedTabiya] = useState<string>('All Tabiyas');
   const [puzzleIndex, setPuzzleIndex] = useState<number>(0);
+  const [activePuzzle, setActivePuzzle] = useState<AttackPuzzle | null>(null);
   const [solutionStep, setSolutionStep] = useState<number>(0);
   const [puzzleStatus, setPuzzleStatus] = useState<'active' | 'completed'>('active');
   const [puzzleQueueMode, setPuzzleQueueMode] = useState<PuzzleQueueMode>('all');
@@ -125,6 +129,7 @@ export function App() {
       animTimerRef.current = null;
     }
     setIsAnimating(false);
+    setIsOpponentReplying(false);
   }, []);
 
   // Load openings manifest on mount
@@ -161,6 +166,12 @@ export function App() {
     [openings, selectedOpeningId]
   );
 
+  const playerSide: 'white' | 'black' = activeOpening?.side || 'white';
+  const playerColor: 'w' | 'b' = playerSide === 'black' ? 'b' : 'w';
+  const sideLabel = playerSide === 'black' ? 'Black' : 'White';
+  const puzzleSide: 'white' | 'black' = activePuzzle?.side || playerSide;
+  const activeSide: 'white' | 'black' = mode === 'attack' ? puzzleSide : playerSide;
+
   // Load selected opening's repertoire PGN + puzzles JSON
   useEffect(() => {
     if (!activeOpening) return;
@@ -174,12 +185,14 @@ export function App() {
     setActiveChapterIds([]);
     setAgainQueue([]);
     setTargetCard(null);
+    preReviewCardRef.current = null;
     setSrsStatus('active');
     setPuzzleStatus('active');
     setSelectedMotif('All Motifs');
     setSelectedTabiya('All Tabiyas');
     setPuzzleQueueMode('all');
     setPuzzleIndex(0);
+    setActivePuzzle(null);
 
     const loadedSrs = loadSrsCards(opening.id);
     const loadedAttack = loadAttackProgress(opening.id);
@@ -199,7 +212,7 @@ export function App() {
         const puzzleJson = (await jsonRes.json()) as AttackPuzzle[];
         if (cancelled) return;
 
-        const g = buildRepertoireGraph(pgnText);
+        const g = buildRepertoireGraph(pgnText, opening.side);
         setGraph(g);
         setPuzzles(puzzleJson);
         setSrsFeedback({ type: 'prompt', text: 'Loading repertoire...' });
@@ -256,6 +269,7 @@ export function App() {
   }, [exploreMode, shapes, stockfishEval, showThreat]);
 
   const handleToggleExplore = useCallback(() => {
+    stopAnimation();
     setExploreMode((prev) => {
       const next = !prev;
       if (next) {
@@ -288,7 +302,7 @@ export function App() {
       }
       return next;
     });
-  }, [boardFen, lastMove, breadcrumbs]);
+  }, [stopAnimation, boardFen, lastMove, breadcrumbs]);
 
   const handleJumpToPly = useCallback(
     (ply: number) => {
@@ -301,16 +315,17 @@ export function App() {
     [exploreHistory]
   );
 
-  // Helper: animate a list of UCI moves from startpos
+  // Helper: animate a list of UCI moves from startpos (or custom initialFen)
   const animateUciPath = useCallback(
     (
       pathUci: string[],
       speedMs: number,
       endPauseMs: number,
-      onDone: (finalFen: string, crumbs: BreadcrumbMove[], lm?: [Key, Key]) => void
+      onDone: (finalFen: string, crumbs: BreadcrumbMove[], lm?: [Key, Key]) => void,
+      initialFen?: string
     ) => {
       stopAnimation();
-      const chess = new Chess();
+      const chess = initialFen ? new Chess(initialFen) : new Chess();
       const crumbs: BreadcrumbMove[] = [];
       if (pathUci.length === 0 || speedMs <= 0) {
         let lm: [Key, Key] | undefined;
@@ -379,11 +394,12 @@ export function App() {
       setShapes([]);
       setCanRate(false);
       setHadMistakeOnCurrent(false);
+      preReviewCardRef.current = null;
       setSrsStatus('active');
 
       const cardsToUse = overrideCards || srsCards;
       const queueToUse = overrideAgain || againQueue;
-      const nextEdge = selectNextWhiteCard(
+      const nextEdge = selectNextCard(
         graph,
         cardsToUse,
         activeChapterIds,
@@ -406,12 +422,13 @@ export function App() {
 
       setTargetCard(nextEdge);
       const node = graph.nodes.get(nextEdge.fromFen);
-      const pathUci = node?.samplePathUci || [];
+      const nodePath = getPathForNode(node, activeChapterIds);
+      const pathUci = nodePath.uci;
       const speed = settings.autoPlayLeading ? settings.leadingSpeedMs : 0;
 
       // Record all normalized FENs along the leading path so repetition cycles terminate cleanly
       const visited = new Set<string>();
-      const vChess = new Chess();
+      const vChess = new Chess(nodePath.startFen);
       visited.add(normalizeFen(vChess.fen()));
       for (const u of pathUci) {
         try {
@@ -423,17 +440,24 @@ export function App() {
       }
       visitedDrillFensRef.current = visited;
 
+      const targetSideLabel = graph.targetColor === 'b' ? 'Black' : 'White';
       setSrsFeedback({
         type: 'prompt',
-        text: 'Play White’s repertoire move.',
+        text: `Play ${targetSideLabel}’s repertoire move.`,
       });
 
-      animateUciPath(pathUci, speed, 0, () => {
-        setSrsFeedback({
-          type: 'prompt',
-          text: 'Your turn — play White’s repertoire move.',
-        });
-      });
+      animateUciPath(
+        pathUci,
+        speed,
+        0,
+        () => {
+          setSrsFeedback({
+            type: 'prompt',
+            text: `Your turn — play ${targetSideLabel}’s repertoire move.`,
+          });
+        },
+        nodePath.startFen
+      );
     },
     [graph, srsCards, againQueue, activeChapterIds, settings, stopAnimation, animateUciPath]
   );
@@ -490,20 +514,17 @@ export function App() {
     return baseFilteredPuzzles;
   }, [baseFilteredPuzzles, puzzleQueueMode, attackProgress.missedIds]);
 
-  const currentPuzzle =
-    filteredPuzzles.length > 0
-      ? filteredPuzzles[puzzleIndex % filteredPuzzles.length]
-      : null;
-
   const loadPuzzleOnBoard = useCallback(
     (p: AttackPuzzle, animateOpening: boolean, speedOverride?: ReplaySpeedOption) => {
       stopAnimation();
+      setActivePuzzle(p);
       setExploreMode(false);
       setShapes([]);
       setSolutionStep(0);
       setPuzzleStatus('active');
       setPuzzleTainted(false);
 
+      const pSideLabel = (p.side || playerSide) === 'black' ? 'Black' : 'White';
       if (!animateOpening || p.game_moves.length === 0) {
         const chess = new Chess();
         const crumbs: BreadcrumbMove[] = [];
@@ -518,7 +539,7 @@ export function App() {
         setBoardFen(p.trigger_fen);
         setBreadcrumbs(crumbs);
         setLastMove(lm);
-        setPuzzleFeedback('White to move — Find the attack!');
+        setPuzzleFeedback(`${pSideLabel} to move — Find the attack!`);
         return;
       }
 
@@ -532,27 +553,39 @@ export function App() {
       const speed = speedOverride ?? replaySpeedMs;
       animateUciPath(ucis, speed, 300, () => {
         setBoardFen(p.trigger_fen);
-        setPuzzleFeedback('White to move — Find the attack!');
+        setPuzzleFeedback(`${pSideLabel} to move — Find the attack!`);
       });
     },
-    [stopAnimation, animateUciPath, replaySpeedMs]
+    [stopAnimation, animateUciPath, replaySpeedMs, playerSide]
   );
 
   const handleNextPuzzle = useCallback(() => {
-    if (filteredPuzzles.length === 0) return;
-    let nextIdx = (puzzleIndex + 1) % filteredPuzzles.length;
-    if (puzzleQueueMode === 'all') {
-      for (let offset = 1; offset <= filteredPuzzles.length; offset++) {
-        const cand = (puzzleIndex + offset) % filteredPuzzles.length;
-        if (!attackProgress.missedIds.includes(filteredPuzzles[cand].id)) {
-          nextIdx = cand;
-          break;
+    if (filteredPuzzles.length === 0) {
+      setActivePuzzle(null);
+      return;
+    }
+    let nextIdx: number;
+    if (
+      puzzleQueueMode === 'missed' &&
+      activePuzzle !== null &&
+      !filteredPuzzles.some((p) => p.id === activePuzzle.id)
+    ) {
+      nextIdx = puzzleIndex % filteredPuzzles.length;
+    } else {
+      nextIdx = (puzzleIndex + 1) % filteredPuzzles.length;
+      if (puzzleQueueMode === 'all') {
+        for (let offset = 1; offset <= filteredPuzzles.length; offset++) {
+          const cand = (puzzleIndex + offset) % filteredPuzzles.length;
+          if (!attackProgress.missedIds.includes(filteredPuzzles[cand].id)) {
+            nextIdx = cand;
+            break;
+          }
         }
       }
     }
     setPuzzleIndex(nextIdx);
     loadPuzzleOnBoard(filteredPuzzles[nextIdx], false);
-  }, [filteredPuzzles, puzzleIndex, puzzleQueueMode, attackProgress.missedIds, loadPuzzleOnBoard]);
+  }, [filteredPuzzles, puzzleIndex, puzzleQueueMode, activePuzzle, attackProgress.missedIds, loadPuzzleOnBoard]);
 
   const getFirstNewIndex = useCallback(
     (list: AttackPuzzle[], solvedIds: number[], missedIds: number[]) => {
@@ -604,6 +637,8 @@ export function App() {
         setPuzzleIndex(idx);
         loadPuzzleOnBoard(filteredPuzzles[idx], false);
       } else {
+        stopAnimation();
+        setActivePuzzle(null);
         setPuzzleIndex(0);
         setPuzzleFeedback(
           puzzleQueueMode === 'missed'
@@ -704,10 +739,18 @@ export function App() {
           setBreadcrumbs(nextCrumbs);
 
           const existing = srsCards[targetCard.id] || createNewCard(targetCard.id);
-          const updatedCard = hadMistakeOnCurrent ? existing : reviewCard(existing, 3);
-          const nextCards = { ...srsCards, [targetCard.id]: updatedCard };
-          setSrsCards(nextCards);
-          saveSrsCards(nextCards, selectedOpeningId);
+          const shouldGrade = !hadMistakeOnCurrent && isCardDueOrNew(srsCards, targetCard.id);
+          if (!hadMistakeOnCurrent) {
+            preReviewCardRef.current = { id: targetCard.id, state: { ...existing } };
+          }
+          const updatedCard = shouldGrade ? reviewCard(existing, 3) : existing;
+          const nextCards = shouldGrade
+            ? { ...srsCards, [targetCard.id]: updatedCard }
+            : srsCards;
+          if (shouldGrade) {
+            setSrsCards(nextCards);
+            saveSrsCards(nextCards, selectedOpeningId);
+          }
 
           const nextAgain = againQueue.filter((id) => id !== targetCard.id);
           if (!hadMistakeOnCurrent) {
@@ -729,10 +772,10 @@ export function App() {
             return;
           }
 
-          // Check if Black has a continuation in active chapters
+          // Check if opponent has a continuation in active chapters
           const nextNode = graph.nodes.get(targetCard.toFen);
-          const blackEdge = nextNode
-            ? pickBlackBranch(
+          const oppEdge = nextNode
+            ? pickOpponentBranch(
                 graph,
                 nextCards,
                 nextNode,
@@ -741,24 +784,27 @@ export function App() {
               )
             : null;
 
-          if (blackEdge) {
+          if (oppEdge) {
             setSrsFeedback({
               type: 'correct',
               text: `Correct! ${targetCard.san}`,
               comment: targetCard.comment || undefined,
             });
+            setIsOpponentReplying(true);
             animTimerRef.current = window.setTimeout(() => {
+              animTimerRef.current = null;
+              setIsOpponentReplying(false);
               const bChess = new Chess(chess.fen());
               const bRes = bChess.move({
-                from: blackEdge.uci.slice(0, 2),
-                to: blackEdge.uci.slice(2, 4),
-                promotion: blackEdge.uci[4] || undefined,
+                from: oppEdge.uci.slice(0, 2),
+                to: oppEdge.uci.slice(2, 4),
+                promotion: oppEdge.uci[4] || undefined,
               });
               if (!bRes) return;
               const bFen = bChess.fen();
-              const afterBlackNorm = normalizeFen(bFen);
-              const blackRepeated = visitedDrillFensRef.current.has(afterBlackNorm);
-              visitedDrillFensRef.current.add(afterBlackNorm);
+              const afterOppNorm = normalizeFen(bFen);
+              const oppRepeated = visitedDrillFensRef.current.has(afterOppNorm);
+              visitedDrillFensRef.current.add(afterOppNorm);
 
               setBoardFen(bFen);
               setLastMove([bRes.from as Key, bRes.to as Key]);
@@ -767,40 +813,43 @@ export function App() {
                 { san: bRes.san, ply: prev.length + 1 },
               ]);
 
-              if (blackRepeated || bChess.isDraw()) {
+              if (oppRepeated || bChess.isDraw()) {
                 setSrsStatus('completed');
                 setCanRate(true);
                 setSrsFeedback({
                   type: 'complete',
                   text: `Draw by repetition (${bRes.san}). Line complete & saved to FSRS.`,
-                  comment: blackEdge.comment || targetCard.comment || undefined,
+                  comment: oppEdge.comment || targetCard.comment || undefined,
                 });
                 return;
               }
 
-              const afterBlackNode = graph.nodes.get(afterBlackNorm);
-              const nextWhiteCandidates = afterBlackNode?.edges.filter(
-                (e) =>
-                  e.color === 'w' &&
-                  edgeMatchesChapters(e, activeChapterIds)
+              const afterOppNode = graph.nodes.get(afterOppNorm);
+              const nextTargetCandidates =
+                afterOppNode?.edges.filter(
+                  (e) =>
+                    e.color === playerColor &&
+                    edgeMatchesChapters(e, activeChapterIds) &&
+                    (settings.includeTraps || !(e.isTrap || e.onlyInTrap))
+                ) || [];
+              const dueNext = nextTargetCandidates.filter((e) =>
+                isCardDueOrNew(nextCards, e.id)
               );
-              if (nextWhiteCandidates && nextWhiteCandidates.length > 0) {
-                const nextW =
-                  nextWhiteCandidates.find((e) => e.isMainline) ||
-                  nextWhiteCandidates[0];
-                setTargetCard(nextW);
+              if (dueNext.length > 0) {
+                const nextT = dueNext.find((e) => e.isMainline) || dueNext[0];
+                setTargetCard(nextT);
                 setHadMistakeOnCurrent(false);
                 setSrsFeedback({
                   type: 'correct',
-                  text: `${blackEdge.isTrap ? 'Trap sideline: ' : ''}${bRes.san} — continue White’s attack!`,
-                  comment: blackEdge.comment || targetCard.comment || undefined,
+                  text: `${oppEdge.isTrap ? 'Trap sideline: ' : ''}${bRes.san} — continue ${sideLabel}’s attack!`,
+                  comment: oppEdge.comment || targetCard.comment || undefined,
                 });
               } else {
                 setSrsStatus('completed');
                 setCanRate(true);
                 setSrsFeedback({
                   type: 'complete',
-                  text: `Played ${targetCard.san}. Card updated in FSRS.`,
+                  text: `Played ${targetCard.san}. No further due cards on this branch — saved to FSRS.`,
                   comment: targetCard.comment || undefined,
                 });
               }
@@ -818,7 +867,7 @@ export function App() {
         }
 
         // Check if alternative repertoire move exists at this FEN
-        const altSet = graph.allWhiteMovesByFen.get(targetCard.fromFen);
+        const altSet = graph.allTargetMovesByFen.get(targetCard.fromFen);
         if (altSet && altSet.has(uci)) {
           setBoardRevision((n) => n + 1);
           setShapes([{ orig: from as Key, dest: to as Key, brush: 'blue' }]);
@@ -832,6 +881,7 @@ export function App() {
         // Mistake!
         if (!hadMistakeOnCurrent) {
           const existing = srsCards[targetCard.id] || createNewCard(targetCard.id);
+          preReviewCardRef.current = { id: targetCard.id, state: { ...existing } };
           const failedCard = reviewCard(existing, 1);
           const nextCards = { ...srsCards, [targetCard.id]: failedCard };
           setSrsCards(nextCards);
@@ -857,8 +907,8 @@ export function App() {
       }
 
       // Mode 2: Attack Pattern Trainer
-      if (mode === 'attack' && currentPuzzle && puzzleStatus === 'active') {
-        const expectedUci = currentPuzzle.solution_uci[solutionStep];
+      if (mode === 'attack' && activePuzzle && puzzleStatus === 'active') {
+        const expectedUci = activePuzzle.solution_uci[solutionStep];
         if (uci === expectedUci) {
           setShapes([]);
           setBoardFen(chess.fen());
@@ -869,18 +919,18 @@ export function App() {
           ]);
 
           const nextStep = solutionStep + 1;
-          if (nextStep >= currentPuzzle.solution_uci.length) {
+          if (nextStep >= activePuzzle.solution_uci.length) {
             setPuzzleStatus('completed');
             setSolutionStep(nextStep);
             if (!puzzleTainted) {
               setPuzzleFeedback(
-                `Found the full winning sequence cleanly: ${currentPuzzle.solution_san.join(' ')}`
+                `Found the full winning sequence cleanly: ${activePuzzle.solution_san.join(' ')}`
               );
-              const nextSolved = attackProgress.solvedIds.includes(currentPuzzle.id)
+              const nextSolved = attackProgress.solvedIds.includes(activePuzzle.id)
                 ? attackProgress.solvedIds
-                : [...attackProgress.solvedIds, currentPuzzle.id];
+                : [...attackProgress.solvedIds, activePuzzle.id];
               const nextMissed = attackProgress.missedIds.filter(
-                (id) => id !== currentPuzzle.id
+                (id) => id !== activePuzzle.id
               );
               const nextProg: AttackProgress = {
                 ...attackProgress,
@@ -891,13 +941,13 @@ export function App() {
               saveAttackProgress(nextProg, selectedOpeningId);
             } else {
               setPuzzleFeedback(
-                `Completed with hints/mistakes (marked Missed): ${currentPuzzle.solution_san.join(' ')}`
+                `Completed with hints/mistakes (marked Missed): ${activePuzzle.solution_san.join(' ')}`
               );
-              const nextMissed = attackProgress.missedIds.includes(currentPuzzle.id)
+              const nextMissed = attackProgress.missedIds.includes(activePuzzle.id)
                 ? attackProgress.missedIds
-                : [...attackProgress.missedIds, currentPuzzle.id];
+                : [...attackProgress.missedIds, activePuzzle.id];
               const nextSolved = attackProgress.solvedIds.filter(
-                (id) => id !== currentPuzzle.id
+                (id) => id !== activePuzzle.id
               );
               const nextProg: AttackProgress = {
                 ...attackProgress,
@@ -908,10 +958,13 @@ export function App() {
               saveAttackProgress(nextProg, selectedOpeningId);
             }
           } else {
-            const blackUci = currentPuzzle.solution_uci[nextStep];
+            const blackUci = activePuzzle.solution_uci[nextStep];
             setSolutionStep(nextStep);
             setPuzzleFeedback(`Good (${moveRes.san})! Keep attacking...`);
+            setIsOpponentReplying(true);
             animTimerRef.current = window.setTimeout(() => {
+              animTimerRef.current = null;
+              setIsOpponentReplying(false);
               const bChess = new Chess(chess.fen());
               const bRes = bChess.move({
                 from: blackUci.slice(0, 2),
@@ -953,11 +1006,13 @@ export function App() {
       againQueue,
       activeChapterIds,
       settings.includeTraps,
-      currentPuzzle,
+      activePuzzle,
       solutionStep,
       puzzleTainted,
       attackProgress,
       selectedOpeningId,
+      playerColor,
+      sideLabel,
     ]
   );
 
@@ -983,13 +1038,37 @@ export function App() {
         const parsed = JSON.parse(String(reader.result));
         importBackup(parsed, selectedOpeningId);
         const targetId = parsed.openingId || selectedOpeningId;
+        const loadedSrs = loadSrsCards(targetId);
+        const loadedAttack = loadAttackProgress(targetId);
         if (targetId !== selectedOpeningId) {
           setSelectedOpeningId(targetId);
           saveSelectedOpeningId(targetId);
         }
-        setSrsCards(loadSrsCards(targetId));
-        setAttackProgress(loadAttackProgress(targetId));
+        setSrsCards(loadedSrs);
+        setAttackProgress(loadedAttack);
         setSettings(loadSettings());
+
+        if (targetId === selectedOpeningId) {
+          if (mode === 'opening') {
+            startNextSrsDrill(loadedSrs, []);
+          } else {
+            const targetList =
+              puzzleQueueMode === 'missed'
+                ? baseFilteredPuzzles.filter((p) => loadedAttack.missedIds.includes(p.id))
+                : baseFilteredPuzzles;
+            const idx =
+              puzzleQueueMode === 'missed'
+                ? 0
+                : getFirstNewIndex(targetList, loadedAttack.solvedIds, loadedAttack.missedIds);
+            setPuzzleIndex(idx);
+            if (targetList[idx]) {
+              loadPuzzleOnBoard(targetList[idx], false);
+            } else {
+              stopAnimation();
+              setActivePuzzle(null);
+            }
+          }
+        }
       } catch {
         alert('Invalid backup JSON file.');
       }
@@ -1000,19 +1079,26 @@ export function App() {
 
   const stats = useMemo(() => {
     if (!graph) return { newCount: 0, learningCount: 0, dueCount: 0, totalCount: 0 };
-    return getSessionStats(graph, srsCards, activeChapterIds);
-  }, [graph, srsCards, activeChapterIds]);
+    return getSessionStats(graph, srsCards, activeChapterIds, settings.includeTraps);
+  }, [graph, srsCards, activeChapterIds, settings.includeTraps]);
 
   const isBoardLocked =
     isAnimating ||
+    isOpponentReplying ||
     (!exploreMode &&
       ((mode === 'opening' && srsStatus === 'completed') ||
         (mode === 'attack' && puzzleStatus === 'completed')));
 
+  const hasNextPuzzle =
+    filteredPuzzles.length > 1 ||
+    (filteredPuzzles.length === 1 &&
+      activePuzzle !== null &&
+      filteredPuzzles[0].id !== activePuzzle.id);
+
   if (loading) {
     return (
       <div className="min-h-screen bg-[#0e1116] flex items-center justify-center text-slate-300 text-sm">
-        Loading Smith-Morra repertoire and tactical database...
+        Loading {activeOpening ? activeOpening.name : 'opening'} repertoire and tactical database...
       </div>
     );
   }
@@ -1119,9 +1205,9 @@ export function App() {
           <ChessBoardPanel
             fen={boardFen}
             boardRevision={boardRevision}
-            orientation="white"
+            orientation={activeSide}
             movableColor={
-              isBoardLocked ? 'none' : exploreMode ? 'both' : 'white'
+              isBoardLocked ? 'none' : exploreMode ? 'both' : activeSide
             }
             lastMove={lastMove}
             shapes={effectiveShapes}
@@ -1137,6 +1223,7 @@ export function App() {
           {mode === 'opening' && graph ? (
             <OpeningSrsPanel
               chapters={graph.chapters}
+              playerSide={playerSide}
               activeChapterIds={activeChapterIds}
               onToggleChapter={(id) => {
                 const next = activeChapterIds.includes(id)
@@ -1160,14 +1247,22 @@ export function App() {
                 const next = { ...settings, ...patch };
                 setSettings(next);
                 saveSettings(next);
+                if (
+                  patch.includeTraps === false &&
+                  targetCard &&
+                  (targetCard.isTrap || targetCard.onlyInTrap)
+                ) {
+                  setTargetCard(null);
+                  setSrsFeedback({ type: 'prompt', text: 'Loading repertoire...' });
+                }
               }}
               onHint={() => {
-                if (!targetCard || srsStatus === 'completed') return;
+                if (!targetCard || srsStatus === 'completed' || isAnimating || isOpponentReplying) return;
                 const [from] = uciToKeys(targetCard.uci);
                 setShapes([{ orig: from, brush: 'blue' }]);
               }}
               onShowAnswer={() => {
-                if (!targetCard || srsStatus === 'completed') return;
+                if (!targetCard || srsStatus === 'completed' || isAnimating || isOpponentReplying) return;
                 const [from, to] = uciToKeys(targetCard.uci);
                 setShapes([{ orig: from, dest: to, brush: 'green' }]);
                 setSrsFeedback({
@@ -1179,8 +1274,11 @@ export function App() {
               onNextDrill={() => startNextSrsDrill()}
               onRateCard={(rating: Rating) => {
                 if (!targetCard) return;
-                const existing = srsCards[targetCard.id] || createNewCard(targetCard.id);
-                const updated = reviewCard(existing, rating);
+                const baseCard =
+                  preReviewCardRef.current && preReviewCardRef.current.id === targetCard.id
+                    ? preReviewCardRef.current.state
+                    : srsCards[targetCard.id] || createNewCard(targetCard.id);
+                const updated = reviewCard(baseCard, rating);
                 const nextCards = { ...srsCards, [targetCard.id]: updated };
                 setSrsCards(nextCards);
                 saveSrsCards(nextCards, selectedOpeningId);
@@ -1195,10 +1293,24 @@ export function App() {
               }}
               canRate={canRate}
               isAnimating={isAnimating}
+              isReplyPending={isOpponentReplying}
               onSkipAnimation={() => {
                 if (!graph || !targetCard) return;
                 const node = graph.nodes.get(targetCard.fromFen);
-                animateUciPath(node?.samplePathUci || [], 0, 0, () => {});
+                const nodePath = getPathForNode(node, activeChapterIds);
+                const targetSideLabel = graph.targetColor === 'b' ? 'Black' : 'White';
+                animateUciPath(
+                  nodePath.uci,
+                  0,
+                  0,
+                  () => {
+                    setSrsFeedback({
+                      type: 'prompt',
+                      text: `Your turn — play ${targetSideLabel}’s repertoire move.`,
+                    });
+                  },
+                  nodePath.startFen
+                );
               }}
               exploreMode={exploreMode}
               onToggleExplore={handleToggleExplore}
@@ -1213,10 +1325,12 @@ export function App() {
           ) : (
             <AttackPatternPanel
               availableMotifs={availableMotifs}
+              playerSide={puzzleSide}
               baseFilteredPuzzles={baseFilteredPuzzles}
               filteredPuzzles={filteredPuzzles}
               currentIndex={puzzleIndex}
-              currentPuzzle={currentPuzzle}
+              currentPuzzle={activePuzzle}
+              hasNextPuzzle={hasNextPuzzle}
               puzzleQueueMode={puzzleQueueMode}
               onChangeQueueMode={setPuzzleQueueMode}
               puzzleTainted={puzzleTainted}
@@ -1229,36 +1343,40 @@ export function App() {
               status={puzzleStatus}
               feedbackText={puzzleFeedback}
               solutionStep={solutionStep}
-              totalSolutionSteps={currentPuzzle?.solution_uci.length || 0}
+              totalSolutionSteps={activePuzzle?.solution_uci.length || 0}
               isAnimating={isAnimating}
+              isReplyPending={isOpponentReplying}
               replaySpeedMs={replaySpeedMs}
               onChangeReplaySpeed={setReplaySpeedMs}
               onReplayOpening={() => {
-                if (currentPuzzle) loadPuzzleOnBoard(currentPuzzle, true);
+                if (activePuzzle) loadPuzzleOnBoard(activePuzzle, true);
               }}
               onSkipAnimation={() => {
-                if (currentPuzzle) loadPuzzleOnBoard(currentPuzzle, false);
+                if (activePuzzle) loadPuzzleOnBoard(activePuzzle, false);
               }}
               onHint={() => {
-                if (!currentPuzzle || puzzleStatus === 'completed') return;
-                const u = currentPuzzle.solution_uci[solutionStep];
+                if (!activePuzzle || puzzleStatus === 'completed' || isAnimating || isOpponentReplying || solutionStep % 2 === 1) return;
+                const u = activePuzzle.solution_uci[solutionStep];
                 if (!u) return;
                 setPuzzleTainted(true);
                 setShapes([{ orig: u.slice(0, 2) as Key, brush: 'blue' }]);
               }}
               onShowAnswer={() => {
-                if (!currentPuzzle || puzzleStatus === 'completed') return;
-                const u = currentPuzzle.solution_uci[solutionStep];
+                if (!activePuzzle || puzzleStatus === 'completed' || isAnimating || isOpponentReplying || solutionStep % 2 === 1) return;
+                const u = activePuzzle.solution_uci[solutionStep];
                 if (!u) return;
                 setPuzzleTainted(true);
                 const [from, to] = uciToKeys(u);
                 setShapes([{ orig: from, dest: to, brush: 'green' }]);
                 setPuzzleFeedback(
-                  `Next move: ${currentPuzzle.solution_san[solutionStep]}. Execute it on the board.`
+                  `Next move: ${activePuzzle.solution_san[solutionStep]}. Execute it on the board.`
                 );
               }}
               onPrevPuzzle={() => {
-                if (filteredPuzzles.length === 0) return;
+                if (filteredPuzzles.length === 0) {
+                  setActivePuzzle(null);
+                  return;
+                }
                 let prevIdx =
                   (puzzleIndex - 1 + filteredPuzzles.length) % filteredPuzzles.length;
                 if (puzzleQueueMode === 'all') {

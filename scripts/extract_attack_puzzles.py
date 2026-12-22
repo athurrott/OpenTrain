@@ -22,11 +22,14 @@ Usage examples:
 """
 
 import argparse
+import atexit
 import collections
 import concurrent.futures
 import json
 import os
+import re
 import shutil
+import signal
 import time
 from pathlib import Path
 
@@ -34,11 +37,110 @@ import chess
 import chess.engine
 import chess.pgn
 
-DEFAULT_STOCKFISH = (
-    shutil.which("stockfish")
-    or shutil.which("stockfish-windows-x86-64-universal.exe")
-    or r"C:\Users\Allan\Projects\stockfish-windows-x86-64-universal.exe"
-)
+
+def resolve_default_stockfish() -> str:
+    """Resolve Stockfish binary portably without hardcoded user paths."""
+    env_path = os.environ.get("STOCKFISH_PATH", "").strip()
+    if env_path:
+        return env_path
+    found = shutil.which("stockfish") or shutil.which("stockfish-windows-x86-64-universal.exe")
+    if found:
+        return found
+    script_path = Path(__file__).resolve()
+    candidates = []
+    if len(script_path.parents) > 2:
+        candidates.append(script_path.parents[2] / "stockfish-windows-x86-64-universal.exe")
+    if len(script_path.parents) > 1:
+        candidates.append(script_path.parents[1] / "stockfish-windows-x86-64-universal.exe")
+    for cand in candidates:
+        if cand.exists():
+            return str(cand)
+    return ""
+
+
+DEFAULT_STOCKFISH = resolve_default_stockfish()
+
+_worker_engines: list[chess.engine.SimpleEngine] = []
+_cleanup_registered = False
+
+
+def _close_engine(engine: chess.engine.SimpleEngine | None) -> None:
+    """Gracefully quit/close an engine and terminate any lingering child process."""
+    if engine is None:
+        return
+    if engine in _worker_engines:
+        _worker_engines.remove(engine)
+    try:
+        engine.quit()
+    except Exception:
+        try:
+            engine.close()
+        except Exception:
+            pass
+    try:
+        proc = getattr(getattr(engine, "transport", None), "_proc", None)
+        if proc is not None and proc.poll() is None:
+            proc.kill()
+    except Exception:
+        pass
+
+
+def _cleanup_worker_engines() -> None:
+    for eng in list(_worker_engines):
+        _close_engine(eng)
+
+
+def _ensure_cleanup_handlers() -> None:
+    global _cleanup_registered
+    if _cleanup_registered:
+        return
+    _cleanup_registered = True
+    atexit.register(_cleanup_worker_engines)
+
+    def _on_signal(signum, _frame):
+        _cleanup_worker_engines()
+        raise SystemExit(128 + signum)
+
+    for sig_name in ("SIGTERM", "SIGINT"):
+        sig = getattr(signal, sig_name, None)
+        if sig is None:
+            continue
+        try:
+            signal.signal(sig, _on_signal)
+        except (ValueError, OSError):
+            pass
+
+
+def _open_engine(stockfish_path: str) -> chess.engine.SimpleEngine:
+    _ensure_cleanup_handlers()
+    engine = chess.engine.SimpleEngine.popen_uci(stockfish_path, timeout=10.0)
+    engine.configure({"Threads": 1, "Hash": 64})
+    _worker_engines.append(engine)
+    return engine
+
+
+def _safe_analyse(
+    engine: chess.engine.SimpleEngine | None,
+    board: chess.Board,
+    limit: chess.engine.Limit,
+    multipv: int,
+    stockfish_path: str,
+):
+    """Run engine.analyse with recovery/restart on EngineError or EngineTerminatedError."""
+    if engine is None:
+        engine = _open_engine(stockfish_path)
+    try:
+        info = engine.analyse(board, limit, multipv=multipv)
+        return info, engine
+    except (chess.engine.EngineError, chess.engine.EngineTerminatedError) as exc:
+        print(f"      [warn] Stockfish analyse failed ({exc}); restarting worker engine...", flush=True)
+        _close_engine(engine)
+        try:
+            engine = _open_engine(stockfish_path)
+        except Exception as restart_exc:
+            print(f"      [warn] Stockfish restart failed ({restart_exc}).", flush=True)
+            engine = None
+        return None, engine
 
 
 def normalize_fen(board: chess.Board) -> str:
@@ -60,6 +162,52 @@ def parse_elo(val: str | None) -> int | None:
     if val and val.isdigit():
         return int(val)
     return None
+
+
+EXCLUDED_TERMINATION_TERMS = (
+    "time forfeit",
+    "won on time",
+    "abandoned",
+    "unterminated",
+    "rules infraction",
+)
+
+
+def is_excluded_termination(termination: str | None) -> bool:
+    """Return True if the PGN Termination header indicates a non-standard/non-playing finish."""
+    if not termination:
+        return False
+    lowered = termination.strip().lower()
+    return any(term in lowered for term in EXCLUDED_TERMINATION_TERMS)
+
+
+def matches_specialist(player_name: str, specialists: tuple[str, ...]) -> bool:
+    """Match specialist names on word boundaries so e.g. 'Short' does not match 'Shortt'."""
+    if not player_name or not specialists:
+        return False
+    return any(
+        re.search(rf"\b{re.escape(s)}\b", player_name, re.IGNORECASE)
+        for s in specialists
+        if s
+    )
+
+
+def is_trigger_unique(
+    cp1: int,
+    mate1: int | None,
+    cp2: int,
+    mate2: int | None,
+    min_pv_gap: int,
+) -> bool:
+    """Return True if PV1 is uniquely better than PV2, allowing short mates over much slower mates."""
+    if (cp1 - cp2) >= min_pv_gap:
+        return True
+    if mate1 is not None and mate1 > 0:
+        if mate2 is None or mate2 <= 0:
+            return True
+        if mate1 <= 3 and mate2 >= mate1 + 3:
+            return True
+    return False
 
 
 def classify_tabiya(moves_uci: list[str], headers: dict) -> str:
@@ -106,6 +254,8 @@ def load_filtered_games(
     """Load games from one or more PGNs and apply metadata/hygiene filters."""
     target_result = "1-0" if target_color == chess.WHITE else "0-1"
     kept = []
+    skipped_nonstandard = 0
+    skipped_malformed = 0
 
     for path in pgn_paths:
         source_name = Path(path).name
@@ -120,7 +270,20 @@ def load_filtered_games(
 
                 if h.get("Result") != target_result:
                     continue
-                if h.get("Termination") == "Time forfeit":
+                if is_excluded_termination(h.get("Termination")):
+                    continue
+                variant = h.get("Variant", "").strip().lower()
+                if variant not in ("", "standard"):
+                    skipped_nonstandard += 1
+                    continue
+                fen_hdr = h.get("FEN", "").strip()
+                if h.get("SetUp") == "1" or (fen_hdr and fen_hdr != chess.STARTING_FEN):
+                    skipped_nonstandard += 1
+                    continue
+
+                board = game.board()
+                if board.fen() != chess.STARTING_FEN:
+                    skipped_nonstandard += 1
                     continue
 
                 moves = list(game.mainline_moves())
@@ -136,7 +299,7 @@ def load_filtered_games(
                 player_elo = w_elo if target_color == chess.WHITE else b_elo
                 opp_elo = b_elo if target_color == chess.WHITE else w_elo
 
-                is_specialist = any(s.lower() in player_name.lower() for s in specialists)
+                is_specialist = matches_specialist(player_name, specialists)
                 elo_ok = (player_elo is not None and player_elo >= min_elo) and (
                     opp_elo is None or opp_elo >= (min_elo - 50)
                 )
@@ -145,19 +308,27 @@ def load_filtered_games(
                     continue
 
                 # Precompute board FENs & SANs once in Python (very fast, avoids re-walking later)
-                board = chess.Board()
                 moves_uci = []
                 sans = []
                 norm_fens = []
                 full_fens = []
+                malformed = False
 
                 for ply, move in enumerate(moves):
-                    if ply <= max_scan_ply + 2:
-                        norm_fens.append(normalize_fen(board))
-                        full_fens.append(board.fen())
-                        sans.append(board.san(move))
-                    moves_uci.append(move.uci())
-                    board.push(move)
+                    try:
+                        if ply <= max_scan_ply + 2:
+                            norm_fens.append(normalize_fen(board))
+                            full_fens.append(board.fen())
+                            sans.append(board.san(move))
+                        moves_uci.append(move.uci())
+                        board.push(move)
+                    except (ValueError, AssertionError):
+                        malformed = True
+                        break
+
+                if malformed or not norm_fens:
+                    skipped_malformed += 1
+                    continue
 
                 move8_norm = norm_fens[16] if len(norm_fens) > 16 else norm_fens[-1]
 
@@ -180,6 +351,13 @@ def load_filtered_games(
                     "full_fens": full_fens,
                 })
 
+    if skipped_nonstandard or skipped_malformed:
+        print(
+            f"      Skipped {skipped_nonstandard} non-standard/custom-FEN game(s) "
+            f"and {skipped_malformed} malformed game(s).",
+            flush=True,
+        )
+
     return kept
 
 
@@ -190,17 +368,18 @@ def pass1_eval_fens(
     target_color: chess.Color,
 ) -> dict[str, tuple[int, int | None]]:
     """Worker: run shallow MultiPV=1 evaluation on a batch of unique FENs."""
-    engine = chess.engine.SimpleEngine.popen_uci(stockfish_path)
-    engine.configure({"Threads": 1, "Hash": 64})
-    limit = chess.engine.Limit(depth=depth)
+    engine = _open_engine(stockfish_path)
+    limit = chess.engine.Limit(depth=depth, time=3.0)
     out = {}
     try:
         for norm_fen, full_fen in fen_items:
             board = chess.Board(full_fen)
-            info = engine.analyse(board, limit, multipv=1)
+            info, engine = _safe_analyse(engine, board, limit, 1, stockfish_path)
+            if not info:
+                continue
             out[norm_fen] = score_to_cp(info[0]["score"], target_color)
     finally:
-        engine.quit()
+        _close_engine(engine)
     return out
 
 
@@ -293,22 +472,21 @@ def pass2_verify_candidates(
     motif_style: str = "morra",
 ) -> list[dict]:
     """Worker: verify Pass-1 candidate triggers with MultiPV=2 and extract forced lines."""
-    engine = chess.engine.SimpleEngine.popen_uci(stockfish_path)
-    engine.configure({"Threads": 1, "Hash": 64})
-    limit = chess.engine.Limit(depth=depth)
+    engine = _open_engine(stockfish_path)
+    limit = chess.engine.Limit(depth=depth, time=3.0)
     verified = []
 
     try:
         for cand in candidates:
-            game = cand["game"]
+            game_idx = cand["game_idx"]
             # Try each candidate ply in this game in chronological order until one verifies
-            for ply, prev_cp in cand["candidate_plies"]:
-                trigger_fen = game["full_fens"][ply]
-                trigger_norm = game["norm_fens"][ply]
-                played_move = chess.Move.from_uci(game["moves_uci"][ply])
+            for ply, prev_cp, trigger_fen, trigger_norm, played_uci, played_san in cand["candidate_plies"]:
+                played_move = chess.Move.from_uci(played_uci)
 
                 board = chess.Board(trigger_fen)
-                info = engine.analyse(board, limit, multipv=2)
+                info, engine = _safe_analyse(engine, board, limit, 2, stockfish_path)
+                if not info:
+                    continue
                 pv1 = info[0]
                 if not pv1.get("pv") or pv1["pv"][0] != played_move:
                     continue
@@ -321,9 +499,7 @@ def pass2_verify_candidates(
                 )
 
                 is_winning = cp1 >= min_eval_after or (mate1 is not None and mate1 > 0)
-                is_unique = (cp1 - cp2) >= min_pv_gap or (
-                    mate1 is not None and mate1 > 0 and (mate2 is None or mate2 <= 0)
-                )
+                is_unique = is_trigger_unique(cp1, mate1, cp2, mate2, min_pv_gap)
                 if not (is_winning and is_unique):
                     continue
 
@@ -339,15 +515,17 @@ def pass2_verify_candidates(
                 end_mate = mate1
                 while len(sol_uci) < 8 and not sol_board.is_game_over():
                     if sol_board.turn != target_color:
-                        opp_info = engine.analyse(sol_board, limit, multipv=1)
-                        if not opp_info[0].get("pv"):
+                        opp_info, engine = _safe_analyse(engine, sol_board, limit, 1, stockfish_path)
+                        if not opp_info or not opp_info[0].get("pv"):
                             break
                         om = opp_info[0]["pv"][0]
                         sol_san.append(sol_board.san(om))
                         sol_uci.append(om.uci())
                         sol_board.push(om)
                     else:
-                        att_info = engine.analyse(sol_board, limit, multipv=2)
+                        att_info, engine = _safe_analyse(engine, sol_board, limit, 2, stockfish_path)
+                        if not att_info:
+                            break
                         apv1 = att_info[0]
                         acp1, am1 = score_to_cp(apv1["score"], target_color)
                         acp2, am2 = (
@@ -376,22 +554,11 @@ def pass2_verify_candidates(
 
                 motifs = tag_motifs(trigger_fen, sol_uci, end_mate, target_color, motif_style)
                 move_prefix = f"{board.fullmove_number}." if target_color == chess.WHITE else f"{board.fullmove_number}..."
-                trigger_move_san = f"{move_prefix} {game['sans'][ply]}"
+                trigger_move_san = f"{move_prefix} {played_san}"
 
                 verified.append({
-                    "source": game["source"],
-                    "is_specialist": game["is_specialist"],
-                    "headers": game["headers"],
-                    "white": game["white"],
-                    "black": game["black"],
-                    "whiteElo": game["whiteElo"],
-                    "blackElo": game["blackElo"],
-                    "date": game["date"],
-                    "eco": game["eco"],
-                    "opening_tabiya": game["opening_tabiya"],
-                    "move8_norm_fen": game["move8_norm_fen"],
-                    "moves_uci": game["moves_uci"],
-                    "game_moves": game["sans"][:ply],
+                    "game_idx": game_idx,
+                    "ply": ply,
                     "trigger_fen": trigger_fen,
                     "trigger_norm_fen": trigger_norm,
                     "trigger_move": trigger_move_san,
@@ -407,7 +574,7 @@ def pass2_verify_candidates(
                 })
                 break  # Keep earliest valid trigger per game
     finally:
-        engine.quit()
+        _close_engine(engine)
 
     return verified
 
@@ -415,7 +582,11 @@ def pass2_verify_candidates(
 def main():
     parser = argparse.ArgumentParser(description="Fast two-pass chess attacking puzzle extractor.")
     parser.add_argument("--pgn", nargs="+", required=True, help="Input PGN file path(s).")
-    parser.add_argument("--out-prefix", default="opening", help="Output prefix (<prefix>_puzzles.json & <prefix>_attack_database.pgn).")
+    parser.add_argument("--out-prefix", default="", help="Optional prefix for output filenames (empty -> puzzles.json & attack_database.pgn).")
+    parser.add_argument("--puzzles-filename", default=None, help="Explicit output JSON filename (overrides --out-prefix).")
+    parser.add_argument("--pgn-filename", default=None, help="Explicit output PGN filename (overrides --out-prefix).")
+    parser.add_argument("--checkpoint", default=None, help="Pass-1 JSONL checkpoint path (defaults to <out_dir>/<prefix_dot>pass1_checkpoint.jsonl).")
+    parser.add_argument("--no-checkpoint", action="store_true", help="Disable Pass-1 JSONL checkpoint loading/writing.")
     parser.add_argument("--out-dir", default=".", help="Directory to write output files.")
     parser.add_argument("--side", choices=["white", "black"], default="white", help="Attacking side to extract puzzles for.")
     parser.add_argument("--min-elo", type=int, default=2150, help="Minimum rating for non-specialist games.")
@@ -462,34 +633,94 @@ def main():
             if nf not in unique_fens:
                 unique_fens[nf] = g["full_fens"][ply]
 
-    fen_list = list(unique_fens.items())
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    prefix = args.out_prefix.strip()
+    puzzles_name = args.puzzles_filename or (f"{prefix}_puzzles.json" if prefix else "puzzles.json")
+    pgn_name = args.pgn_filename or (f"{prefix}_attack_database.pgn" if prefix else "attack_database.pgn")
+    out_pgn = out_dir / pgn_name
+    out_json = out_dir / puzzles_name
+
+    checkpoint_path: Path | None = None
+    if not args.no_checkpoint:
+        if args.checkpoint:
+            checkpoint_path = Path(args.checkpoint)
+        else:
+            prefix_dot = f"{prefix}_" if prefix else ""
+            checkpoint_path = out_dir / f"{prefix_dot}pass1_checkpoint.jsonl"
+
+    fen_evals: dict[str, tuple[int, int | None]] = {}
+    if checkpoint_path and checkpoint_path.exists():
+        loaded_count = 0
+        with open(checkpoint_path, "r", encoding="utf-8", errors="replace") as ck_in:
+            for line in ck_in:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    entry = json.loads(line)
+                    if entry.get("depth") == args.pass1_depth and entry.get("side") == args.side:
+                        fen_evals[entry["fen"]] = (int(entry["cp"]), entry.get("mate"))
+                        loaded_count += 1
+                except (ValueError, KeyError, TypeError):
+                    continue
+        if loaded_count:
+            print(
+                f"      Loaded {len(fen_evals)} cached Pass-1 FEN eval(s) from {checkpoint_path}",
+                flush=True,
+            )
+
+    fen_list = [item for item in unique_fens.items() if item[0] not in fen_evals]
     print(
-        f"[2/4] Pass 1: Evaluating {len(fen_list)} unique positions at depth={args.pass1_depth} "
+        f"[2/4] Pass 1: Evaluating {len(fen_list)} unique positions "
+        f"({len(unique_fens) - len(fen_list)} cached) at depth={args.pass1_depth} "
         f"across {args.workers} workers...",
         flush=True,
     )
 
-    chunk_size = max(50, (len(fen_list) + (args.workers * 4) - 1) // (args.workers * 4))
-    fen_chunks = [fen_list[i : i + chunk_size] for i in range(0, len(fen_list), chunk_size)]
+    if fen_list:
+        chunk_size = max(50, (len(fen_list) + (args.workers * 4) - 1) // (args.workers * 4))
+        fen_chunks = [fen_list[i : i + chunk_size] for i in range(0, len(fen_list), chunk_size)]
 
-    fen_evals: dict[str, tuple[int, int | None]] = {}
-    with concurrent.futures.ProcessPoolExecutor(max_workers=args.workers) as ex:
-        futures = [
-            ex.submit(pass1_eval_fens, chunk, args.stockfish, args.pass1_depth, target_color)
-            for chunk in fen_chunks
-        ]
-        for idx, fut in enumerate(concurrent.futures.as_completed(futures), 1):
-            fen_evals.update(fut.result())
-            if idx % 4 == 0 or idx == len(fen_chunks):
-                print(
-                    f"      Pass 1 progress: {idx}/{len(fen_chunks)} chunks "
-                    f"({len(fen_evals)}/{len(fen_list)} FENs, {time.time() - t0:.1f}s)",
-                    flush=True,
-                )
+        ck_out = None
+        if checkpoint_path:
+            checkpoint_path.parent.mkdir(parents=True, exist_ok=True)
+            ck_out = open(checkpoint_path, "a", encoding="utf-8")
+        try:
+            with concurrent.futures.ProcessPoolExecutor(max_workers=args.workers) as ex:
+                futures = [
+                    ex.submit(pass1_eval_fens, chunk, args.stockfish, args.pass1_depth, target_color)
+                    for chunk in fen_chunks
+                ]
+                for idx, fut in enumerate(concurrent.futures.as_completed(futures), 1):
+                    res = fut.result()
+                    fen_evals.update(res)
+                    if ck_out and res:
+                        for nf, (cp_val, mate_val) in res.items():
+                            ck_out.write(
+                                json.dumps({
+                                    "fen": nf,
+                                    "cp": cp_val,
+                                    "mate": mate_val,
+                                    "depth": args.pass1_depth,
+                                    "side": args.side,
+                                })
+                                + "\n"
+                            )
+                        ck_out.flush()
+                    if idx % 4 == 0 or idx == len(fen_chunks):
+                        print(
+                            f"      Pass 1 progress: {idx}/{len(fen_chunks)} chunks "
+                            f"({len(fen_evals)}/{len(unique_fens)} FENs, {time.time() - t0:.1f}s)",
+                            flush=True,
+                        )
+        finally:
+            if ck_out:
+                ck_out.close()
 
-    # Identify candidate trigger plies per game from Pass 1 scores
+    # Identify candidate trigger plies per game from Pass 1 scores (lightweight IPC payload)
     pass2_candidates = []
-    for g in games:
+    for g_idx, g in enumerate(games):
         cand_plies = []
         end_ply = min(len(g["norm_fens"]) - 1, max_scan_ply + 1)
         for ply in range(16, end_ply):
@@ -510,10 +741,17 @@ def main():
             # Competitive before opponent's move (-50 to +130 cp), sharply winning at attacker's turn (>= +220 cp or mate)
             if b_mate is None and -50 <= b_cp <= 130:
                 if a_cp >= 220 or (a_mate is not None and a_mate > 0):
-                    cand_plies.append((ply, b_cp))
+                    cand_plies.append((
+                        ply,
+                        b_cp,
+                        g["full_fens"][ply],
+                        g["norm_fens"][ply],
+                        g["moves_uci"][ply],
+                        g["sans"][ply],
+                    ))
 
         if cand_plies:
-            pass2_candidates.append({"game": g, "candidate_plies": cand_plies})
+            pass2_candidates.append({"game_idx": g_idx, "candidate_plies": cand_plies})
 
     print(
         f"[3/4] Pass 2: Verifying {len(pass2_candidates)} games with MultiPV=2 at depth={args.pass2_depth}...",
@@ -542,7 +780,30 @@ def main():
             for batch in cand_batches
         ]
         for idx, fut in enumerate(concurrent.futures.as_completed(futures), 1):
-            verified_all.extend(fut.result())
+            for item in fut.result():
+                g = games[item["game_idx"]]
+                verified_all.append({
+                    "source": g["source"],
+                    "is_specialist": g["is_specialist"],
+                    "headers": g["headers"],
+                    "white": g["white"],
+                    "black": g["black"],
+                    "whiteElo": g["whiteElo"],
+                    "blackElo": g["blackElo"],
+                    "date": g["date"],
+                    "eco": g["eco"],
+                    "opening_tabiya": g["opening_tabiya"],
+                    "move8_norm_fen": g["move8_norm_fen"],
+                    "moves_uci": g["moves_uci"],
+                    "game_moves": g["sans"][:item["ply"]],
+                    "trigger_fen": item["trigger_fen"],
+                    "trigger_norm_fen": item["trigger_norm_fen"],
+                    "trigger_move": item["trigger_move"],
+                    "solution_san": item["solution_san"],
+                    "solution_uci": item["solution_uci"],
+                    "motifs": item["motifs"],
+                    "eval_swing": item["eval_swing"],
+                })
             print(
                 f"      Pass 2 progress: {idx}/{len(cand_batches)} batches "
                 f"({len(verified_all)} verified puzzles, {time.time() - t0:.1f}s)",
@@ -577,14 +838,12 @@ def main():
         tabiya_counts[m8] += 1
         final_puzzles.append(p)
 
-    # Write outputs
-    out_dir = Path(args.out_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    out_pgn = out_dir / f"{args.out_prefix}_attack_database.pgn"
-    out_json = out_dir / f"{args.out_prefix}_puzzles.json"
+    # Write outputs atomically via temp files + os.replace
+    tmp_pgn = out_pgn.with_name(out_pgn.name + ".tmp")
+    tmp_json = out_json.with_name(out_json.name + ".tmp")
 
     json_records = []
-    with open(out_pgn, "w", encoding="utf-8") as pgn_out:
+    with open(tmp_pgn, "w", encoding="utf-8") as pgn_out:
         for idx, p in enumerate(final_puzzles, 1):
             game = chess.pgn.Game()
             for k, v in p["headers"].items():
@@ -617,9 +876,14 @@ def main():
                 "solution_uci": p["solution_uci"],
                 "eval_swing": p["eval_swing"],
             })
+        pgn_out.flush()
 
-    with open(out_json, "w", encoding="utf-8") as json_out:
+    with open(tmp_json, "w", encoding="utf-8") as json_out:
         json.dump(json_records, json_out, indent=2)
+        json_out.flush()
+
+    os.replace(tmp_pgn, out_pgn)
+    os.replace(tmp_json, out_json)
 
     print(f"\n[4/4] Done in {time.time() - t0:.1f}s! Wrote {len(final_puzzles)} puzzles:", flush=True)
     print(f"      -> {out_pgn}")

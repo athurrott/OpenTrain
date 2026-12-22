@@ -24,6 +24,7 @@ export type DrillFeedback =
 
 interface OpeningSrsPanelProps {
   chapters: ChapterInfo[];
+  playerSide?: 'white' | 'black';
   activeChapterIds: string[];
   onToggleChapter: (id: string) => void;
   onSelectAllChapters: () => void;
@@ -39,6 +40,7 @@ interface OpeningSrsPanelProps {
   onRateCard: (rating: Rating) => void;
   canRate: boolean;
   isAnimating: boolean;
+  isReplyPending?: boolean;
   onSkipAnimation: () => void;
   exploreMode: boolean;
   onToggleExplore: () => void;
@@ -82,6 +84,7 @@ function renderCardBadge(card: SrsCardState | null) {
 
 export function OpeningSrsPanel({
   chapters,
+  playerSide = 'white',
   activeChapterIds,
   onToggleChapter,
   onSelectAllChapters,
@@ -97,6 +100,7 @@ export function OpeningSrsPanel({
   onRateCard,
   canRate,
   isAnimating,
+  isReplyPending = false,
   onSkipAnimation,
   exploreMode,
   onToggleExplore,
@@ -245,7 +249,7 @@ export function OpeningSrsPanel({
       <div className="grid grid-cols-3 gap-2">
         <button
           onClick={onHint}
-          disabled={isAnimating || isCompleted}
+          disabled={isAnimating || isReplyPending || isCompleted}
           className="flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-[#21262d] hover:bg-[#2b323b] border border-[#30363d] text-xs font-medium text-slate-200 disabled:opacity-40 transition"
         >
           <Lightbulb className="w-3.5 h-3.5 text-amber-400" />
@@ -253,7 +257,7 @@ export function OpeningSrsPanel({
         </button>
         <button
           onClick={onShowAnswer}
-          disabled={isAnimating || isCompleted}
+          disabled={isAnimating || isReplyPending || isCompleted}
           className="flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-[#21262d] hover:bg-[#2b323b] border border-[#30363d] text-xs font-medium text-slate-200 disabled:opacity-40 transition"
         >
           <Eye className="w-3.5 h-3.5 text-sky-400" />
@@ -325,7 +329,7 @@ export function OpeningSrsPanel({
           />
         </label>
         <label className="flex items-center justify-between cursor-pointer text-slate-300">
-          <span>Test Black trap sidelines (? / ??)</span>
+          <span>Test {playerSide === 'black' ? 'White' : 'Black'} trap sidelines (? / ??)</span>
           <input
             type="checkbox"
             checked={settings.includeTraps}

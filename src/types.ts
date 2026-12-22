@@ -27,9 +27,16 @@ export interface RepertoireEdge {
   comment: string;
   nag: string[];
   isTrap: boolean;
+  onlyInTrap: boolean;
   chapterIds: string[];
   minPly: number;
   isMainline: boolean;
+}
+
+export interface NodePath {
+  startFen: string;
+  uci: string[];
+  san: string[];
 }
 
 export interface RepertoireNode {
@@ -38,17 +45,20 @@ export interface RepertoireNode {
   minPly: number;
   edges: RepertoireEdge[];
   chapterIds: string[];
-  // Shortest path from startpos (UCI moves) to reach this FEN
+  // Shortest path from startpos (or initial FEN) to reach this FEN
+  sampleStartFen: string;
   samplePathUci: string[];
   samplePathSan: string[];
+  pathsByChapter: Record<string, NodePath>;
 }
 
 export interface RepertoireGraph {
+  targetColor: 'w' | 'b';
   chapters: ChapterInfo[];
   nodes: Map<string, RepertoireNode>;
-  whiteCards: Map<string, RepertoireEdge>;
-  // Maps normalized FEN -> Set of all White UCIs in the entire repertoire
-  allWhiteMovesByFen: Map<string, Set<string>>;
+  targetCards: Map<string, RepertoireEdge>;
+  // Maps normalized FEN -> Set of all target-side UCIs in the entire repertoire
+  allTargetMovesByFen: Map<string, Set<string>>;
 }
 
 export type CardLearningState = 'new' | 'learning' | 'review' | 'relearning';
@@ -68,6 +78,7 @@ export type Rating = 1 | 2 | 3 | 4; // 1=Again, 2=Hard, 3=Good, 4=Easy
 
 export interface AttackPuzzle {
   id: number;
+  side?: 'white' | 'black';
   white: string;
   black: string;
   whiteElo: number | null;
@@ -98,7 +109,6 @@ export interface AppSettings {
 export interface AttackProgress {
   solvedIds: number[];
   missedIds: number[];
-  attemptedIds: number[];
 }
 
 export interface BackupPayload {

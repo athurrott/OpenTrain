@@ -1,3 +1,5 @@
+import { Chess } from 'chess.js';
+import { getPathForNode, normalizeFen } from './pgnGraph';
 import type {
   AppSettings,
   AttackProgress,
@@ -141,15 +143,14 @@ export function loadAttackProgress(openingId = 'smith-morra'): AttackProgress {
     const raw =
       localStorage.getItem(attackKeyFor(openingId)) ??
       (openingId === 'smith-morra' ? localStorage.getItem(ATTACK_KEY) : null);
-    if (!raw) return { solvedIds: [], missedIds: [], attemptedIds: [] };
+    if (!raw) return { solvedIds: [], missedIds: [] };
     const parsed = JSON.parse(raw);
     return {
       solvedIds: Array.isArray(parsed.solvedIds) ? parsed.solvedIds : [],
       missedIds: Array.isArray(parsed.missedIds) ? parsed.missedIds : [],
-      attemptedIds: Array.isArray(parsed.attemptedIds) ? parsed.attemptedIds : [],
     };
   } catch {
-    return { solvedIds: [], missedIds: [], attemptedIds: [] };
+    return { solvedIds: [], missedIds: [] };
   }
 }
 
@@ -203,6 +204,7 @@ export function getSessionStats(
   graph: RepertoireGraph,
   cards: Record<string, SrsCardState>,
   activeChapterIds: string[],
+  includeTraps = true,
   now = Date.now()
 ) {
   let newCount = 0;
@@ -210,8 +212,9 @@ export function getSessionStats(
   let dueCount = 0;
   let totalCount = 0;
 
-  for (const edge of graph.whiteCards.values()) {
+  for (const edge of graph.targetCards.values()) {
     if (!edgeMatchesChapters(edge, activeChapterIds)) continue;
+    if (!includeTraps && (edge.isTrap || edge.onlyInTrap)) continue;
     totalCount += 1;
     const c = cards[edge.id];
     if (!c || c.state === 'new') {
@@ -227,42 +230,58 @@ export function getSessionStats(
   return { newCount, learningCount, dueCount, totalCount };
 }
 
+export function isCardDueOrNew(
+  cards: Record<string, SrsCardState>,
+  edgeId: string,
+  now = Date.now()
+): boolean {
+  const c = cards[edgeId];
+  return !c || c.state === 'new' || c.due_date <= now;
+}
+
 function isParentLearned(
   graph: RepertoireGraph,
   cards: Record<string, SrsCardState>,
-  edge: RepertoireEdge
+  edge: RepertoireEdge,
+  activeChapterIds: string[]
 ): boolean {
   if (edge.minPly <= 4) return true;
   const node = graph.nodes.get(edge.fromFen);
   if (!node) return true;
-  // Check if at least one White move earlier in samplePathUci has reps >= 1
-  // Specifically, check the last White move before this node
-  const path = node.samplePathUci;
-  if (path.length < 2) return true;
-  // Find White moves in path (indices 0, 2, 4, ...)
-  const lastWhiteIdx = path.length - 2; // since node.turn === 'w', path ends on Black's move
-  if (lastWhiteIdx < 0) return true;
-  // Reconstruct the FEN before lastWhiteIdx? Even simpler: check if any card with minPly < edge.minPly in same chapters has reps >= 1,
-  // or check the immediate parent node's White cards.
-  // Actually, checking if all White cards in the chapter with minPly <= edge.minPly - 4 are learned is too strict;
-  // checking if at least one White card at minPly == edge.minPly - 2 (in matching chapters) has reps >= 1 is fast and effective.
-  let hasShallowUnlearned = false;
-  for (const other of graph.whiteCards.values()) {
-    if (
-      other.minPly < edge.minPly &&
-      other.chapterIds.some((id) => edge.chapterIds.includes(id))
-    ) {
-      const c = cards[other.id];
-      if (!c || c.reps === 0) {
-        hasShallowUnlearned = true;
-        break;
+
+  const relevantChapters =
+    activeChapterIds.length > 0
+      ? activeChapterIds.filter((id) => edge.chapterIds.includes(id))
+      : edge.chapterIds;
+  const path = getPathForNode(node, relevantChapters);
+  if (path.uci.length === 0) return true;
+
+  const chess = new Chess(path.startFen);
+  for (const u of path.uci) {
+    if (chess.turn() === graph.targetColor) {
+      const ancestorId = `${normalizeFen(chess.fen())}|${u}`;
+      if (graph.targetCards.has(ancestorId)) {
+        const c = cards[ancestorId];
+        if (!c || c.reps === 0) {
+          return false;
+        }
       }
     }
+    try {
+      const res = chess.move({
+        from: u.slice(0, 2),
+        to: u.slice(2, 4),
+        promotion: u[4] || undefined,
+      });
+      if (!res) break;
+    } catch {
+      break;
+    }
   }
-  return !hasShallowUnlearned;
+  return true;
 }
 
-export function selectNextWhiteCard(
+export function selectNextCard(
   graph: RepertoireGraph,
   cards: Record<string, SrsCardState>,
   activeChapterIds: string[],
@@ -272,19 +291,19 @@ export function selectNextWhiteCard(
 ): RepertoireEdge | null {
   // 1. Check in-session Again queue first
   for (const id of againQueue) {
-    const edge = graph.whiteCards.get(id);
-    if (edge && edgeMatchesChapters(edge, activeChapterIds)) {
-      return edge;
-    }
+    const edge = graph.targetCards.get(id);
+    if (!edge || !edgeMatchesChapters(edge, activeChapterIds)) continue;
+    if (!includeTraps && (edge.isTrap || edge.onlyInTrap)) continue;
+    return edge;
   }
 
   const dueCandidates: { edge: RepertoireEdge; card: SrsCardState }[] = [];
   const newCandidates: RepertoireEdge[] = [];
 
-  for (const edge of graph.whiteCards.values()) {
+  for (const edge of graph.targetCards.values()) {
     if (!edgeMatchesChapters(edge, activeChapterIds)) continue;
-    // If includeTraps is false, skip White moves that only appear after a trap
-    if (!includeTraps && edge.isTrap) continue;
+    // If includeTraps is false, skip cards that are traps or only reachable inside trap subtrees
+    if (!includeTraps && (edge.isTrap || edge.onlyInTrap)) continue;
 
     const c = cards[edge.id];
     if (!c || c.state === 'new') {
@@ -306,8 +325,10 @@ export function selectNextWhiteCard(
   }
 
   if (newCandidates.length > 0) {
-    // Gate deeper plies until shallow parent nodes are learned
-    const unlocked = newCandidates.filter((e) => isParentLearned(graph, cards, e));
+    // Gate deeper plies until shallow ancestor nodes on the path are learned
+    const unlocked = newCandidates.filter((e) =>
+      isParentLearned(graph, cards, e, activeChapterIds)
+    );
     const pool = unlocked.length > 0 ? unlocked : newCandidates;
     pool.sort((a, b) => {
       if (a.minPly !== b.minPly) return a.minPly - b.minPly;
@@ -342,7 +363,7 @@ function countPendingInSubtree(
 
     for (const edge of node.edges) {
       if (!edgeMatchesChapters(edge, activeChapterIds)) continue;
-      if (edge.color === 'w') {
+      if (edge.color === graph.targetColor) {
         const c = cards[edge.id];
         if (!c || c.state === 'new' || c.due_date <= now) {
           score += c && c.due_date <= now ? 2 : 1;
@@ -360,16 +381,17 @@ function countPendingInSubtree(
  * Weight Black's branching choices toward branches with the most overdue/new White cards,
  * while periodically testing ? / ?? trap sidelines.
  */
-export function pickBlackBranch(
+export function pickOpponentBranch(
   graph: RepertoireGraph,
   cards: Record<string, SrsCardState>,
-  blackNode: RepertoireNode,
+  opponentNode: RepertoireNode,
   activeChapterIds: string[],
   includeTraps: boolean,
   now = Date.now()
 ): RepertoireEdge | null {
-  const candidates = blackNode.edges.filter((e) => {
-    if (e.color !== 'b') return false;
+  const oppColor: 'w' | 'b' = graph.targetColor === 'w' ? 'b' : 'w';
+  const candidates = opponentNode.edges.filter((e) => {
+    if (e.color !== oppColor) return false;
     if (!edgeMatchesChapters(e, activeChapterIds)) return false;
     if (!includeTraps && e.isTrap) return false;
     return true;

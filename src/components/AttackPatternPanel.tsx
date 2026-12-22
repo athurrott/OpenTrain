@@ -22,10 +22,12 @@ export type PuzzleQueueMode = 'all' | 'missed';
 
 interface AttackPatternPanelProps {
   availableMotifs: string[];
+  playerSide?: 'white' | 'black';
   baseFilteredPuzzles: AttackPuzzle[];
   filteredPuzzles: AttackPuzzle[];
   currentIndex: number;
   currentPuzzle: AttackPuzzle | null;
+  hasNextPuzzle?: boolean;
   puzzleQueueMode: PuzzleQueueMode;
   onChangeQueueMode: (mode: PuzzleQueueMode) => void;
   puzzleTainted: boolean;
@@ -40,6 +42,7 @@ interface AttackPatternPanelProps {
   solutionStep: number;
   totalSolutionSteps: number;
   isAnimating: boolean;
+  isReplyPending?: boolean;
   replaySpeedMs: ReplaySpeedOption;
   onChangeReplaySpeed: (ms: ReplaySpeedOption) => void;
   onReplayOpening: () => void;
@@ -72,10 +75,12 @@ function formatEvalSwing(sw: AttackPuzzle['eval_swing']): string {
 
 export function AttackPatternPanel({
   availableMotifs,
+  playerSide = 'white',
   baseFilteredPuzzles,
   filteredPuzzles,
   currentIndex,
   currentPuzzle,
+  hasNextPuzzle = false,
   puzzleQueueMode,
   onChangeQueueMode,
   puzzleTainted,
@@ -90,6 +95,7 @@ export function AttackPatternPanel({
   solutionStep,
   totalSolutionSteps,
   isAnimating,
+  isReplyPending = false,
   replaySpeedMs,
   onChangeReplaySpeed,
   onReplayOpening,
@@ -130,7 +136,7 @@ export function AttackPatternPanel({
           }`}
         >
           <div className="text-lg font-bold text-amber-400">
-            {filteredPuzzles.length > 0 ? currentIndex + 1 : 0}/{filteredPuzzles.length}
+            {filteredPuzzles.length > 0 ? Math.min(currentIndex + 1, filteredPuzzles.length) : 0}/{filteredPuzzles.length}
           </div>
           <div className="text-[11px] uppercase tracking-wider text-slate-300 font-semibold">
             Puzzle
@@ -231,7 +237,7 @@ export function AttackPatternPanel({
           <p className="text-xs text-slate-200 leading-snug">{feedbackText}</p>
           <button
             onClick={onNextPuzzle}
-            disabled={filteredPuzzles.length <= 1}
+            disabled={!hasNextPuzzle}
             className={`w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-lg text-slate-950 font-bold text-xs transition shadow-lg disabled:opacity-40 ${
               puzzleTainted
                 ? 'bg-amber-400 hover:bg-amber-300'
@@ -248,7 +254,7 @@ export function AttackPatternPanel({
           <div className="flex items-center justify-between">
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-amber-300">
               <Swords className="w-4 h-4" />
-              <span>Find White&apos;s Winning Attack</span>
+              <span>Find {playerSide === 'black' ? "Black's" : "White's"} Winning Attack</span>
             </span>
             <span className="text-xs font-mono text-slate-400">
               Move {Math.min(solutionStep + 1, totalSolutionSteps)}/{totalSolutionSteps}
@@ -307,7 +313,7 @@ export function AttackPatternPanel({
             </button>
             <button
               onClick={onHint}
-              disabled={isCompleted}
+              disabled={isCompleted || isReplyPending || solutionStep % 2 === 1}
               className="flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-[#21262d] hover:bg-[#2b323b] border border-[#30363d] text-xs font-medium text-slate-200 disabled:opacity-40 transition"
             >
               <Lightbulb className="w-3.5 h-3.5 text-amber-400" />
@@ -317,7 +323,7 @@ export function AttackPatternPanel({
         )}
         <button
           onClick={onShowAnswer}
-          disabled={isAnimating || isCompleted}
+          disabled={isAnimating || isReplyPending || isCompleted || solutionStep % 2 === 1}
           className="flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-[#21262d] hover:bg-[#2b323b] border border-[#30363d] text-xs font-medium text-slate-200 disabled:opacity-40 transition"
         >
           <Eye className="w-3.5 h-3.5 text-sky-400" />
@@ -334,7 +340,7 @@ export function AttackPatternPanel({
           </button>
           <button
             onClick={onNextPuzzle}
-            disabled={filteredPuzzles.length <= 1}
+            disabled={!hasNextPuzzle}
             className="flex items-center justify-center gap-1 px-2 py-2 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/50 text-xs font-medium text-amber-200 disabled:opacity-40 transition"
           >
             Next

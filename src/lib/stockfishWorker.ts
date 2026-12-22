@@ -32,19 +32,33 @@ export function makeNullMoveFen(fen: string): string | null {
   }
 }
 
+interface PendingSearch {
+  id: number;
+  fen: string;
+  depth: number;
+  showThreat: boolean;
+  onEval: (ev: EngineEval) => void;
+}
+
 export class StockfishClient {
   private worker: Worker | null = null;
+  private initPromise: Promise<void> | null = null;
   private ready = false;
   private onEvalCallback: ((ev: EngineEval) => void) | null = null;
   private currentFen = '';
-  private phase: 'idle' | 'main' | 'threat' = 'idle';
+  private phase: 'idle' | 'syncing' | 'main' | 'threat' = 'idle';
+  private searchSeq = 0;
+  private activeSearchId = 0;
+  private awaitingReadyCount = 0;
+  private pendingSearch: PendingSearch | null = null;
   private wantThreat = true;
   private latestLines = new Map<number, EngineLine>();
   private latestThreat: string | null = null;
 
   init(): Promise<void> {
     if (this.worker && this.ready) return Promise.resolve();
-    return new Promise((resolve, reject) => {
+    if (this.initPromise) return this.initPromise;
+    this.initPromise = new Promise((resolve, reject) => {
       try {
         const w = new Worker(`${import.meta.env.BASE_URL}stockfish/stockfish-nnue-16-single.js`);
         this.worker = w;
@@ -54,24 +68,56 @@ export class StockfishClient {
             w.postMessage('setoption name MultiPV value 2');
             w.postMessage('isready');
           } else if (line === 'readyok') {
-            this.ready = true;
-            resolve();
+            if (!this.ready) {
+              this.ready = true;
+              resolve();
+              return;
+            }
+            this.handleReadyOk();
           } else if (line.startsWith('info depth ')) {
             this.parseInfo(line);
           } else if (line.startsWith('bestmove ')) {
             this.handleBestMove(line);
           }
         };
-        w.onerror = (err) => reject(err);
+        w.onerror = (err) => {
+          this.initPromise = null;
+          reject(err);
+        };
         w.postMessage('uci');
       } catch (err) {
+        this.initPromise = null;
         reject(err);
       }
     });
+    return this.initPromise;
+  }
+
+  private handleReadyOk() {
+    this.awaitingReadyCount = Math.max(0, this.awaitingReadyCount - 1);
+    if (
+      this.awaitingReadyCount === 0 &&
+      this.pendingSearch &&
+      this.pendingSearch.id === this.searchSeq &&
+      this.worker
+    ) {
+      const job = this.pendingSearch;
+      this.pendingSearch = null;
+      this.activeSearchId = job.id;
+      this.currentFen = job.fen;
+      this.wantThreat = job.showThreat;
+      this.onEvalCallback = job.onEval;
+      this.latestLines.clear();
+      this.latestThreat = null;
+      this.phase = 'main';
+      this.worker.postMessage('setoption name MultiPV value 2');
+      this.worker.postMessage(`position fen ${job.fen}`);
+      this.worker.postMessage(`go depth ${job.depth}`);
+    }
   }
 
   private emitEval() {
-    if (!this.onEvalCallback) return;
+    if (!this.onEvalCallback || this.activeSearchId !== this.searchSeq) return;
     const sorted = Array.from(this.latestLines.values()).sort(
       (a, b) => a.multipv - b.multipv
     );
@@ -89,7 +135,14 @@ export class StockfishClient {
   }
 
   private parseInfo(line: string) {
-    if (!this.onEvalCallback) return;
+    if (
+      !this.onEvalCallback ||
+      this.activeSearchId !== this.searchSeq ||
+      this.phase === 'syncing' ||
+      this.phase === 'idle'
+    ) {
+      return;
+    }
     const depthMatch = line.match(/\bdepth (\d+)/);
     const cpMatch = line.match(/\bscore cp (-?\d+)/);
     const mateMatch = line.match(/\bscore mate (-?\d+)/);
@@ -108,8 +161,6 @@ export class StockfishClient {
       return;
     }
 
-    if (this.phase !== 'main') return;
-
     const depth = parseInt(depthMatch[1], 10);
     const turn = this.currentFen.split(' ')[1] || 'w';
     const sign = turn === 'b' ? -1 : 1;
@@ -127,6 +178,13 @@ export class StockfishClient {
   }
 
   private handleBestMove(line: string) {
+    if (
+      this.activeSearchId !== this.searchSeq ||
+      this.phase === 'syncing' ||
+      this.phase === 'idle'
+    ) {
+      return;
+    }
     if (this.phase === 'main' && this.wantThreat && this.worker) {
       const nullFen = makeNullMoveFen(this.currentFen);
       if (nullFen) {
@@ -154,34 +212,41 @@ export class StockfishClient {
     options?: { depth?: number; showThreat?: boolean }
   ) {
     const depth = options?.depth ?? 14;
-    this.wantThreat = options?.showThreat ?? true;
-    this.onEvalCallback = onEval;
-    this.currentFen = fen;
+    const showThreat = options?.showThreat ?? true;
+    const id = ++this.searchSeq;
+    this.pendingSearch = { id, fen, depth, showThreat, onEval };
+    this.phase = 'syncing';
     this.latestLines.clear();
     this.latestThreat = null;
 
-    const startSearch = () => {
-      if (!this.worker) return;
-      this.phase = 'main';
+    const requestSync = () => {
+      if (!this.worker || this.searchSeq !== id) return;
+      this.awaitingReadyCount += 1;
       this.worker.postMessage('stop');
-      this.worker.postMessage('setoption name MultiPV value 2');
-      this.worker.postMessage(`position fen ${fen}`);
-      this.worker.postMessage(`go depth ${depth}`);
+      this.worker.postMessage('isready');
     };
 
     if (!this.worker || !this.ready) {
-      this.init().then(startSearch);
+      this.init().then(requestSync);
       return;
     }
-    startSearch();
+    requestSync();
   }
 
   stop() {
+    this.searchSeq += 1;
+    this.pendingSearch = null;
+    this.onEvalCallback = null;
     this.phase = 'idle';
     this.worker?.postMessage('stop');
   }
 
   destroy() {
+    this.searchSeq += 1;
+    this.pendingSearch = null;
+    this.awaitingReadyCount = 0;
+    this.initPromise = null;
+    this.onEvalCallback = null;
     this.phase = 'idle';
     this.worker?.terminate();
     this.worker = null;

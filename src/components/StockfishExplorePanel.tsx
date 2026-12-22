@@ -8,7 +8,7 @@ import {
   ShieldAlert,
 } from 'lucide-react';
 import type { Key } from 'chessground/types';
-import type { EngineEval } from '../lib/stockfishWorker';
+import { makeNullMoveFen, type EngineEval } from '../lib/stockfishWorker';
 
 export interface ExploreHistoryEntry {
   fen: string;
@@ -54,6 +54,22 @@ function pvUciToSan(fen: string, pvUci: string[], maxMoves = 6): string[] {
     }
   }
   return out;
+}
+
+function formatThreatSan(fen: string, threatUci: string): string {
+  try {
+    const nullFen = makeNullMoveFen(fen);
+    if (!nullFen || threatUci.length < 4) return threatUci;
+    const chess = new Chess(nullFen);
+    const res = chess.move({
+      from: threatUci.slice(0, 2),
+      to: threatUci.slice(2, 4),
+      promotion: threatUci[4] || undefined,
+    });
+    return res ? res.san : threatUci;
+  } catch {
+    return threatUci;
+  }
 }
 
 export function StockfishExplorePanel({
@@ -199,7 +215,9 @@ export function StockfishExplorePanel({
                   <span className="inline-block w-2 h-2 rounded-full bg-rose-500" />
                   <span>
                     Opponent threat (if passed):{' '}
-                    <strong className="font-mono">{stockfishEval.threatMove}</strong>
+                    <strong className="font-mono">
+                      {formatThreatSan(currentFen, stockfishEval.threatMove)}
+                    </strong>
                   </span>
                 </div>
               )}
